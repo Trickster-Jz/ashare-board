@@ -3,9 +3,8 @@ name: 每日正式存档（21点）
 on:
   schedule:
     # GitHub Actions 用 UTC，北京时间 = UTC + 8
-    # 北京 21:07 = UTC 13:07，此刻 UTC 与北京同属一天，不会出现跨日错位
-    # 故意避开整点：官方文档写明整点是 Actions 负载高峰，排队任务会被延迟甚至丢弃
-    - cron: '7 13 * * 1-5'
+    # 北京 21:00 = UTC 13:00，此刻 UTC 与北京同属一天，不会出现跨日错位
+    - cron: '0 13 * * 1-5'
   workflow_dispatch:
     inputs:
       stage:
