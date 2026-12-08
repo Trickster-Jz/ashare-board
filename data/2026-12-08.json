@@ -1,0 +1,3082 @@
+{
+ "date": "2026-12-08",
+ "indices": [
+  {
+   "code": "sh000001",
+   "name": "上证指数",
+   "open": 3600.0986,
+   "prev_close": 3600.6209,
+   "close": 3604.5362,
+   "high": 3612.3571,
+   "low": 3583.1731,
+   "amount": 339391319925.0,
+   "change": 3.92,
+   "pct": 0.11,
+   "amount_yi": 3393.91,
+   "quote_date": "2026-12-08"
+  },
+  {
+   "code": "sz399001",
+   "name": "深证成指",
+   "open": 10590.28,
+   "prev_close": 10599.238,
+   "close": 10658.479,
+   "high": 10687.637,
+   "low": 10502.201,
+   "amount": 380239637512.836,
+   "change": 59.24,
+   "pct": 0.56,
+   "amount_yi": 3802.4,
+   "quote_date": "2026-12-08"
+  },
+  {
+   "code": "sz399006",
+   "name": "创业板指",
+   "open": 2298.328,
+   "prev_close": 2301.073,
+   "close": 2307.077,
+   "high": 2318.015,
+   "low": 2268.187,
+   "amount": 161230148782.14,
+   "change": 6.0,
+   "pct": 0.26,
+   "amount_yi": 1612.3,
+   "quote_date": "2026-12-08"
+  },
+  {
+   "code": "sh000688",
+   "name": "科创50",
+   "open": 1330.2735,
+   "prev_close": 1328.3672,
+   "close": 1334.8725,
+   "high": 1346.2281,
+   "low": 1299.4964,
+   "amount": 45542623934.0,
+   "change": 6.51,
+   "pct": 0.49,
+   "amount_yi": 455.43,
+   "quote_date": "2026-12-08"
+  },
+  {
+   "code": "bj899050",
+   "name": "北证50",
+   "open": 796.104,
+   "prev_close": 795.818,
+   "close": 813.231,
+   "high": 819.84,
+   "low": 795.168,
+   "amount": 5400859195.0,
+   "change": 17.41,
+   "pct": 2.19,
+   "amount_yi": 54.01,
+   "quote_date": "2026-12-08"
+  },
+  {
+   "code": "sh000300",
+   "name": "沪深300",
+   "open": 3994.3475,
+   "prev_close": 3994.1096,
+   "close": 3993.9212,
+   "high": 3998.7688,
+   "low": 3969.4723,
+   "amount": 173911424898.0,
+   "change": -0.19,
+   "pct": -0.0,
+   "amount_yi": 1739.11,
+   "quote_date": "2026-12-08"
+  },
+  {
+   "code": "sz399106",
+   "name": "深证综指",
+   "open": 1998.525,
+   "prev_close": 1999.072,
+   "close": 2016.65,
+   "high": 2022.26,
+   "low": 1985.623,
+   "amount": 380239637512.836,
+   "change": 17.58,
+   "pct": 0.88,
+   "amount_yi": 3802.4,
+   "quote_date": "2026-12-08"
+  }
+ ],
+ "realtime": true,
+ "breadth": {
+  "up": 4780,
+  "down": 711,
+  "flat": 91,
+  "limit_up": 53,
+  "limit_down": 15,
+  "total": 5582,
+  "amount_yi": {
+   "sh": 3393.91,
+   "sz": 3802.4,
+   "bj": 54.01
+  },
+  "amount_total_yi": 7250.32,
+  "amount_up_yi": 4999.4,
+  "amount_down_yi": 2187.21,
+  "amount_notup_yi": 2250.71,
+  "up_notup_ratio": 2.22,
+  "limit_up_list": [
+   {
+    "symbol": "sh600255",
+    "code": "600255",
+    "name": "鑫科材料",
+    "pct": 10.078
+   },
+   {
+    "symbol": "sh600280",
+    "code": "600280",
+    "name": "中央商场",
+    "pct": 10.063
+   },
+   {
+    "symbol": "sh600391",
+    "code": "600391",
+    "name": "航发科技",
+    "pct": 9.987
+   },
+   {
+    "symbol": "sh600418",
+    "code": "600418",
+    "name": "江淮汽车",
+    "pct": 10.0
+   },
+   {
+    "symbol": "sh600467",
+    "code": "600467",
+    "name": "好当家",
+    "pct": 10.067
+   },
+   {
+    "symbol": "sh600505",
+    "code": "600505",
+    "name": "西昌电力",
+    "pct": 10.05
+   },
+   {
+    "symbol": "sh600510",
+    "code": "600510",
+    "name": "黑牡丹",
+    "pct": 10.054
+   },
+   {
+    "symbol": "sh600735",
+    "code": "600735",
+    "name": "ST新华锦",
+    "pct": 9.956
+   },
+   {
+    "symbol": "sh601579",
+    "code": "601579",
+    "name": "会稽山",
+    "pct": 9.991
+   },
+   {
+    "symbol": "sh603001",
+    "code": "603001",
+    "name": "奥康国际",
+    "pct": 10.012
+   },
+   {
+    "symbol": "sh603011",
+    "code": "603011",
+    "name": "合锻智能",
+    "pct": 10.018
+   },
+   {
+    "symbol": "sh603036",
+    "code": "603036",
+    "name": "如通股份",
+    "pct": 10.0
+   },
+   {
+    "symbol": "sh603038",
+    "code": "603038",
+    "name": "华立股份",
+    "pct": 10.021
+   },
+   {
+    "symbol": "sh603051",
+    "code": "603051",
+    "name": "鹿山新材",
+    "pct": 10.008
+   },
+   {
+    "symbol": "sh603098",
+    "code": "603098",
+    "name": "森特股份",
+    "pct": 9.978
+   },
+   {
+    "symbol": "sh603169",
+    "code": "603169",
+    "name": "兰石重装",
+    "pct": 10.0
+   },
+   {
+    "symbol": "sh603178",
+    "code": "603178",
+    "name": "圣龙股份",
+    "pct": 10.023
+   },
+   {
+    "symbol": "sh603273",
+    "code": "603273",
+    "name": "天元智能",
+    "pct": 9.992
+   },
+   {
+    "symbol": "sh603316",
+    "code": "603316",
+    "name": "诚邦股份",
+    "pct": 10.043
+   },
+   {
+    "symbol": "sh603663",
+    "code": "603663",
+    "name": "三祥新材",
+    "pct": 10.0
+   },
+   {
+    "symbol": "sh603803",
+    "code": "603803",
+    "name": "瑞斯康达",
+    "pct": 10.012
+   },
+   {
+    "symbol": "sh605179",
+    "code": "605179",
+    "name": "一鸣食品",
+    "pct": 10.006
+   },
+   {
+    "symbol": "sh605388",
+    "code": "605388",
+    "name": "均瑶健康",
+    "pct": 9.922
+   },
+   {
+    "symbol": "sz000017",
+    "code": "000017",
+    "name": "深中华A",
+    "pct": 10.058
+   },
+   {
+    "symbol": "sz000056",
+    "code": "000056",
+    "name": "*ST皇庭",
+    "pct": 8.673
+   },
+   {
+    "symbol": "sz000521",
+    "code": "000521",
+    "name": "长虹美菱",
+    "pct": 9.964
+   },
+   {
+    "symbol": "sz000525",
+    "code": "000525",
+    "name": "红太阳",
+    "pct": 10.097
+   },
+   {
+    "symbol": "sz000586",
+    "code": "000586",
+    "name": "汇源通信",
+    "pct": 10.012
+   },
+   {
+    "symbol": "sz000668",
+    "code": "000668",
+    "name": "荣丰控股",
+    "pct": 10.0
+   },
+   {
+    "symbol": "sz000716",
+    "code": "000716",
+    "name": "黑芝麻",
+    "pct": 10.036
+   },
+   {
+    "symbol": "sz000721",
+    "code": "000721",
+    "name": "西安饮食",
+    "pct": 9.936
+   },
+   {
+    "symbol": "sz000889",
+    "code": "000889",
+    "name": "中嘉博创",
+    "pct": 9.946
+   },
+   {
+    "symbol": "sz001280",
+    "code": "001280",
+    "name": "中国铀业",
+    "pct": 9.998
+   },
+   {
+    "symbol": "sz001337",
+    "code": "001337",
+    "name": "四川黄金",
+    "pct": 10.009
+   },
+   {
+    "symbol": "sz002131",
+    "code": "002131",
+    "name": "利欧股份",
+    "pct": 9.953
+   },
+   {
+    "symbol": "sz002272",
+    "code": "002272",
+    "name": "川润股份",
+    "pct": 9.977
+   },
+   {
+    "symbol": "sz002297",
+    "code": "002297",
+    "name": "博云新材",
+    "pct": 10.0
+   },
+   {
+    "symbol": "sz002331",
+    "code": "002331",
+    "name": "皖通科技",
+    "pct": 9.957
+   },
+   {
+    "symbol": "sz002338",
+    "code": "002338",
+    "name": "奥普光电",
+    "pct": 10.011
+   },
+   {
+    "symbol": "sz002456",
+    "code": "002456",
+    "name": "欧菲光",
+    "pct": 10.095
+   },
+   {
+    "symbol": "sz002467",
+    "code": "002467",
+    "name": "二六三",
+    "pct": 10.024
+   },
+   {
+    "symbol": "sz002542",
+    "code": "002542",
+    "name": "*ST中岩",
+    "pct": 10.078
+   },
+   {
+    "symbol": "sz002692",
+    "code": "002692",
+    "name": "远程股份",
+    "pct": 10.149
+   },
+   {
+    "symbol": "sz002735",
+    "code": "002735",
+    "name": "王子新材",
+    "pct": 9.967
+   },
+   {
+    "symbol": "sz002786",
+    "code": "002786",
+    "name": "银宝山新",
+    "pct": 9.966
+   },
+   {
+    "symbol": "sz002843",
+    "code": "002843",
+    "name": "泰嘉股份",
+    "pct": 10.0
+   },
+   {
+    "symbol": "sz002855",
+    "code": "002855",
+    "name": "捷荣技术",
+    "pct": 9.992
+   },
+   {
+    "symbol": "sz002868",
+    "code": "002868",
+    "name": "绿康生化",
+    "pct": 9.978
+   },
+   {
+    "symbol": "sz002872",
+    "code": "002872",
+    "name": "天圣制药",
+    "pct": 10.0
+   },
+   {
+    "symbol": "sz002897",
+    "code": "002897",
+    "name": "意华股份",
+    "pct": 9.998
+   },
+   {
+    "symbol": "sz300696",
+    "code": "300696",
+    "name": "爱乐达",
+    "pct": 20.0
+   },
+   {
+    "symbol": "sz300991",
+    "code": "300991",
+    "name": "创益通",
+    "pct": 20.009
+   },
+   {
+    "symbol": "sz301062",
+    "code": "301062",
+    "name": "上海艾录",
+    "pct": 19.966
+   }
+  ],
+  "limit_down_list": [
+   {
+    "symbol": "bj920023",
+    "code": "920023",
+    "name": "*ST田野",
+    "pct": -30.0
+   },
+   {
+    "symbol": "sh600180",
+    "code": "600180",
+    "name": "*ST瑞茂",
+    "pct": -10.417
+   },
+   {
+    "symbol": "sh600198",
+    "code": "600198",
+    "name": "大唐电信",
+    "pct": -9.952
+   },
+   {
+    "symbol": "sh600537",
+    "code": "600537",
+    "name": "*ST亿晶",
+    "pct": -9.91
+   },
+   {
+    "symbol": "sh603359",
+    "code": "603359",
+    "name": "*ST东珠",
+    "pct": -9.639
+   },
+   {
+    "symbol": "sz000409",
+    "code": "000409",
+    "name": "云鼎科技",
+    "pct": -10.019
+   },
+   {
+    "symbol": "sz002017",
+    "code": "002017",
+    "name": "东信和平",
+    "pct": -10.021
+   },
+   {
+    "symbol": "sz002036",
+    "code": "002036",
+    "name": "联创电子",
+    "pct": -10.018
+   },
+   {
+    "symbol": "sz002065",
+    "code": "002065",
+    "name": "东华软件",
+    "pct": -10.013
+   },
+   {
+    "symbol": "sz002104",
+    "code": "002104",
+    "name": "恒宝股份",
+    "pct": -10.028
+   },
+   {
+    "symbol": "sz002298",
+    "code": "002298",
+    "name": "中电鑫龙",
+    "pct": -9.977
+   },
+   {
+    "symbol": "sz002767",
+    "code": "002767",
+    "name": "先锋电子",
+    "pct": -9.993
+   },
+   {
+    "symbol": "sz002774",
+    "code": "002774",
+    "name": "快意电梯",
+    "pct": -10.006
+   },
+   {
+    "symbol": "sz003040",
+    "code": "003040",
+    "name": "楚天龙",
+    "pct": -9.987
+   },
+   {
+    "symbol": "sz300338",
+    "code": "300338",
+    "name": "*ST开元",
+    "pct": -20.0
+   }
+  ]
+ },
+ "limit_up_pool": {
+  "total": 50,
+  "ladder": [
+   {
+    "level": 3,
+    "label": "3板",
+    "count": 3,
+    "stocks": [
+     {
+      "code": "002855",
+      "name": "捷荣技术",
+      "pct": 9.9924,
+      "price": 14.42,
+      "board_type": "换手板",
+      "reason": "消费电子+精密结构件+折叠屏+华为概念",
+      "turnover": 14.3655,
+      "open_num": 6,
+      "seal_amount": 35859656.0,
+      "luv": 3550596700.0,
+      "first_time": 1796693406,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "603038",
+      "name": "华立股份",
+      "pct": 10.0209,
+      "price": 15.81,
+      "board_type": "换手板",
+      "reason": "量子科技+智慧水务+华为概念",
+      "turnover": 13.8778,
+      "open_num": 2,
+      "seal_amount": 95509791.0,
+      "luv": 4247785000.0,
+      "first_time": 1796693478,
+      "first_hm": "09:31"
+     },
+     {
+      "code": "000521",
+      "name": "长虹美菱",
+      "pct": 9.9638,
+      "price": 6.07,
+      "board_type": "换手板",
+      "reason": "洗衣机新品+京东合作+量子科技+增持",
+      "turnover": 8.5167,
+      "open_num": null,
+      "seal_amount": 376258930.0,
+      "luv": 5313003400.0,
+      "first_time": 1796693493,
+      "first_hm": "09:31"
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "label": "2板",
+    "count": 5,
+    "stocks": [
+     {
+      "code": "000721",
+      "name": "西安饮食",
+      "pct": 9.9359,
+      "price": 6.86,
+      "board_type": "一字板",
+      "reason": "餐饮+资产出售+中华老字号+国企改革",
+      "turnover": 1.4684,
+      "open_num": null,
+      "seal_amount": 202886360.0,
+      "luv": 3514791700.0,
+      "first_time": 1796693100,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "600280",
+      "name": "中央商场",
+      "pct": 10.0629,
+      "price": 3.5,
+      "board_type": "换手板",
+      "reason": "百货零售+罗森便利+剥离亏损主体",
+      "turnover": 4.8971,
+      "open_num": null,
+      "seal_amount": 172155550.0,
+      "luv": 3949171800.0,
+      "first_time": 1796693401,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "002868",
+      "name": "绿康生化",
+      "pct": 9.9779,
+      "price": 19.95,
+      "board_type": "换手板",
+      "reason": "出售绿安生物+土地收储+兽药+合成生物",
+      "turnover": 1.2301,
+      "open_num": null,
+      "seal_amount": 71797856.0,
+      "luv": 2143292800.0,
+      "first_time": 1796693409,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "601579",
+      "name": "会稽山",
+      "pct": 9.9909,
+      "price": 24.22,
+      "board_type": "换手板",
+      "reason": "中高档黄酒+兰亭+酿酒",
+      "turnover": 10.3848,
+      "open_num": 1,
+      "seal_amount": 143434720.0,
+      "luv": 11612603800.0,
+      "first_time": 1796693622,
+      "first_hm": "09:33"
+     },
+     {
+      "code": "603273",
+      "name": "天元智能",
+      "pct": 9.9924,
+      "price": 14.53,
+      "board_type": "换手板",
+      "reason": "半导体阀门+收购上海科哲+蒸压加气装备+机器人集成",
+      "turnover": 2.8439,
+      "open_num": null,
+      "seal_amount": 73268193.0,
+      "luv": 3113973700.0,
+      "first_time": 1796693811,
+      "first_hm": "09:36"
+     }
+    ]
+   },
+   {
+    "level": 1,
+    "label": "首板",
+    "count": 42,
+    "stocks": [
+     {
+      "code": "600255",
+      "name": "鑫科材料",
+      "pct": 10.0775,
+      "price": 2.84,
+      "board_type": "一字板",
+      "reason": "高速铜连接+高端铜合金+国企改革",
+      "turnover": 1.9188,
+      "open_num": null,
+      "seal_amount": 174495440.0,
+      "luv": 5129457400.0,
+      "first_time": 1796693102,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "002692",
+      "name": "远程股份",
+      "pct": 10.1493,
+      "price": 3.69,
+      "board_type": "T字板",
+      "reason": "拟收购中复碳芯+电线电缆+无锡国资",
+      "turnover": 0.9055,
+      "open_num": null,
+      "seal_amount": 59134464.0,
+      "luv": 2648909600.0,
+      "first_time": 1796693400,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "603316",
+      "name": "诚邦股份",
+      "pct": 10.0427,
+      "price": 10.3,
+      "board_type": "换手板",
+      "reason": "半导体存储+企业级SSD+嵌入式存储扩产",
+      "turnover": 1.4467,
+      "open_num": null,
+      "seal_amount": 90140450.0,
+      "luv": 2721919200.0,
+      "first_time": 1796693441,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "000716",
+      "name": "黑芝麻",
+      "pct": 10.0365,
+      "price": 6.03,
+      "board_type": "换手板",
+      "reason": "黑色食养+健康食品+广西国资",
+      "turnover": 9.7198,
+      "open_num": null,
+      "seal_amount": 129614380.0,
+      "luv": 4453979200.0,
+      "first_time": 1796693475,
+      "first_hm": "09:31"
+     },
+     {
+      "code": "605388",
+      "name": "均瑶健康",
+      "pct": 9.9222,
+      "price": 5.65,
+      "board_type": "换手板",
+      "reason": "益生菌+菌株研发+出海",
+      "turnover": 1.2144,
+      "open_num": null,
+      "seal_amount": 66639264.0,
+      "luv": 3392734600.0,
+      "first_time": 1796693477,
+      "first_hm": "09:31"
+     },
+     {
+      "code": "603098",
+      "name": "森特股份",
+      "pct": 9.9783,
+      "price": 10.14,
+      "board_type": "换手板",
+      "reason": "BIPV+光储充+高管增持",
+      "turnover": 0.5906,
+      "open_num": null,
+      "seal_amount": 64452162.0,
+      "luv": 5463431800.0,
+      "first_time": 1796693524,
+      "first_hm": "09:32"
+     },
+     {
+      "code": "002467",
+      "name": "二六三",
+      "pct": 10.0239,
+      "price": 4.61,
+      "board_type": "换手板",
+      "reason": "海缆+网络安全+数据中心",
+      "turnover": 3.1212,
+      "open_num": null,
+      "seal_amount": 264525170.0,
+      "luv": 6305538600.0,
+      "first_time": 1796693544,
+      "first_hm": "09:32"
+     },
+     {
+      "code": "002843",
+      "name": "泰嘉股份",
+      "pct": 10.0,
+      "price": 16.94,
+      "board_type": "换手板",
+      "reason": "服务器电源+商业航天+锯切龙头+回购",
+      "turnover": 5.51,
+      "open_num": null,
+      "seal_amount": 245944910.0,
+      "luv": 4242307300.0,
+      "first_time": 1796693595,
+      "first_hm": "09:33"
+     },
+     {
+      "code": "002786",
+      "name": "银宝山新",
+      "pct": 9.9656,
+      "price": 6.4,
+      "board_type": "换手板",
+      "reason": "半导体装备+汽车模具+中央汇金",
+      "turnover": 1.0164,
+      "open_num": null,
+      "seal_amount": 103831885.0,
+      "luv": 3147912000.0,
+      "first_time": 1796693646,
+      "first_hm": "09:34"
+     },
+     {
+      "code": "605179",
+      "name": "一鸣食品",
+      "pct": 10.0056,
+      "price": 19.68,
+      "board_type": "换手板",
+      "reason": "",
+      "turnover": 5.1822,
+      "open_num": 1,
+      "seal_amount": 140076340.0,
+      "luv": 7891680000.0,
+      "first_time": 1796693674,
+      "first_hm": "09:34"
+     },
+     {
+      "code": "000525",
+      "name": "红太阳",
+      "pct": 10.0971,
+      "price": 5.67,
+      "board_type": "换手板",
+      "reason": "合成生物+农药+吡啶碱",
+      "turnover": 11.7958,
+      "open_num": null,
+      "seal_amount": 166016790.0,
+      "luv": 6303679200.0,
+      "first_time": 1796693868,
+      "first_hm": "09:37"
+     },
+     {
+      "code": "002872",
+      "name": "天圣制药",
+      "pct": 10.0,
+      "price": 7.48,
+      "board_type": "换手板",
+      "reason": "流感用药+仿制药一致性评价+撤销风险警示",
+      "turnover": 17.3262,
+      "open_num": null,
+      "seal_amount": 84366172.0,
+      "luv": 1607587600.0,
+      "first_time": 1796693946,
+      "first_hm": "09:39"
+     }
+    ]
+   }
+  ]
+ },
+ "hot_blocks": [
+  {
+   "name": "华为概念",
+   "pct": 1.2703,
+   "limit_up_num": 12,
+   "continuous": 3,
+   "top": "3天3板",
+   "days": 16,
+   "stocks": [
+    {
+     "code": "002855",
+     "name": "捷荣技术",
+     "first_time": 1796693406,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "603038",
+     "name": "华立股份",
+     "first_time": 1796693478,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "603098",
+     "name": "森特股份",
+     "first_time": 1796693524,
+     "first_hm": "09:32"
+    },
+    {
+     "code": "002843",
+     "name": "泰嘉股份",
+     "first_time": 1796693595,
+     "first_hm": "09:33"
+    },
+    {
+     "code": "002786",
+     "name": "银宝山新",
+     "first_time": 1796693646,
+     "first_hm": "09:34"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "first_time": 1796694156,
+     "first_hm": "09:42"
+    },
+    {
+     "code": "002897",
+     "name": "意华股份",
+     "first_time": 1796694303,
+     "first_hm": "09:45"
+    },
+    {
+     "code": "000889",
+     "name": "中嘉博创",
+     "first_time": 1796694483,
+     "first_hm": "09:48"
+    },
+    {
+     "code": "002272",
+     "name": "川润股份",
+     "first_time": 1796694615,
+     "first_hm": "09:50"
+    },
+    {
+     "code": "002331",
+     "name": "皖通科技",
+     "first_time": 1796694678,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "002456",
+     "name": "欧菲光",
+     "first_time": 1796694888,
+     "first_hm": "09:54"
+    },
+    {
+     "code": "600418",
+     "name": "江淮汽车",
+     "first_time": 1796697230,
+     "first_hm": "10:33"
+    }
+   ]
+  },
+  {
+   "name": "西部大开发",
+   "pct": 1.734,
+   "limit_up_num": 10,
+   "continuous": 2,
+   "top": "5天3板",
+   "days": 2,
+   "stocks": [
+    {
+     "code": "000721",
+     "name": "西安饮食",
+     "first_time": 1796693100,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "000716",
+     "name": "黑芝麻",
+     "first_time": 1796693475,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "002872",
+     "name": "天圣制药",
+     "first_time": 1796693946,
+     "first_hm": "09:39"
+    },
+    {
+     "code": "600505",
+     "name": "西昌电力",
+     "first_time": 1796693985,
+     "first_hm": "09:39"
+    },
+    {
+     "code": "000586",
+     "name": "汇源通信",
+     "first_time": 1796694084,
+     "first_hm": "09:41"
+    },
+    {
+     "code": "600391",
+     "name": "航发科技",
+     "first_time": 1796694248,
+     "first_hm": "09:44"
+    },
+    {
+     "code": "002272",
+     "name": "川润股份",
+     "first_time": 1796694615,
+     "first_hm": "09:50"
+    },
+    {
+     "code": "603169",
+     "name": "兰石重装",
+     "first_time": 1796694766,
+     "first_hm": "09:52"
+    },
+    {
+     "code": "300696",
+     "name": "爱乐达",
+     "first_time": 1796695374,
+     "first_hm": "10:02"
+    },
+    {
+     "code": "001337",
+     "name": "四川黄金",
+     "first_time": 1796695560,
+     "first_hm": "10:06"
+    }
+   ]
+  },
+  {
+   "name": "一带一路",
+   "pct": 1.4844,
+   "limit_up_num": 10,
+   "continuous": 4,
+   "top": "4天3板",
+   "days": 3,
+   "stocks": [
+    {
+     "code": "000716",
+     "name": "黑芝麻",
+     "first_time": 1796693475,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "000521",
+     "name": "长虹美菱",
+     "first_time": 1796693493,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "603098",
+     "name": "森特股份",
+     "first_time": 1796693524,
+     "first_hm": "09:32"
+    },
+    {
+     "code": "002467",
+     "name": "二六三",
+     "first_time": 1796693544,
+     "first_hm": "09:32"
+    },
+    {
+     "code": "002843",
+     "name": "泰嘉股份",
+     "first_time": 1796693595,
+     "first_hm": "09:33"
+    },
+    {
+     "code": "603273",
+     "name": "天元智能",
+     "first_time": 1796693811,
+     "first_hm": "09:36"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "first_time": 1796694156,
+     "first_hm": "09:42"
+    },
+    {
+     "code": "603169",
+     "name": "兰石重装",
+     "first_time": 1796694766,
+     "first_hm": "09:52"
+    },
+    {
+     "code": "600510",
+     "name": "黑牡丹",
+     "first_time": 1796696211,
+     "first_hm": "10:16"
+    },
+    {
+     "code": "001280",
+     "name": "中国铀业",
+     "first_time": 1796697156,
+     "first_hm": "10:32"
+    }
+   ]
+  },
+  {
+   "name": "2026中报预增",
+   "pct": 1.7797,
+   "limit_up_num": 9,
+   "continuous": 1,
+   "top": "3天3板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "600255",
+     "name": "鑫科材料",
+     "first_time": 1796693102,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "000716",
+     "name": "黑芝麻",
+     "first_time": 1796693475,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "603038",
+     "name": "华立股份",
+     "first_time": 1796693478,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "600505",
+     "name": "西昌电力",
+     "first_time": 1796693985,
+     "first_hm": "09:39"
+    },
+    {
+     "code": "301062",
+     "name": "上海艾录",
+     "first_time": 1796694576,
+     "first_hm": "09:49"
+    },
+    {
+     "code": "002338",
+     "name": "奥普光电",
+     "first_time": 1796695296,
+     "first_hm": "10:01"
+    },
+    {
+     "code": "001337",
+     "name": "四川黄金",
+     "first_time": 1796695560,
+     "first_hm": "10:06"
+    },
+    {
+     "code": "603051",
+     "name": "鹿山新材",
+     "first_time": 1796695654,
+     "first_hm": "10:07"
+    },
+    {
+     "code": "603663",
+     "name": "三祥新材",
+     "first_time": 1796697075,
+     "first_hm": "10:31"
+    }
+   ]
+  },
+  {
+   "name": "光伏概念",
+   "pct": 1.7583,
+   "limit_up_num": 9,
+   "continuous": 2,
+   "top": "4天3板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002692",
+     "name": "远程股份",
+     "first_time": 1796693400,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002868",
+     "name": "绿康生化",
+     "first_time": 1796693409,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "603098",
+     "name": "森特股份",
+     "first_time": 1796693524,
+     "first_hm": "09:32"
+    },
+    {
+     "code": "002843",
+     "name": "泰嘉股份",
+     "first_time": 1796693595,
+     "first_hm": "09:33"
+    },
+    {
+     "code": "600505",
+     "name": "西昌电力",
+     "first_time": 1796693985,
+     "first_hm": "09:39"
+    },
+    {
+     "code": "002897",
+     "name": "意华股份",
+     "first_time": 1796694303,
+     "first_hm": "09:45"
+    },
+    {
+     "code": "301062",
+     "name": "上海艾录",
+     "first_time": 1796694576,
+     "first_hm": "09:49"
+    },
+    {
+     "code": "603169",
+     "name": "兰石重装",
+     "first_time": 1796694766,
+     "first_hm": "09:52"
+    },
+    {
+     "code": "603051",
+     "name": "鹿山新材",
+     "first_time": 1796695654,
+     "first_hm": "10:07"
+    }
+   ]
+  },
+  {
+   "name": "消费电子概念",
+   "pct": 1.6446,
+   "limit_up_num": 9,
+   "continuous": 1,
+   "top": "3天3板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "600255",
+     "name": "鑫科材料",
+     "first_time": 1796693102,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002855",
+     "name": "捷荣技术",
+     "first_time": 1796693406,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "603316",
+     "name": "诚邦股份",
+     "first_time": 1796693441,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002843",
+     "name": "泰嘉股份",
+     "first_time": 1796693595,
+     "first_hm": "09:33"
+    },
+    {
+     "code": "002786",
+     "name": "银宝山新",
+     "first_time": 1796693646,
+     "first_hm": "09:34"
+    },
+    {
+     "code": "300991",
+     "name": "创益通",
+     "first_time": 1796694249,
+     "first_hm": "09:44"
+    },
+    {
+     "code": "002897",
+     "name": "意华股份",
+     "first_time": 1796694303,
+     "first_hm": "09:45"
+    },
+    {
+     "code": "002456",
+     "name": "欧菲光",
+     "first_time": 1796694888,
+     "first_hm": "09:54"
+    },
+    {
+     "code": "603011",
+     "name": "合锻智能",
+     "first_time": 1796695951,
+     "first_hm": "10:12"
+    }
+   ]
+  },
+  {
+   "name": "军工",
+   "pct": 2.2434,
+   "limit_up_num": 8,
+   "continuous": 0,
+   "top": "首板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002843",
+     "name": "泰嘉股份",
+     "first_time": 1796693595,
+     "first_hm": "09:33"
+    },
+    {
+     "code": "600391",
+     "name": "航发科技",
+     "first_time": 1796694248,
+     "first_hm": "09:44"
+    },
+    {
+     "code": "002272",
+     "name": "川润股份",
+     "first_time": 1796694615,
+     "first_hm": "09:50"
+    },
+    {
+     "code": "002297",
+     "name": "博云新材",
+     "first_time": 1796695068,
+     "first_hm": "09:57"
+    },
+    {
+     "code": "002338",
+     "name": "奥普光电",
+     "first_time": 1796695296,
+     "first_hm": "10:01"
+    },
+    {
+     "code": "300696",
+     "name": "爱乐达",
+     "first_time": 1796695374,
+     "first_hm": "10:02"
+    },
+    {
+     "code": "603011",
+     "name": "合锻智能",
+     "first_time": 1796695951,
+     "first_hm": "10:12"
+    },
+    {
+     "code": "001280",
+     "name": "中国铀业",
+     "first_time": 1796697156,
+     "first_hm": "10:32"
+    }
+   ]
+  },
+  {
+   "name": "新能源汽车",
+   "pct": 1.6167,
+   "limit_up_num": 8,
+   "continuous": 1,
+   "top": "4天2板",
+   "days": 2,
+   "stocks": [
+    {
+     "code": "002692",
+     "name": "远程股份",
+     "first_time": 1796693400,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002786",
+     "name": "银宝山新",
+     "first_time": 1796693646,
+     "first_hm": "09:34"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "first_time": 1796694156,
+     "first_hm": "09:42"
+    },
+    {
+     "code": "300991",
+     "name": "创益通",
+     "first_time": 1796694249,
+     "first_hm": "09:44"
+    },
+    {
+     "code": "002897",
+     "name": "意华股份",
+     "first_time": 1796694303,
+     "first_hm": "09:45"
+    },
+    {
+     "code": "603011",
+     "name": "合锻智能",
+     "first_time": 1796695951,
+     "first_hm": "10:12"
+    },
+    {
+     "code": "600418",
+     "name": "江淮汽车",
+     "first_time": 1796697230,
+     "first_hm": "10:33"
+    },
+    {
+     "code": "603178",
+     "name": "圣龙股份",
+     "first_time": 1796697376,
+     "first_hm": "10:36"
+    }
+   ]
+  },
+  {
+   "name": "数据中心(AIDC)",
+   "pct": 1.3827,
+   "limit_up_num": 8,
+   "continuous": 1,
+   "top": "4天2板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "603316",
+     "name": "诚邦股份",
+     "first_time": 1796693441,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002467",
+     "name": "二六三",
+     "first_time": 1796693544,
+     "first_hm": "09:32"
+    },
+    {
+     "code": "002843",
+     "name": "泰嘉股份",
+     "first_time": 1796693595,
+     "first_hm": "09:33"
+    },
+    {
+     "code": "603803",
+     "name": "瑞斯康达",
+     "first_time": 1796694076,
+     "first_hm": "09:41"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "first_time": 1796694156,
+     "first_hm": "09:42"
+    },
+    {
+     "code": "300991",
+     "name": "创益通",
+     "first_time": 1796694249,
+     "first_hm": "09:44"
+    },
+    {
+     "code": "002897",
+     "name": "意华股份",
+     "first_time": 1796694303,
+     "first_hm": "09:45"
+    },
+    {
+     "code": "002272",
+     "name": "川润股份",
+     "first_time": 1796694615,
+     "first_hm": "09:50"
+    }
+   ]
+  },
+  {
+   "name": "核电",
+   "pct": 2.1764,
+   "limit_up_num": 7,
+   "continuous": 2,
+   "top": "4天3板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002692",
+     "name": "远程股份",
+     "first_time": 1796693400,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "first_time": 1796694156,
+     "first_hm": "09:42"
+    },
+    {
+     "code": "002272",
+     "name": "川润股份",
+     "first_time": 1796694615,
+     "first_hm": "09:50"
+    },
+    {
+     "code": "603169",
+     "name": "兰石重装",
+     "first_time": 1796694766,
+     "first_hm": "09:52"
+    },
+    {
+     "code": "603011",
+     "name": "合锻智能",
+     "first_time": 1796695951,
+     "first_hm": "10:12"
+    },
+    {
+     "code": "603663",
+     "name": "三祥新材",
+     "first_time": 1796697075,
+     "first_hm": "10:31"
+    },
+    {
+     "code": "001280",
+     "name": "中国铀业",
+     "first_time": 1796697156,
+     "first_hm": "10:32"
+    }
+   ]
+  },
+  {
+   "name": "商业航天",
+   "pct": 2.0379,
+   "limit_up_num": 7,
+   "continuous": 1,
+   "top": "4天3板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002843",
+     "name": "泰嘉股份",
+     "first_time": 1796693595,
+     "first_hm": "09:33"
+    },
+    {
+     "code": "301062",
+     "name": "上海艾录",
+     "first_time": 1796694576,
+     "first_hm": "09:49"
+    },
+    {
+     "code": "603169",
+     "name": "兰石重装",
+     "first_time": 1796694766,
+     "first_hm": "09:52"
+    },
+    {
+     "code": "002297",
+     "name": "博云新材",
+     "first_time": 1796695068,
+     "first_hm": "09:57"
+    },
+    {
+     "code": "002338",
+     "name": "奥普光电",
+     "first_time": 1796695296,
+     "first_hm": "10:01"
+    },
+    {
+     "code": "603051",
+     "name": "鹿山新材",
+     "first_time": 1796695654,
+     "first_hm": "10:07"
+    },
+    {
+     "code": "603011",
+     "name": "合锻智能",
+     "first_time": 1796695951,
+     "first_hm": "10:12"
+    }
+   ]
+  },
+  {
+   "name": "专精特新",
+   "pct": 2.004,
+   "limit_up_num": 7,
+   "continuous": 1,
+   "top": "4天2板",
+   "days": 2,
+   "stocks": [
+    {
+     "code": "002692",
+     "name": "远程股份",
+     "first_time": 1796693400,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "603098",
+     "name": "森特股份",
+     "first_time": 1796693524,
+     "first_hm": "09:32"
+    },
+    {
+     "code": "000586",
+     "name": "汇源通信",
+     "first_time": 1796694084,
+     "first_hm": "09:41"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "first_time": 1796694156,
+     "first_hm": "09:42"
+    },
+    {
+     "code": "300991",
+     "name": "创益通",
+     "first_time": 1796694249,
+     "first_hm": "09:44"
+    },
+    {
+     "code": "002338",
+     "name": "奥普光电",
+     "first_time": 1796695296,
+     "first_hm": "10:01"
+    },
+    {
+     "code": "603663",
+     "name": "三祥新材",
+     "first_time": 1796697075,
+     "first_hm": "10:31"
+    }
+   ]
+  },
+  {
+   "name": "小米概念",
+   "pct": 1.6107,
+   "limit_up_num": 7,
+   "continuous": 2,
+   "top": "3天3板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "000521",
+     "name": "长虹美菱",
+     "first_time": 1796693493,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "002467",
+     "name": "二六三",
+     "first_time": 1796693544,
+     "first_hm": "09:32"
+    },
+    {
+     "code": "002786",
+     "name": "银宝山新",
+     "first_time": 1796693646,
+     "first_hm": "09:34"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "first_time": 1796694156,
+     "first_hm": "09:42"
+    },
+    {
+     "code": "002897",
+     "name": "意华股份",
+     "first_time": 1796694303,
+     "first_hm": "09:45"
+    },
+    {
+     "code": "000889",
+     "name": "中嘉博创",
+     "first_time": 1796694483,
+     "first_hm": "09:48"
+    },
+    {
+     "code": "002456",
+     "name": "欧菲光",
+     "first_time": 1796694888,
+     "first_hm": "09:54"
+    }
+   ]
+  },
+  {
+   "name": "芯片概念",
+   "pct": 1.5807,
+   "limit_up_num": 7,
+   "continuous": 1,
+   "top": "4天2板",
+   "days": 9,
+   "stocks": [
+    {
+     "code": "002692",
+     "name": "远程股份",
+     "first_time": 1796693400,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "603316",
+     "name": "诚邦股份",
+     "first_time": 1796693441,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002786",
+     "name": "银宝山新",
+     "first_time": 1796693646,
+     "first_hm": "09:34"
+    },
+    {
+     "code": "603803",
+     "name": "瑞斯康达",
+     "first_time": 1796694076,
+     "first_hm": "09:41"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "first_time": 1796694156,
+     "first_hm": "09:42"
+    },
+    {
+     "code": "002338",
+     "name": "奥普光电",
+     "first_time": 1796695296,
+     "first_hm": "10:01"
+    },
+    {
+     "code": "603663",
+     "name": "三祥新材",
+     "first_time": 1796697075,
+     "first_hm": "10:31"
+    }
+   ]
+  },
+  {
+   "name": "储能",
+   "pct": 1.4962,
+   "limit_up_num": 7,
+   "continuous": 2,
+   "top": "4天3板",
+   "days": 2,
+   "stocks": [
+    {
+     "code": "002692",
+     "name": "远程股份",
+     "first_time": 1796693400,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002855",
+     "name": "捷荣技术",
+     "first_time": 1796693406,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "000716",
+     "name": "黑芝麻",
+     "first_time": 1796693475,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "603098",
+     "name": "森特股份",
+     "first_time": 1796693524,
+     "first_hm": "09:32"
+    },
+    {
+     "code": "002843",
+     "name": "泰嘉股份",
+     "first_time": 1796693595,
+     "first_hm": "09:33"
+    },
+    {
+     "code": "002272",
+     "name": "川润股份",
+     "first_time": 1796694615,
+     "first_hm": "09:50"
+    },
+    {
+     "code": "603169",
+     "name": "兰石重装",
+     "first_time": 1796694766,
+     "first_hm": "09:52"
+    }
+   ]
+  },
+  {
+   "name": "机器人概念",
+   "pct": 1.4378,
+   "limit_up_num": 7,
+   "continuous": 2,
+   "top": "4天3板",
+   "days": 2,
+   "stocks": [
+    {
+     "code": "002786",
+     "name": "银宝山新",
+     "first_time": 1796693646,
+     "first_hm": "09:34"
+    },
+    {
+     "code": "603273",
+     "name": "天元智能",
+     "first_time": 1796693811,
+     "first_hm": "09:36"
+    },
+    {
+     "code": "002272",
+     "name": "川润股份",
+     "first_time": 1796694615,
+     "first_hm": "09:50"
+    },
+    {
+     "code": "603169",
+     "name": "兰石重装",
+     "first_time": 1796694766,
+     "first_hm": "09:52"
+    },
+    {
+     "code": "002456",
+     "name": "欧菲光",
+     "first_time": 1796694888,
+     "first_hm": "09:54"
+    },
+    {
+     "code": "002338",
+     "name": "奥普光电",
+     "first_time": 1796695296,
+     "first_hm": "10:01"
+    },
+    {
+     "code": "603178",
+     "name": "圣龙股份",
+     "first_time": 1796697376,
+     "first_hm": "10:36"
+    }
+   ]
+  },
+  {
+   "name": "氢能源",
+   "pct": 1.7567,
+   "limit_up_num": 6,
+   "continuous": 2,
+   "top": "4天3板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "603273",
+     "name": "天元智能",
+     "first_time": 1796693811,
+     "first_hm": "09:36"
+    },
+    {
+     "code": "002272",
+     "name": "川润股份",
+     "first_time": 1796694615,
+     "first_hm": "09:50"
+    },
+    {
+     "code": "603169",
+     "name": "兰石重装",
+     "first_time": 1796694766,
+     "first_hm": "09:52"
+    },
+    {
+     "code": "603051",
+     "name": "鹿山新材",
+     "first_time": 1796695654,
+     "first_hm": "10:07"
+    },
+    {
+     "code": "603011",
+     "name": "合锻智能",
+     "first_time": 1796695951,
+     "first_hm": "10:12"
+    },
+    {
+     "code": "603663",
+     "name": "三祥新材",
+     "first_time": 1796697075,
+     "first_hm": "10:31"
+    }
+   ]
+  },
+  {
+   "name": "比亚迪概念",
+   "pct": 1.6365,
+   "limit_up_num": 6,
+   "continuous": 0,
+   "top": "首板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002786",
+     "name": "银宝山新",
+     "first_time": 1796693646,
+     "first_hm": "09:34"
+    },
+    {
+     "code": "300991",
+     "name": "创益通",
+     "first_time": 1796694249,
+     "first_hm": "09:44"
+    },
+    {
+     "code": "002897",
+     "name": "意华股份",
+     "first_time": 1796694303,
+     "first_hm": "09:45"
+    },
+    {
+     "code": "603051",
+     "name": "鹿山新材",
+     "first_time": 1796695654,
+     "first_hm": "10:07"
+    },
+    {
+     "code": "603011",
+     "name": "合锻智能",
+     "first_time": 1796695951,
+     "first_hm": "10:12"
+    },
+    {
+     "code": "603178",
+     "name": "圣龙股份",
+     "first_time": 1796697376,
+     "first_hm": "10:36"
+    }
+   ]
+  },
+  {
+   "name": "低空经济",
+   "pct": 1.5655,
+   "limit_up_num": 6,
+   "continuous": 0,
+   "top": "首板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002467",
+     "name": "二六三",
+     "first_time": 1796693544,
+     "first_hm": "09:32"
+    },
+    {
+     "code": "002272",
+     "name": "川润股份",
+     "first_time": 1796694615,
+     "first_hm": "09:50"
+    },
+    {
+     "code": "002338",
+     "name": "奥普光电",
+     "first_time": 1796695296,
+     "first_hm": "10:01"
+    },
+    {
+     "code": "300696",
+     "name": "爱乐达",
+     "first_time": 1796695374,
+     "first_hm": "10:02"
+    },
+    {
+     "code": "600418",
+     "name": "江淮汽车",
+     "first_time": 1796697230,
+     "first_hm": "10:33"
+    },
+    {
+     "code": "603178",
+     "name": "圣龙股份",
+     "first_time": 1796697376,
+     "first_hm": "10:36"
+    }
+   ]
+  },
+  {
+   "name": "5G",
+   "pct": 1.2697,
+   "limit_up_num": 6,
+   "continuous": 0,
+   "top": "首板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002786",
+     "name": "银宝山新",
+     "first_time": 1796693646,
+     "first_hm": "09:34"
+    },
+    {
+     "code": "603803",
+     "name": "瑞斯康达",
+     "first_time": 1796694076,
+     "first_hm": "09:41"
+    },
+    {
+     "code": "000586",
+     "name": "汇源通信",
+     "first_time": 1796694084,
+     "first_hm": "09:41"
+    },
+    {
+     "code": "300991",
+     "name": "创益通",
+     "first_time": 1796694249,
+     "first_hm": "09:44"
+    },
+    {
+     "code": "002897",
+     "name": "意华股份",
+     "first_time": 1796694303,
+     "first_hm": "09:45"
+    },
+    {
+     "code": "000889",
+     "name": "中嘉博创",
+     "first_time": 1796694483,
+     "first_hm": "09:48"
+    }
+   ]
+  }
+ ],
+ "funds": {
+  "margin": {
+   "date": "2026-12-07",
+   "fin_balance": 21880.13,
+   "margin_balance": 22182.43,
+   "fin_buy_amt": 1413.62,
+   "fin_chg": -46.94
+  },
+  "north": {
+   "deal_amt": 2249.11,
+   "net": null,
+   "date": "2026-12-07"
+  }
+ },
+ "commodities": {
+  "sp500": [
+   {
+    "date": "2026-07-31",
+    "close": 7489.72
+   },
+   {
+    "date": "2026-08-03",
+    "close": 7600.5
+   },
+   {
+    "date": "2026-08-04",
+    "close": 7736.52
+   },
+   {
+    "date": "2026-08-05",
+    "close": 7723.55
+   },
+   {
+    "date": "2026-08-06",
+    "close": 7709.96
+   },
+   {
+    "date": "2026-08-07",
+    "close": 7757.64
+   },
+   {
+    "date": "2026-08-10",
+    "close": 7753.11
+   },
+   {
+    "date": "2026-08-11",
+    "close": 7728.2
+   },
+   {
+    "date": "2026-08-12",
+    "close": 7748.5
+   },
+   {
+    "date": "2026-08-13",
+    "close": 7798.99
+   },
+   {
+    "date": "2026-08-14",
+    "close": 7785.76
+   },
+   {
+    "date": "2026-08-17",
+    "close": 7745.06
+   },
+   {
+    "date": "2026-08-18",
+    "close": 7691.76
+   },
+   {
+    "date": "2026-08-19",
+    "close": 7707.98
+   },
+   {
+    "date": "2026-08-20",
+    "close": 7641.16
+   },
+   {
+    "date": "2026-08-21",
+    "close": 7674.37
+   },
+   {
+    "date": "2026-08-24",
+    "close": 7652.86
+   },
+   {
+    "date": "2026-08-25",
+    "close": 7677.28
+   },
+   {
+    "date": "2026-08-26",
+    "close": 7675.7
+   },
+   {
+    "date": "2026-08-27",
+    "close": 7730.99
+   },
+   {
+    "date": "2026-08-28",
+    "close": 7711.76
+   },
+   {
+    "date": "2026-08-31",
+    "close": 7686.14
+   },
+   {
+    "date": "2026-09-01",
+    "close": 7631.47
+   },
+   {
+    "date": "2026-09-02",
+    "close": 7666.6
+   },
+   {
+    "date": "2026-09-03",
+    "close": 7747.71
+   },
+   {
+    "date": "2026-09-04",
+    "close": 7718.6
+   },
+   {
+    "date": "2026-09-08",
+    "close": 7673.52
+   },
+   {
+    "date": "2026-09-09",
+    "close": 7636.36
+   },
+   {
+    "date": "2026-09-10",
+    "close": 7591.7
+   },
+   {
+    "date": "2026-09-11",
+    "close": 7656.98
+   },
+   {
+    "date": "2026-09-14",
+    "close": 7619.98
+   },
+   {
+    "date": "2026-09-15",
+    "close": 7585.73
+   },
+   {
+    "date": "2026-09-16",
+    "close": 7551.81
+   },
+   {
+    "date": "2026-09-17",
+    "close": 7637.76
+   },
+   {
+    "date": "2026-09-18",
+    "close": 7650.5
+   },
+   {
+    "date": "2026-09-21",
+    "close": 7764.7
+   },
+   {
+    "date": "2026-09-22",
+    "close": 7764.64
+   },
+   {
+    "date": "2026-09-23",
+    "close": 7706.03
+   },
+   {
+    "date": "2026-09-24",
+    "close": 7704.13
+   },
+   {
+    "date": "2026-09-25",
+    "close": 7743.41
+   },
+   {
+    "date": "2026-09-28",
+    "close": 7683.69
+   },
+   {
+    "date": "2026-09-29",
+    "close": 7670.84
+   },
+   {
+    "date": "2026-09-30",
+    "close": 7651.54
+   },
+   {
+    "date": "2026-10-01",
+    "close": 7666.45
+   },
+   {
+    "date": "2026-10-02",
+    "close": 7722.72
+   },
+   {
+    "date": "2026-10-05",
+    "close": 7773.95
+   },
+   {
+    "date": "2026-10-06",
+    "close": 7818.93
+   },
+   {
+    "date": "2026-10-07",
+    "close": 7801.77
+   },
+   {
+    "date": "2026-10-08",
+    "close": 7765.36
+   },
+   {
+    "date": "2026-10-09",
+    "close": 7811.54
+   },
+   {
+    "date": "2026-10-12",
+    "close": 7807.24
+   },
+   {
+    "date": "2026-10-13",
+    "close": 7805.45
+   },
+   {
+    "date": "2026-10-14",
+    "close": 7718.94
+   },
+   {
+    "date": "2026-10-15",
+    "close": 7744.06
+   },
+   {
+    "date": "2026-10-16",
+    "close": 7659.44
+   },
+   {
+    "date": "2026-10-19",
+    "close": 7690.73
+   },
+   {
+    "date": "2026-10-20",
+    "close": 7712.57
+   },
+   {
+    "date": "2026-10-21",
+    "close": 7757.17
+   },
+   {
+    "date": "2026-10-22",
+    "close": 7663.43
+   },
+   {
+    "date": "2026-10-23",
+    "close": 7623.68
+   },
+   {
+    "date": "2026-10-26",
+    "close": 7676.77
+   },
+   {
+    "date": "2026-10-27",
+    "close": 7722.6
+   },
+   {
+    "date": "2026-10-28",
+    "close": 7743.98
+   },
+   {
+    "date": "2026-10-29",
+    "close": 7720.39
+   },
+   {
+    "date": "2026-10-30",
+    "close": 7580.07
+   },
+   {
+    "date": "2026-11-02",
+    "close": 7541.4
+   },
+   {
+    "date": "2026-11-03",
+    "close": 7568.92
+   },
+   {
+    "date": "2026-11-04",
+    "close": 7688.62
+   },
+   {
+    "date": "2026-11-05",
+    "close": 7353.73
+   },
+   {
+    "date": "2026-11-06",
+    "close": 7376.86
+   },
+   {
+    "date": "2026-11-09",
+    "close": 7549.94
+   },
+   {
+    "date": "2026-11-10",
+    "close": 7520.93
+   },
+   {
+    "date": "2026-11-11",
+    "close": 7619.38
+   },
+   {
+    "date": "2026-11-12",
+    "close": 7592.4
+   },
+   {
+    "date": "2026-11-13",
+    "close": 7561.67
+   },
+   {
+    "date": "2026-11-16",
+    "close": 7416.59
+   },
+   {
+    "date": "2026-11-17",
+    "close": 7340.53
+   },
+   {
+    "date": "2026-11-18",
+    "close": 7323.63
+   },
+   {
+    "date": "2026-11-19",
+    "close": 7175.83
+   },
+   {
+    "date": "2026-11-20",
+    "close": 6910.39
+   },
+   {
+    "date": "2026-11-23",
+    "close": 7237.17
+   },
+   {
+    "date": "2026-11-24",
+    "close": 7201.09
+   },
+   {
+    "date": "2026-11-25",
+    "close": 7182.78
+   },
+   {
+    "date": "2026-11-27",
+    "close": 7297.49
+   },
+   {
+    "date": "2026-11-30",
+    "close": 7344.73
+   },
+   {
+    "date": "2026-12-01",
+    "close": 7404.2
+   },
+   {
+    "date": "2026-12-02",
+    "close": 7401.26
+   },
+   {
+    "date": "2026-12-03",
+    "close": 7405.98
+   },
+   {
+    "date": "2026-12-04",
+    "close": 7297.07
+   },
+   {
+    "date": "2026-12-07",
+    "close": 7222.54
+   }
+  ],
+  "brent": [
+   {
+    "date": "2026-08-05",
+    "close": 79.47
+   },
+   {
+    "date": "2026-08-06",
+    "close": 83.08
+   },
+   {
+    "date": "2026-08-07",
+    "close": 82.31
+   },
+   {
+    "date": "2026-08-10",
+    "close": 87.88
+   },
+   {
+    "date": "2026-08-11",
+    "close": 89.3
+   },
+   {
+    "date": "2026-08-12",
+    "close": 88.46
+   },
+   {
+    "date": "2026-08-13",
+    "close": 86.95
+   },
+   {
+    "date": "2026-08-14",
+    "close": 88.66
+   },
+   {
+    "date": "2026-08-17",
+    "close": 91.07
+   },
+   {
+    "date": "2026-08-18",
+    "close": 91.33
+   },
+   {
+    "date": "2026-08-19",
+    "close": 91.58
+   },
+   {
+    "date": "2026-08-20",
+    "close": 93.2
+   },
+   {
+    "date": "2026-08-21",
+    "close": 91.94
+   },
+   {
+    "date": "2026-08-24",
+    "close": 90.29
+   },
+   {
+    "date": "2026-08-25",
+    "close": 85.79
+   },
+   {
+    "date": "2026-08-26",
+    "close": 86.62
+   },
+   {
+    "date": "2026-08-27",
+    "close": 88.44
+   },
+   {
+    "date": "2026-08-28",
+    "close": 88.27
+   },
+   {
+    "date": "2026-08-31",
+    "close": 90.67
+   },
+   {
+    "date": "2026-09-01",
+    "close": 95.11
+   },
+   {
+    "date": "2026-09-02",
+    "close": 95.25
+   },
+   {
+    "date": "2026-09-03",
+    "close": 95.86
+   },
+   {
+    "date": "2026-09-04",
+    "close": 95.85
+   },
+   {
+    "date": "2026-09-07",
+    "close": 97.26
+   },
+   {
+    "date": "2026-09-08",
+    "close": 99.33
+   },
+   {
+    "date": "2026-09-09",
+    "close": 101.74
+   },
+   {
+    "date": "2026-09-10",
+    "close": 109.27
+   },
+   {
+    "date": "2026-09-11",
+    "close": 103.78
+   },
+   {
+    "date": "2026-09-14",
+    "close": 106.39
+   },
+   {
+    "date": "2026-09-15",
+    "close": 108.48
+   },
+   {
+    "date": "2026-09-16",
+    "close": 105.42
+   },
+   {
+    "date": "2026-09-17",
+    "close": 99.46
+   },
+   {
+    "date": "2026-09-18",
+    "close": 99.03
+   },
+   {
+    "date": "2026-09-21",
+    "close": 95.99
+   },
+   {
+    "date": "2026-09-22",
+    "close": 94.72
+   },
+   {
+    "date": "2026-09-23",
+    "close": 98.36
+   },
+   {
+    "date": "2026-09-24",
+    "close": 100.21
+   },
+   {
+    "date": "2026-09-25",
+    "close": 97.43
+   },
+   {
+    "date": "2026-09-28",
+    "close": 98.63
+   },
+   {
+    "date": "2026-09-29",
+    "close": 95.69
+   },
+   {
+    "date": "2026-09-30",
+    "close": 97.86
+   },
+   {
+    "date": "2026-10-01",
+    "close": 103.05
+   },
+   {
+    "date": "2026-10-02",
+    "close": 102.61
+   },
+   {
+    "date": "2026-10-05",
+    "close": 100.23
+   },
+   {
+    "date": "2026-10-06",
+    "close": 101.03
+   },
+   {
+    "date": "2026-10-07",
+    "close": 101.1
+   },
+   {
+    "date": "2026-10-08",
+    "close": 104.04
+   },
+   {
+    "date": "2026-10-09",
+    "close": 104.42
+   },
+   {
+    "date": "2026-10-12",
+    "close": 106.13
+   },
+   {
+    "date": "2026-10-13",
+    "close": 106.2
+   },
+   {
+    "date": "2026-10-14",
+    "close": 106.1
+   },
+   {
+    "date": "2026-10-15",
+    "close": 105.64
+   },
+   {
+    "date": "2026-10-16",
+    "close": 109.64
+   },
+   {
+    "date": "2026-10-19",
+    "close": 109.15
+   },
+   {
+    "date": "2026-10-20",
+    "close": 109.01
+   },
+   {
+    "date": "2026-10-21",
+    "close": 109.9
+   },
+   {
+    "date": "2026-10-22",
+    "close": 112.96
+   },
+   {
+    "date": "2026-10-23",
+    "close": 112.08
+   },
+   {
+    "date": "2026-10-26",
+    "close": 110.17
+   },
+   {
+    "date": "2026-10-27",
+    "close": 109.67
+   },
+   {
+    "date": "2026-10-28",
+    "close": 110.66
+   },
+   {
+    "date": "2026-10-29",
+    "close": 111.51
+   },
+   {
+    "date": "2026-10-30",
+    "close": 113.4
+   },
+   {
+    "date": "2026-11-02",
+    "close": 104.17
+   },
+   {
+    "date": "2026-11-03",
+    "close": 104.23
+   },
+   {
+    "date": "2026-11-04",
+    "close": 94.55
+   },
+   {
+    "date": "2026-11-05",
+    "close": 99.32
+   },
+   {
+    "date": "2026-11-06",
+    "close": 97.92
+   },
+   {
+    "date": "2026-11-09",
+    "close": 92.26
+   },
+   {
+    "date": "2026-11-10",
+    "close": 91.96
+   },
+   {
+    "date": "2026-11-11",
+    "close": 92.58
+   },
+   {
+    "date": "2026-11-12",
+    "close": 95.95
+   },
+   {
+    "date": "2026-11-13",
+    "close": 96.29
+   },
+   {
+    "date": "2026-11-16",
+    "close": 91.74
+   },
+   {
+    "date": "2026-11-17",
+    "close": 93.43
+   },
+   {
+    "date": "2026-11-18",
+    "close": 91.43
+   },
+   {
+    "date": "2026-11-19",
+    "close": 92.58
+   },
+   {
+    "date": "2026-11-20",
+    "close": 92.48
+   },
+   {
+    "date": "2026-11-23",
+    "close": 86.7
+   },
+   {
+    "date": "2026-11-24",
+    "close": 88.35
+   },
+   {
+    "date": "2026-11-25",
+    "close": 90.7
+   },
+   {
+    "date": "2026-11-26",
+    "close": 91.7
+   },
+   {
+    "date": "2026-11-27",
+    "close": 90.74
+   },
+   {
+    "date": "2026-11-30",
+    "close": 90.62
+   },
+   {
+    "date": "2026-12-01",
+    "close": 94.76
+   },
+   {
+    "date": "2026-12-02",
+    "close": 95.76
+   },
+   {
+    "date": "2026-12-03",
+    "close": 92.89
+   },
+   {
+    "date": "2026-12-04",
+    "close": 90.75
+   },
+   {
+    "date": "2026-12-07",
+    "close": 89.55
+   },
+   {
+    "date": "2026-12-08",
+    "close": 89.45
+   }
+  ],
+  "gold": [
+   {
+    "date": "2026-08-05",
+    "close": 4307.7
+   },
+   {
+    "date": "2026-08-06",
+    "close": 4298.4
+   },
+   {
+    "date": "2026-08-07",
+    "close": 4400.8
+   },
+   {
+    "date": "2026-08-10",
+    "close": 4448.5
+   },
+   {
+    "date": "2026-08-11",
+    "close": 4427.7
+   },
+   {
+    "date": "2026-08-12",
+    "close": 4468.6
+   },
+   {
+    "date": "2026-08-13",
+    "close": 4406.7
+   },
+   {
+    "date": "2026-08-14",
+    "close": 4431.9
+   },
+   {
+    "date": "2026-08-17",
+    "close": 4473.1
+   },
+   {
+    "date": "2026-08-18",
+    "close": 4389.4
+   },
+   {
+    "date": "2026-08-19",
+    "close": 4580.7
+   },
+   {
+    "date": "2026-08-20",
+    "close": 4574.8
+   },
+   {
+    "date": "2026-08-21",
+    "close": 4661.6
+   },
+   {
+    "date": "2026-08-24",
+    "close": 4709.7
+   },
+   {
+    "date": "2026-08-25",
+    "close": 4715.7
+   },
+   {
+    "date": "2026-08-26",
+    "close": 4647.8
+   },
+   {
+    "date": "2026-08-27",
+    "close": 4654.5
+   },
+   {
+    "date": "2026-08-28",
+    "close": 4503.8
+   },
+   {
+    "date": "2026-08-31",
+    "close": 4497.3
+   },
+   {
+    "date": "2026-09-01",
+    "close": 4375.7
+   },
+   {
+    "date": "2026-09-02",
+    "close": 4434.0
+   },
+   {
+    "date": "2026-09-03",
+    "close": 4519.9
+   },
+   {
+    "date": "2026-09-04",
+    "close": 4477.1
+   },
+   {
+    "date": "2026-09-07",
+    "close": 4451.9
+   },
+   {
+    "date": "2026-09-08",
+    "close": 4400.0
+   },
+   {
+    "date": "2026-09-09",
+    "close": 4446.9
+   },
+   {
+    "date": "2026-09-10",
+    "close": 4358.3
+   },
+   {
+    "date": "2026-09-11",
+    "close": 4390.0
+   },
+   {
+    "date": "2026-09-14",
+    "close": 4339.7
+   },
+   {
+    "date": "2026-09-15",
+    "close": 4333.4
+   },
+   {
+    "date": "2026-09-16",
+    "close": 4302.4
+   },
+   {
+    "date": "2026-09-17",
+    "close": 4380.6
+   },
+   {
+    "date": "2026-09-18",
+    "close": 4415.9
+   },
+   {
+    "date": "2026-09-21",
+    "close": 4380.8
+   },
+   {
+    "date": "2026-09-22",
+    "close": 4395.8
+   },
+   {
+    "date": "2026-09-23",
+    "close": 4322.7
+   },
+   {
+    "date": "2026-09-24",
+    "close": 4310.0
+   },
+   {
+    "date": "2026-09-25",
+    "close": 4320.3
+   },
+   {
+    "date": "2026-09-28",
+    "close": 4148.4
+   },
+   {
+    "date": "2026-09-29",
+    "close": 4214.8
+   },
+   {
+    "date": "2026-09-30",
+    "close": 4188.9
+   },
+   {
+    "date": "2026-10-01",
+    "close": 4207.4
+   },
+   {
+    "date": "2026-10-02",
+    "close": 4171.7
+   },
+   {
+    "date": "2026-10-05",
+    "close": 4167.3
+   },
+   {
+    "date": "2026-10-06",
+    "close": 4192.7
+   },
+   {
+    "date": "2026-10-07",
+    "close": 4136.6
+   },
+   {
+    "date": "2026-10-08",
+    "close": 4158.1
+   },
+   {
+    "date": "2026-10-09",
+    "close": 4220.0
+   },
+   {
+    "date": "2026-10-12",
+    "close": 4195.7
+   },
+   {
+    "date": "2026-10-13",
+    "close": 4184.2
+   },
+   {
+    "date": "2026-10-14",
+    "close": 4127.0
+   },
+   {
+    "date": "2026-10-15",
+    "close": 4192.5
+   },
+   {
+    "date": "2026-10-16",
+    "close": 4186.5
+   },
+   {
+    "date": "2026-10-19",
+    "close": 4160.2
+   },
+   {
+    "date": "2026-10-20",
+    "close": 4142.6
+   },
+   {
+    "date": "2026-10-21",
+    "close": 4159.3
+   },
+   {
+    "date": "2026-10-22",
+    "close": 4039.8
+   },
+   {
+    "date": "2026-10-23",
+    "close": 4009.5
+   },
+   {
+    "date": "2026-10-26",
+    "close": 4030.8
+   },
+   {
+    "date": "2026-10-27",
+    "close": 4073.1
+   },
+   {
+    "date": "2026-10-28",
+    "close": 4081.1
+   },
+   {
+    "date": "2026-10-29",
+    "close": 4033.2
+   },
+   {
+    "date": "2026-10-30",
+    "close": 3884.4
+   },
+   {
+    "date": "2026-11-02",
+    "close": 3956.4
+   },
+   {
+    "date": "2026-11-03",
+    "close": 3940.0
+   },
+   {
+    "date": "2026-11-04",
+    "close": 4072.0
+   },
+   {
+    "date": "2026-11-05",
+    "close": 4097.8
+   },
+   {
+    "date": "2026-11-06",
+    "close": 4079.6
+   },
+   {
+    "date": "2026-11-09",
+    "close": 4149.5
+   },
+   {
+    "date": "2026-11-10",
+    "close": 4040.2
+   },
+   {
+    "date": "2026-11-11",
+    "close": 3994.2
+   },
+   {
+    "date": "2026-11-12",
+    "close": 3881.7
+   },
+   {
+    "date": "2026-11-13",
+    "close": 3887.6
+   },
+   {
+    "date": "2026-11-16",
+    "close": 3858.9
+   },
+   {
+    "date": "2026-11-17",
+    "close": 3851.3
+   },
+   {
+    "date": "2026-11-18",
+    "close": 3727.8
+   },
+   {
+    "date": "2026-11-19",
+    "close": 3627.8
+   },
+   {
+    "date": "2026-11-20",
+    "close": 3538.5
+   },
+   {
+    "date": "2026-11-23",
+    "close": 3665.6
+   },
+   {
+    "date": "2026-11-24",
+    "close": 3583.7
+   },
+   {
+    "date": "2026-11-25",
+    "close": 3617.4
+   },
+   {
+    "date": "2026-11-26",
+    "close": 3593.1
+   },
+   {
+    "date": "2026-11-27",
+    "close": 3681.1
+   },
+   {
+    "date": "2026-11-30",
+    "close": 3652.8
+   },
+   {
+    "date": "2026-12-01",
+    "close": 3632.0
+   },
+   {
+    "date": "2026-12-02",
+    "close": 3686.0
+   },
+   {
+    "date": "2026-12-03",
+    "close": 3758.4
+   },
+   {
+    "date": "2026-12-04",
+    "close": 3820.0
+   },
+   {
+    "date": "2026-12-07",
+    "close": 3805.4
+   },
+   {
+    "date": "2026-12-08",
+    "close": 3813.3
+   }
+  ]
+ },
+ "updated_at": "2026-12-08 10:45:22",
+ "archived_at": "2026-12-08 10:45:23"
+}
