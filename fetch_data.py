@@ -1047,6 +1047,12 @@ def stage_archive(date_str):
     if not d or not d.get('indices'):
         print('[archive] %s 还没有数据，跳过' % date_str)
         return None
+    # 收盘（15:00）之前不写存档时刻。定时任务被延迟到次日上午时，
+    # 会把当天的盘中数据当成「正式存档」，时间戳就变成 10:45 这种假存档。
+    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
+    if date_str == now.strftime('%Y-%m-%d') and now.hour < 15:
+        print('[archive] 现在 %s 还没收盘，不写存档时刻' % now.strftime('%H:%M'))
+        return d
     d['archived_at'] = now_bj()
     save_day(date_str, d)
     print('[archive] 存档时刻 %s' % d['archived_at'])
