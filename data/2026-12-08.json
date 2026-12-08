@@ -102,22 +102,22 @@
  ],
  "realtime": true,
  "breadth": {
-  "up": 5150,
-  "down": 300,
-  "flat": 32,
-  "limit_up": 113,
+  "up": 5234,
+  "down": 312,
+  "flat": 36,
+  "limit_up": 114,
   "limit_down": 10,
-  "total": 5482,
+  "total": 5582,
   "amount_yi": {
    "sh": 7431.42,
    "sz": 8145.99,
    "bj": 110.06
   },
   "amount_total_yi": 15687.46,
-  "amount_up_yi": 12903.7,
-  "amount_down_yi": 2280.01,
-  "amount_notup_yi": 2329.22,
-  "up_notup_ratio": 5.54,
+  "amount_up_yi": 13228.17,
+  "amount_down_yi": 2393.04,
+  "amount_notup_yi": 2453.28,
+  "up_notup_ratio": 5.39,
   "limit_up_list": [
    {
     "symbol": "sh600162",
@@ -244,6 +244,12 @@
     "code": "600990",
     "name": "四创电子",
     "pct": 10.007
+   },
+   {
+    "symbol": "sh601579",
+    "code": "601579",
+    "name": "会稽山",
+    "pct": 9.991
    },
    {
     "symbol": "sh603001",
@@ -4432,14 +4438,10 @@
    },
    {
     "date": "2026-12-08",
-    "close": 90.82
+    "close": 90.75
    }
   ],
   "gold": [
-   {
-    "date": "2026-08-05",
-    "close": 4307.7
-   },
    {
     "date": "2026-08-06",
     "close": 4298.4
@@ -4794,12 +4796,16 @@
    },
    {
     "date": "2026-12-08",
-    "close": 3795.9
+    "close": 3783.2
+   },
+   {
+    "date": "2026-12-09",
+    "close": 3776.6
    }
   ]
  },
- "updated_at": "2026-12-08 21:12:36",
- "archived_at": "2026-12-08 21:12:42",
+ "updated_at": "2026-12-09 00:18:49",
+ "archived_at": "2026-12-09 07:52:45",
  "lhb": {
   "count": 64,
   "items": [
