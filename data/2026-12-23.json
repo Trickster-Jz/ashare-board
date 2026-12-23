@@ -102,21 +102,21 @@
  ],
  "realtime": true,
  "breadth": {
-  "up": 717,
-  "down": 4814,
-  "flat": 52,
+  "up": 701,
+  "down": 4731,
+  "flat": 51,
   "limit_up": 35,
-  "limit_down": 39,
-  "total": 5583,
+  "limit_down": 38,
+  "total": 5483,
   "amount_yi": {
    "sh": 5915.3,
    "sz": 7194.87,
    "bj": 81.19
   },
   "amount_total_yi": 13191.36,
-  "amount_up_yi": 3191.69,
-  "amount_down_yi": 9927.64,
-  "amount_notup_yi": 9994.2,
+  "amount_up_yi": 3150.24,
+  "amount_down_yi": 9821.97,
+  "amount_notup_yi": 9888.14,
   "up_notup_ratio": 0.32,
   "limit_up_list": [
    {
@@ -372,12 +372,6 @@
     "code": "600606",
     "name": "绿地控股",
     "pct": -9.89
-   },
-   {
-    "symbol": "sh600730",
-    "code": "600730",
-    "name": "*ST高科",
-    "pct": -5.865
    },
    {
     "symbol": "sh600877",
@@ -2363,7 +2357,7 @@
    },
    {
     "date": "2026-12-23",
-    "close": 88.91
+    "close": 88.17
    }
   ],
   "gold": [
@@ -2725,11 +2719,11 @@
    },
    {
     "date": "2026-12-23",
-    "close": 3613.9
+    "close": 3621.2
    }
   ]
  },
- "updated_at": "2026-12-23 21:08:13",
+ "updated_at": "2026-12-24 03:25:57",
  "lhb": {
   "count": 60,
   "items": [
@@ -7296,5 +7290,5 @@
   ]
  },
  "lhb_updated_at": "2026-12-23 20:03:43",
- "archived_at": "2026-12-23 21:08:18"
+ "archived_at": "2026-12-24 03:26:02"
 }
