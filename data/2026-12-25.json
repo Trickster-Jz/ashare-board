@@ -1,0 +1,8666 @@
+{
+ "date": "2026-12-25",
+ "indices": [
+  {
+   "code": "sh000001",
+   "name": "上证指数",
+   "open": 3577.831,
+   "prev_close": 3583.7241,
+   "close": 3557.7365,
+   "high": 3600.3928,
+   "low": 3555.5924,
+   "amount": 556386297557.0,
+   "change": -25.99,
+   "pct": -0.73,
+   "amount_yi": 5563.86,
+   "quote_date": "2026-12-25"
+  },
+  {
+   "code": "sz399001",
+   "name": "深证成指",
+   "open": 10447.405,
+   "prev_close": 10478.057,
+   "close": 10310.053,
+   "high": 10519.891,
+   "low": 10310.053,
+   "amount": 670110906949.966,
+   "change": -168.0,
+   "pct": -1.6,
+   "amount_yi": 6701.11,
+   "quote_date": "2026-12-25"
+  },
+  {
+   "code": "sz399006",
+   "name": "创业板指",
+   "open": 2226.017,
+   "prev_close": 2238.043,
+   "close": 2189.334,
+   "high": 2250.139,
+   "low": 2189.334,
+   "amount": 304665018741.56,
+   "change": -48.71,
+   "pct": -2.18,
+   "amount_yi": 3046.65,
+   "quote_date": "2026-12-25"
+  },
+  {
+   "code": "sh000688",
+   "name": "科创50",
+   "open": 1250.2149,
+   "prev_close": 1263.059,
+   "close": 1234.6207,
+   "high": 1266.8105,
+   "low": 1219.8443,
+   "amount": 72665329731.0,
+   "change": -28.44,
+   "pct": -2.25,
+   "amount_yi": 726.65,
+   "quote_date": "2026-12-25"
+  },
+  {
+   "code": "bj899050",
+   "name": "北证50",
+   "open": 794.069,
+   "prev_close": 796.151,
+   "close": 768.507,
+   "high": 796.405,
+   "low": 768.507,
+   "amount": 8623460198.0,
+   "change": -27.64,
+   "pct": -3.47,
+   "amount_yi": 86.23,
+   "quote_date": "2026-12-25"
+  },
+  {
+   "code": "sh000300",
+   "name": "沪深300",
+   "open": 3918.1456,
+   "prev_close": 3929.4973,
+   "close": 3902.8422,
+   "high": 3945.1787,
+   "low": 3900.6755,
+   "amount": 305480977366.0,
+   "change": -26.66,
+   "pct": -0.68,
+   "amount_yi": 3054.81,
+   "quote_date": "2026-12-25"
+  },
+  {
+   "code": "sz399106",
+   "name": "深证综指",
+   "open": 1999.609,
+   "prev_close": 2003.447,
+   "close": 1961.503,
+   "high": 2008.291,
+   "low": 1961.503,
+   "amount": 670110906949.966,
+   "change": -41.94,
+   "pct": -2.09,
+   "amount_yi": 6701.11,
+   "quote_date": "2026-12-25"
+  }
+ ],
+ "realtime": true,
+ "breadth": {
+  "up": 734,
+  "down": 4788,
+  "flat": 62,
+  "limit_up": 29,
+  "limit_down": 100,
+  "total": 5584,
+  "amount_yi": {
+   "sh": 5563.86,
+   "sz": 6701.11,
+   "bj": 86.23
+  },
+  "amount_total_yi": 12351.21,
+  "amount_up_yi": 3021.91,
+  "amount_down_yi": 9251.03,
+  "amount_notup_yi": 9323.77,
+  "up_notup_ratio": 0.32,
+  "limit_up_list": [
+   {
+    "symbol": "sh600058",
+    "code": "600058",
+    "name": "五矿发展",
+    "pct": 10.0
+   },
+   {
+    "symbol": "sh600120",
+    "code": "600120",
+    "name": "浙江东方",
+    "pct": 9.908
+   },
+   {
+    "symbol": "sh600152",
+    "code": "600152",
+    "name": "维科技术",
+    "pct": 9.953
+   },
+   {
+    "symbol": "sh600265",
+    "code": "600265",
+    "name": "*ST景谷",
+    "pct": 10.029
+   },
+   {
+    "symbol": "sh600293",
+    "code": "600293",
+    "name": "三峡新材",
+    "pct": 9.901
+   },
+   {
+    "symbol": "sh600392",
+    "code": "600392",
+    "name": "盛和资源",
+    "pct": 9.979
+   },
+   {
+    "symbol": "sh600579",
+    "code": "600579",
+    "name": "中化装备",
+    "pct": 9.955
+   },
+   {
+    "symbol": "sh600868",
+    "code": "600868",
+    "name": "梅雁吉祥",
+    "pct": 10.042
+   },
+   {
+    "symbol": "sh603138",
+    "code": "603138",
+    "name": "海量数据",
+    "pct": 9.977
+   },
+   {
+    "symbol": "sh603221",
+    "code": "603221",
+    "name": "爱丽家居",
+    "pct": 10.023
+   },
+   {
+    "symbol": "sh603232",
+    "code": "603232",
+    "name": "格尔软件",
+    "pct": 10.009
+   },
+   {
+    "symbol": "sh603906",
+    "code": "603906",
+    "name": "龙蟠科技",
+    "pct": 10.037
+   },
+   {
+    "symbol": "sz000078",
+    "code": "000078",
+    "name": "ST海王",
+    "pct": 10.39
+   },
+   {
+    "symbol": "sz000985",
+    "code": "000985",
+    "name": "大庆华科",
+    "pct": 10.024
+   },
+   {
+    "symbol": "sz002012",
+    "code": "002012",
+    "name": "凯恩股份",
+    "pct": 10.039
+   },
+   {
+    "symbol": "sz002101",
+    "code": "002101",
+    "name": "广东鸿图",
+    "pct": 10.01
+   },
+   {
+    "symbol": "sz002104",
+    "code": "002104",
+    "name": "恒宝股份",
+    "pct": 9.992
+   },
+   {
+    "symbol": "sz002193",
+    "code": "002193",
+    "name": "ST如意",
+    "pct": 10.117
+   },
+   {
+    "symbol": "sz002212",
+    "code": "002212",
+    "name": "天融信",
+    "pct": 10.0
+   },
+   {
+    "symbol": "sz002235",
+    "code": "002235",
+    "name": "安妮股份",
+    "pct": 10.0
+   },
+   {
+    "symbol": "sz002439",
+    "code": "002439",
+    "name": "启明星辰",
+    "pct": 9.981
+   },
+   {
+    "symbol": "sz002474",
+    "code": "002474",
+    "name": "榕基软件",
+    "pct": 9.93
+   },
+   {
+    "symbol": "sz002514",
+    "code": "002514",
+    "name": "*ST宝馨",
+    "pct": 10.127
+   },
+   {
+    "symbol": "sz002645",
+    "code": "002645",
+    "name": "华宏科技",
+    "pct": 9.992
+   },
+   {
+    "symbol": "sz002702",
+    "code": "002702",
+    "name": "海欣食品",
+    "pct": 10.0
+   },
+   {
+    "symbol": "sz002882",
+    "code": "002882",
+    "name": "金龙羽",
+    "pct": 9.995
+   },
+   {
+    "symbol": "sz002889",
+    "code": "002889",
+    "name": "东方嘉盛",
+    "pct": 10.024
+   },
+   {
+    "symbol": "sz300338",
+    "code": "300338",
+    "name": "*ST开元",
+    "pct": 19.847
+   },
+   {
+    "symbol": "sz300340",
+    "code": "300340",
+    "name": "科恒股份",
+    "pct": 20.029
+   }
+  ],
+  "limit_down_list": [
+   {
+    "symbol": "sh600136",
+    "code": "600136",
+    "name": "ST明诚",
+    "pct": -9.677
+   },
+   {
+    "symbol": "sh600169",
+    "code": "600169",
+    "name": "ST太重",
+    "pct": -10.042
+   },
+   {
+    "symbol": "sh600234",
+    "code": "600234",
+    "name": "科新发展",
+    "pct": -10.006
+   },
+   {
+    "symbol": "sh600289",
+    "code": "600289",
+    "name": "ST信通",
+    "pct": -5.308
+   },
+   {
+    "symbol": "sh600363",
+    "code": "600363",
+    "name": "ST联光",
+    "pct": -7.521
+   },
+   {
+    "symbol": "sh600365",
+    "code": "600365",
+    "name": "ST通葡",
+    "pct": -5.415
+   },
+   {
+    "symbol": "sh600376",
+    "code": "600376",
+    "name": "首开股份",
+    "pct": -9.938
+   },
+   {
+    "symbol": "sh600439",
+    "code": "600439",
+    "name": "ST瑞贝卡",
+    "pct": -9.649
+   },
+   {
+    "symbol": "sh600467",
+    "code": "600467",
+    "name": "好当家",
+    "pct": -9.94
+   },
+   {
+    "symbol": "sh600537",
+    "code": "600537",
+    "name": "*ST亿晶",
+    "pct": -8.571
+   },
+   {
+    "symbol": "sh600567",
+    "code": "600567",
+    "name": "山鹰国际",
+    "pct": -10.345
+   },
+   {
+    "symbol": "sh600620",
+    "code": "600620",
+    "name": "天宸股份",
+    "pct": -10.14
+   },
+   {
+    "symbol": "sh600624",
+    "code": "600624",
+    "name": "ST复华",
+    "pct": -9.922
+   },
+   {
+    "symbol": "sh600658",
+    "code": "600658",
+    "name": "电子城",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sh600719",
+    "code": "600719",
+    "name": "大连热电",
+    "pct": -9.972
+   },
+   {
+    "symbol": "sh600734",
+    "code": "600734",
+    "name": "*ST实达",
+    "pct": -10.241
+   },
+   {
+    "symbol": "sh600745",
+    "code": "600745",
+    "name": "*ST闻泰",
+    "pct": -7.454
+   },
+   {
+    "symbol": "sh600797",
+    "code": "600797",
+    "name": "浙大网新",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sh600807",
+    "code": "600807",
+    "name": "ST高发",
+    "pct": -9.756
+   },
+   {
+    "symbol": "sh600881",
+    "code": "600881",
+    "name": "亚泰集团",
+    "pct": -9.79
+   },
+   {
+    "symbol": "sh601595",
+    "code": "601595",
+    "name": "上海电影",
+    "pct": -10.003
+   },
+   {
+    "symbol": "sh603051",
+    "code": "603051",
+    "name": "鹿山新材",
+    "pct": -10.006
+   },
+   {
+    "symbol": "sh603069",
+    "code": "603069",
+    "name": "海汽集团",
+    "pct": -9.96
+   },
+   {
+    "symbol": "sh603121",
+    "code": "603121",
+    "name": "华培动力",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sh603135",
+    "code": "603135",
+    "name": "中重科技",
+    "pct": -10.019
+   },
+   {
+    "symbol": "sh603166",
+    "code": "603166",
+    "name": "福达股份",
+    "pct": -10.015
+   },
+   {
+    "symbol": "sh603178",
+    "code": "603178",
+    "name": "圣龙股份",
+    "pct": -9.975
+   },
+   {
+    "symbol": "sh603191",
+    "code": "603191",
+    "name": "望变电气",
+    "pct": -9.965
+   },
+   {
+    "symbol": "sh603261",
+    "code": "603261",
+    "name": "立航科技",
+    "pct": -10.005
+   },
+   {
+    "symbol": "sh603278",
+    "code": "603278",
+    "name": "大业股份",
+    "pct": -10.017
+   },
+   {
+    "symbol": "sh603293",
+    "code": "603293",
+    "name": "埃泰克",
+    "pct": -9.967
+   },
+   {
+    "symbol": "sh603311",
+    "code": "603311",
+    "name": "金海高科",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sh603357",
+    "code": "603357",
+    "name": "设计总院",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sh603370",
+    "code": "603370",
+    "name": "华新精科",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sh603466",
+    "code": "603466",
+    "name": "风语筑",
+    "pct": -9.963
+   },
+   {
+    "symbol": "sh603677",
+    "code": "603677",
+    "name": "奇精机械",
+    "pct": -10.026
+   },
+   {
+    "symbol": "sh603778",
+    "code": "603778",
+    "name": "ST国晟",
+    "pct": -9.783
+   },
+   {
+    "symbol": "sh603828",
+    "code": "603828",
+    "name": "*ST利达",
+    "pct": -6.316
+   },
+   {
+    "symbol": "sh603843",
+    "code": "603843",
+    "name": "*ST正平",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sh603880",
+    "code": "603880",
+    "name": "南卫股份",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sh603893",
+    "code": "603893",
+    "name": "瑞芯微",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sh603955",
+    "code": "603955",
+    "name": "灵动股份",
+    "pct": -10.003
+   },
+   {
+    "symbol": "sh603956",
+    "code": "603956",
+    "name": "威派格",
+    "pct": -9.933
+   },
+   {
+    "symbol": "sh605118",
+    "code": "605118",
+    "name": "力鼎光电",
+    "pct": -9.989
+   },
+   {
+    "symbol": "sh605208",
+    "code": "605208",
+    "name": "永茂泰",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sh605255",
+    "code": "605255",
+    "name": "天普股份",
+    "pct": -9.993
+   },
+   {
+    "symbol": "sh605287",
+    "code": "605287",
+    "name": "德才股份",
+    "pct": -9.99
+   },
+   {
+    "symbol": "sh605288",
+    "code": "605288",
+    "name": "凯迪股份",
+    "pct": -9.992
+   },
+   {
+    "symbol": "sh605488",
+    "code": "605488",
+    "name": "福莱新材",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sh605577",
+    "code": "605577",
+    "name": "龙版传媒",
+    "pct": -10.024
+   },
+   {
+    "symbol": "sh688033",
+    "code": "688033",
+    "name": "*ST天宜",
+    "pct": -20.0
+   },
+   {
+    "symbol": "sh688066",
+    "code": "688066",
+    "name": "*ST航图",
+    "pct": -20.0
+   },
+   {
+    "symbol": "sz000158",
+    "code": "000158",
+    "name": "常山北明",
+    "pct": -9.984
+   },
+   {
+    "symbol": "sz000488",
+    "code": "000488",
+    "name": "ST晨鸣",
+    "pct": -9.804
+   },
+   {
+    "symbol": "sz000533",
+    "code": "000533",
+    "name": "顺钠股份",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sz000620",
+    "code": "000620",
+    "name": "盈新发展",
+    "pct": -9.73
+   },
+   {
+    "symbol": "sz000639",
+    "code": "000639",
+    "name": "ST西王",
+    "pct": -7.383
+   },
+   {
+    "symbol": "sz000677",
+    "code": "000677",
+    "name": "ST海龙",
+    "pct": -10.059
+   },
+   {
+    "symbol": "sz000678",
+    "code": "000678",
+    "name": "襄阳轴承",
+    "pct": -9.985
+   },
+   {
+    "symbol": "sz000796",
+    "code": "000796",
+    "name": "凯撒旅业",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sz000826",
+    "code": "000826",
+    "name": "*ST启环",
+    "pct": -11.538
+   },
+   {
+    "symbol": "sz000838",
+    "code": "000838",
+    "name": "*ST发展",
+    "pct": -8.571
+   },
+   {
+    "symbol": "sz000877",
+    "code": "000877",
+    "name": "ST天山",
+    "pct": -9.955
+   },
+   {
+    "symbol": "sz000890",
+    "code": "000890",
+    "name": "法尔胜",
+    "pct": -9.948
+   },
+   {
+    "symbol": "sz000892",
+    "code": "000892",
+    "name": "ST欢瑞",
+    "pct": -9.744
+   },
+   {
+    "symbol": "sz000903",
+    "code": "000903",
+    "name": "ST云动",
+    "pct": -10.145
+   },
+   {
+    "symbol": "sz000926",
+    "code": "000926",
+    "name": "福星股份",
+    "pct": -10.714
+   },
+   {
+    "symbol": "sz001278",
+    "code": "001278",
+    "name": "一彬科技",
+    "pct": -10.019
+   },
+   {
+    "symbol": "sz001317",
+    "code": "001317",
+    "name": "三羊马",
+    "pct": -10.009
+   },
+   {
+    "symbol": "sz002031",
+    "code": "002031",
+    "name": "巨轮智能",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sz002163",
+    "code": "002163",
+    "name": "海南发展",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sz002197",
+    "code": "002197",
+    "name": "证通电子",
+    "pct": -9.969
+   },
+   {
+    "symbol": "sz002217",
+    "code": "002217",
+    "name": "ST合力泰",
+    "pct": -9.901
+   },
+   {
+    "symbol": "sz002221",
+    "code": "002221",
+    "name": "东华能源",
+    "pct": -9.88
+   },
+   {
+    "symbol": "sz002227",
+    "code": "002227",
+    "name": "*ST特迅",
+    "pct": -9.919
+   },
+   {
+    "symbol": "sz002242",
+    "code": "002242",
+    "name": "九阳股份",
+    "pct": -9.991
+   },
+   {
+    "symbol": "sz002269",
+    "code": "002269",
+    "name": "美邦服饰",
+    "pct": -9.836
+   },
+   {
+    "symbol": "sz002306",
+    "code": "002306",
+    "name": "ST云网",
+    "pct": -9.89
+   },
+   {
+    "symbol": "sz002403",
+    "code": "002403",
+    "name": "爱仕达",
+    "pct": -9.963
+   },
+   {
+    "symbol": "sz002406",
+    "code": "002406",
+    "name": "远东传动",
+    "pct": -10.054
+   },
+   {
+    "symbol": "sz002432",
+    "code": "002432",
+    "name": "九安医疗",
+    "pct": -10.0
+   },
+   {
+    "symbol": "sz002501",
+    "code": "002501",
+    "name": "*ST利源",
+    "pct": -10.465
+   },
+   {
+    "symbol": "sz002535",
+    "code": "002535",
+    "name": "林州重机",
+    "pct": -10.204
+   },
+   {
+    "symbol": "sz002565",
+    "code": "002565",
+    "name": "顺灏股份",
+    "pct": -10.011
+   },
+   {
+    "symbol": "sz002583",
+    "code": "002583",
+    "name": "海能达",
+    "pct": -9.955
+   },
+   {
+    "symbol": "sz002596",
+    "code": "002596",
+    "name": "海南瑞泽",
+    "pct": -10.088
+   },
+   {
+    "symbol": "sz002607",
+    "code": "002607",
+    "name": "中公教育",
+    "pct": -9.735
+   },
+   {
+    "symbol": "sz002630",
+    "code": "002630",
+    "name": "*ST华西",
+    "pct": -9.434
+   },
+   {
+    "symbol": "sz002642",
+    "code": "002642",
+    "name": "荣联科技",
+    "pct": -9.977
+   },
+   {
+    "symbol": "sz002650",
+    "code": "002650",
+    "name": "ST加加",
+    "pct": -9.915
+   },
+   {
+    "symbol": "sz002681",
+    "code": "002681",
+    "name": "奋达科技",
+    "pct": -9.982
+   },
+   {
+    "symbol": "sz002685",
+    "code": "002685",
+    "name": "华东重机",
+    "pct": -10.015
+   },
+   {
+    "symbol": "sz002689",
+    "code": "002689",
+    "name": "远大智能",
+    "pct": -10.112
+   },
+   {
+    "symbol": "sz002696",
+    "code": "002696",
+    "name": "百洋股份",
+    "pct": -9.977
+   },
+   {
+    "symbol": "sz002765",
+    "code": "002765",
+    "name": "蓝黛科技",
+    "pct": -9.962
+   },
+   {
+    "symbol": "sz002870",
+    "code": "002870",
+    "name": "香山股份",
+    "pct": -10.011
+   },
+   {
+    "symbol": "sz002905",
+    "code": "002905",
+    "name": "金逸影视",
+    "pct": -9.95
+   },
+   {
+    "symbol": "sz002918",
+    "code": "002918",
+    "name": "蒙娜丽莎",
+    "pct": -9.948
+   },
+   {
+    "symbol": "sz002931",
+    "code": "002931",
+    "name": "锋龙股份",
+    "pct": -9.981
+   },
+   {
+    "symbol": "sz300044",
+    "code": "300044",
+    "name": "*ST赛为",
+    "pct": -20.833
+   }
+  ]
+ },
+ "limit_up_pool": {
+  "total": 24,
+  "ladder": [
+   {
+    "level": 4,
+    "label": "4板",
+    "count": 1,
+    "stocks": [
+     {
+      "code": "002101",
+      "name": "广东鸿图",
+      "pct": 10.0103,
+      "price": 10.66,
+      "board_type": "一字板",
+      "reason": "机器人关节模组壳体+低空经济+创新基金",
+      "turnover": 2.2064,
+      "open_num": null,
+      "seal_amount": 219323270.0,
+      "luv": 7059182000.0,
+      "first_time": 1798161900,
+      "first_hm": "09:30"
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "label": "3板",
+    "count": 2,
+    "stocks": [
+     {
+      "code": "002104",
+      "name": "恒宝股份",
+      "pct": 9.9918,
+      "price": 13.43,
+      "board_type": "T字板",
+      "reason": "抗量子密码+量子安全+数字人民币+eSIM",
+      "turnover": 25.6562,
+      "open_num": 2,
+      "seal_amount": 156604540.0,
+      "luv": 8160358700.0,
+      "first_time": 1798161900,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "603221",
+      "name": "爱丽家居",
+      "pct": 10.0234,
+      "price": 18.77,
+      "board_type": "换手板",
+      "reason": "拟收购欧康诺+存储测试+PVC地板",
+      "turnover": 11.5529,
+      "open_num": 4,
+      "seal_amount": 32591571.0,
+      "luv": 4547407900.0,
+      "first_time": 1798162533,
+      "first_hm": "09:35"
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "label": "2板",
+    "count": 4,
+    "stocks": [
+     {
+      "code": "000985",
+      "name": "大庆华科",
+      "pct": 10.0237,
+      "price": 18.55,
+      "board_type": "换手板",
+      "reason": "石油树脂+聚丙烯+央企背景",
+      "turnover": 10.8959,
+      "open_num": 1,
+      "seal_amount": 336811460.0,
+      "luv": 2404812700.0,
+      "first_time": 1798162200,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "002212",
+      "name": "天融信",
+      "pct": 10.0,
+      "price": 8.47,
+      "board_type": "T字板",
+      "reason": "AI安全+网络安全+智算云",
+      "turnover": 9.484,
+      "open_num": null,
+      "seal_amount": 265188080.0,
+      "luv": 9883212600.0,
+      "first_time": 1798162215,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "600293",
+      "name": "三峡新材",
+      "pct": 9.901,
+      "price": 3.33,
+      "board_type": "换手板",
+      "reason": "重组方案调整+赛纬重组+锂电电解液+浮法玻璃",
+      "turnover": 8.7902,
+      "open_num": null,
+      "seal_amount": 47372187.0,
+      "luv": 3863283000.0,
+      "first_time": 1798162322,
+      "first_hm": "09:32"
+     },
+     {
+      "code": "600579",
+      "name": "中化装备",
+      "pct": 9.9548,
+      "price": 7.29,
+      "board_type": "换手板",
+      "reason": "机器人概念+熔盐储能+并购重组+央企",
+      "turnover": 7.408,
+      "open_num": null,
+      "seal_amount": 80186355.0,
+      "luv": 3587975100.0,
+      "first_time": 1798179224,
+      "first_hm": "14:13"
+     }
+    ]
+   },
+   {
+    "level": 1,
+    "label": "首板",
+    "count": 17,
+    "stocks": [
+     {
+      "code": "002889",
+      "name": "东方嘉盛",
+      "pct": 10.024,
+      "price": 18.33,
+      "board_type": "T字板",
+      "reason": "光刻机保税维修+半导体供应链+智慧仓",
+      "turnover": 16.5335,
+      "open_num": 3,
+      "seal_amount": 46506491.0,
+      "luv": 4606045900.0,
+      "first_time": 1798161900,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "600868",
+      "name": "梅雁吉祥",
+      "pct": 10.0418,
+      "price": 2.63,
+      "board_type": "换手板",
+      "reason": "锑银矿开采过审+水电+BPO",
+      "turnover": 6.6573,
+      "open_num": 1,
+      "seal_amount": 38919526.0,
+      "luv": 4992131000.0,
+      "first_time": 1798162202,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "600392",
+      "name": "盛和资源",
+      "pct": 9.9789,
+      "price": 15.65,
+      "board_type": "换手板",
+      "reason": "稀土+股权转让+财政部实控",
+      "turnover": 5.4791,
+      "open_num": 2,
+      "seal_amount": 169923290.0,
+      "luv": 27431736000.0,
+      "first_time": 1798162227,
+      "first_hm": "09:30"
+     },
+     {
+      "code": "603138",
+      "name": "海量数据",
+      "pct": 9.977,
+      "price": 14.33,
+      "board_type": "换手板",
+      "reason": "数据安全+定增募投+数据库",
+      "turnover": 6.2965,
+      "open_num": 1,
+      "seal_amount": 78273297.0,
+      "luv": 4205263300.0,
+      "first_time": 1798162267,
+      "first_hm": "09:31"
+     },
+     {
+      "code": "600058",
+      "name": "五矿发展",
+      "pct": 10.0,
+      "price": 8.36,
+      "board_type": "换手板",
+      "reason": "金属贸易+铁矿资产注入+央企",
+      "turnover": 1.9134,
+      "open_num": 2,
+      "seal_amount": 19479636.0,
+      "luv": 8961173500.0,
+      "first_time": 1798162378,
+      "first_hm": "09:32"
+     },
+     {
+      "code": "002702",
+      "name": "海欣食品",
+      "pct": 10.0,
+      "price": 5.17,
+      "board_type": "换手板",
+      "reason": "大消费+速冻食品+山姆渠道",
+      "turnover": 15.5806,
+      "open_num": 2,
+      "seal_amount": 34107007.0,
+      "luv": 2371705200.0,
+      "first_time": 1798162386,
+      "first_hm": "09:33"
+     },
+     {
+      "code": "002012",
+      "name": "凯恩股份",
+      "pct": 10.0386,
+      "price": 5.7,
+      "board_type": "换手板",
+      "reason": "特种纸+烟用接装纸原纸+以纸代塑+海外拓展",
+      "turnover": 2.2525,
+      "open_num": null,
+      "seal_amount": 29038650.0,
+      "luv": 2665465200.0,
+      "first_time": 1798163172,
+      "first_hm": "09:46"
+     },
+     {
+      "code": "002474",
+      "name": "榕基软件",
+      "pct": 9.9303,
+      "price": 6.31,
+      "board_type": "换手板",
+      "reason": "信息安全+智能政务一体机+华为合作+信创政务",
+      "turnover": 19.5783,
+      "open_num": 2,
+      "seal_amount": 51149358.0,
+      "luv": 3389892500.0,
+      "first_time": 1798163199,
+      "first_hm": "09:46"
+     },
+     {
+      "code": "002439",
+      "name": "启明星辰",
+      "pct": 9.981,
+      "price": 17.41,
+      "board_type": "换手板",
+      "reason": "AI安全+数据安全+前三季度扭亏",
+      "turnover": 18.4829,
+      "open_num": 6,
+      "seal_amount": 61000775.0,
+      "luv": 12684205800.0,
+      "first_time": 1798163487,
+      "first_hm": "09:51"
+     },
+     {
+      "code": "603906",
+      "name": "龙蟠科技",
+      "pct": 10.0369,
+      "price": 14.91,
+      "board_type": "换手板",
+      "reason": "磷酸铁锂+宁德时代产业链+固态电池材料",
+      "turnover": 8.214,
+      "open_num": 1,
+      "seal_amount": 66056012.0,
+      "luv": 9782628500.0,
+      "first_time": 1798164786,
+      "first_hm": "10:13"
+     },
+     {
+      "code": "002235",
+      "name": "安妮股份",
+      "pct": 10.0,
+      "price": 7.26,
+      "board_type": "换手板",
+      "reason": "彩票印制+数据确权+防伪溯源+控制权变更",
+      "turnover": 15.7808,
+      "open_num": 1,
+      "seal_amount": 82400971.0,
+      "luv": 4018978500.0,
+      "first_time": 1798165653,
+      "first_hm": "10:27"
+     },
+     {
+      "code": "600120",
+      "name": "浙江东方",
+      "pct": 9.9078,
+      "price": 4.77,
+      "board_type": "换手板",
+      "reason": "量子科技+金融控股+浙江国资",
+      "turnover": 6.4024,
+      "open_num": 2,
+      "seal_amount": 55457389.0,
+      "luv": 16291370000.0,
+      "first_time": 1798166046,
+      "first_hm": "10:34"
+     }
+    ]
+   }
+  ]
+ },
+ "hot_blocks": [
+  {
+   "name": "华为概念",
+   "pct": -3.4591,
+   "limit_up_num": 9,
+   "continuous": 4,
+   "top": "8天4板",
+   "days": 29,
+   "stocks": [
+    {
+     "code": "002889",
+     "name": "东方嘉盛",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002101",
+     "name": "广东鸿图",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "603138",
+     "name": "海量数据",
+     "first_time": 1798162267,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "first_time": 1798163199,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "600152",
+     "name": "维科技术",
+     "first_time": 1798167875,
+     "first_hm": "11:04"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "数字经济",
+   "pct": -2.9306,
+   "limit_up_num": 7,
+   "continuous": 3,
+   "top": "8天4板",
+   "days": 2,
+   "stocks": [
+    {
+     "code": "002889",
+     "name": "东方嘉盛",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002012",
+     "name": "凯恩股份",
+     "first_time": 1798163172,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "first_time": 1798163199,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "603906",
+     "name": "龙蟠科技",
+     "first_time": 1798164786,
+     "first_hm": "10:13"
+    }
+   ]
+  },
+  {
+   "name": "数据要素",
+   "pct": -2.9623,
+   "limit_up_num": 7,
+   "continuous": 1,
+   "top": "8天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "600868",
+     "name": "梅雁吉祥",
+     "first_time": 1798162202,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "603138",
+     "name": "海量数据",
+     "first_time": 1798162267,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "002012",
+     "name": "凯恩股份",
+     "first_time": 1798163172,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "first_time": 1798163199,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "002235",
+     "name": "安妮股份",
+     "first_time": 1798165653,
+     "first_hm": "10:27"
+    }
+   ]
+  },
+  {
+   "name": "人工智能",
+   "pct": -3.3568,
+   "limit_up_num": 7,
+   "continuous": 3,
+   "top": "8天4板",
+   "days": 8,
+   "stocks": [
+    {
+     "code": "002889",
+     "name": "东方嘉盛",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "603138",
+     "name": "海量数据",
+     "first_time": 1798162267,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "first_time": 1798163199,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "无人机",
+   "pct": -3.4781,
+   "limit_up_num": 7,
+   "continuous": 2,
+   "top": "8天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002101",
+     "name": "广东鸿图",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "603906",
+     "name": "龙蟠科技",
+     "first_time": 1798164786,
+     "first_hm": "10:13"
+    },
+    {
+     "code": "002882",
+     "name": "金龙羽",
+     "first_time": 1798166802,
+     "first_hm": "10:46"
+    },
+    {
+     "code": "600152",
+     "name": "维科技术",
+     "first_time": 1798167875,
+     "first_hm": "11:04"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "机器人概念",
+   "pct": -3.9009,
+   "limit_up_num": 7,
+   "continuous": 4,
+   "top": "8天4板",
+   "days": 15,
+   "stocks": [
+    {
+     "code": "002889",
+     "name": "东方嘉盛",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002101",
+     "name": "广东鸿图",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "002645",
+     "name": "华宏科技",
+     "first_time": 1798166775,
+     "first_hm": "10:46"
+    },
+    {
+     "code": "600152",
+     "name": "维科技术",
+     "first_time": 1798167875,
+     "first_hm": "11:04"
+    },
+    {
+     "code": "600579",
+     "name": "中化装备",
+     "first_time": 1798179224,
+     "first_hm": "14:13"
+    }
+   ]
+  },
+  {
+   "name": "数据安全",
+   "pct": -1.8489,
+   "limit_up_num": 6,
+   "continuous": 2,
+   "top": "8天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "603138",
+     "name": "海量数据",
+     "first_time": 1798162267,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "first_time": 1798163199,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "网络安全",
+   "pct": -2.1457,
+   "limit_up_num": 6,
+   "continuous": 2,
+   "top": "8天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "first_time": 1798163199,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "002235",
+     "name": "安妮股份",
+     "first_time": 1798165653,
+     "first_hm": "10:27"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "区块链",
+   "pct": -2.5272,
+   "limit_up_num": 6,
+   "continuous": 3,
+   "top": "8天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002889",
+     "name": "东方嘉盛",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "first_time": 1798163199,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002235",
+     "name": "安妮股份",
+     "first_time": 1798165653,
+     "first_hm": "10:27"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "一带一路",
+   "pct": -2.8924,
+   "limit_up_num": 6,
+   "continuous": 3,
+   "top": "8天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002889",
+     "name": "东方嘉盛",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "600058",
+     "name": "五矿发展",
+     "first_time": 1798162378,
+     "first_hm": "09:32"
+    },
+    {
+     "code": "603906",
+     "name": "龙蟠科技",
+     "first_time": 1798164786,
+     "first_hm": "10:13"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "储能",
+   "pct": -3.102,
+   "limit_up_num": 6,
+   "continuous": 2,
+   "top": "8天4板",
+   "days": 4,
+   "stocks": [
+    {
+     "code": "600868",
+     "name": "梅雁吉祥",
+     "first_time": 1798162202,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002012",
+     "name": "凯恩股份",
+     "first_time": 1798163172,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "603906",
+     "name": "龙蟠科技",
+     "first_time": 1798164786,
+     "first_hm": "10:13"
+    },
+    {
+     "code": "600152",
+     "name": "维科技术",
+     "first_time": 1798167875,
+     "first_hm": "11:04"
+    },
+    {
+     "code": "600579",
+     "name": "中化装备",
+     "first_time": 1798179224,
+     "first_hm": "14:13"
+    }
+   ]
+  },
+  {
+   "name": "华为鲲鹏",
+   "pct": -2.1216,
+   "limit_up_num": 5,
+   "continuous": 1,
+   "top": "8天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "603138",
+     "name": "海量数据",
+     "first_time": 1798162267,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "first_time": 1798163199,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "量子科技",
+   "pct": -2.129,
+   "limit_up_num": 5,
+   "continuous": 2,
+   "top": "8天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "600120",
+     "name": "浙江东方",
+     "first_time": 1798166046,
+     "first_hm": "10:34"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "信创",
+   "pct": -2.3513,
+   "limit_up_num": 5,
+   "continuous": 1,
+   "top": "8天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "603138",
+     "name": "海量数据",
+     "first_time": 1798162267,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "first_time": 1798163199,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "锂电池概念",
+   "pct": -2.6456,
+   "limit_up_num": 5,
+   "continuous": 1,
+   "top": "2天2板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "600293",
+     "name": "三峡新材",
+     "first_time": 1798162322,
+     "first_hm": "09:32"
+    },
+    {
+     "code": "603906",
+     "name": "龙蟠科技",
+     "first_time": 1798164786,
+     "first_hm": "10:13"
+    },
+    {
+     "code": "002882",
+     "name": "金龙羽",
+     "first_time": 1798166802,
+     "first_hm": "10:46"
+    },
+    {
+     "code": "300340",
+     "name": "科恒股份",
+     "first_time": 1798167306,
+     "first_hm": "10:55"
+    },
+    {
+     "code": "600152",
+     "name": "维科技术",
+     "first_time": 1798167875,
+     "first_hm": "11:04"
+    }
+   ]
+  },
+  {
+   "name": "智慧政务",
+   "pct": -2.7355,
+   "limit_up_num": 5,
+   "continuous": 2,
+   "top": "8天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "first_time": 1798163199,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "低空经济",
+   "pct": -3.1896,
+   "limit_up_num": 5,
+   "continuous": 3,
+   "top": "8天4板",
+   "days": 2,
+   "stocks": [
+    {
+     "code": "002101",
+     "name": "广东鸿图",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "600579",
+     "name": "中化装备",
+     "first_time": 1798179224,
+     "first_hm": "14:13"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "智慧城市",
+   "pct": -3.3233,
+   "limit_up_num": 5,
+   "continuous": 1,
+   "top": "8天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "600868",
+     "name": "梅雁吉祥",
+     "first_time": 1798162202,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "first_time": 1798163199,
+     "first_hm": "09:46"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "first_time": 1798180212,
+     "first_hm": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "粤港澳大湾区",
+   "pct": -3.3736,
+   "limit_up_num": 5,
+   "continuous": 2,
+   "top": "4天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002889",
+     "name": "东方嘉盛",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002101",
+     "name": "广东鸿图",
+     "first_time": 1798161900,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "600868",
+     "name": "梅雁吉祥",
+     "first_time": 1798162202,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "002882",
+     "name": "金龙羽",
+     "first_time": 1798166802,
+     "first_hm": "10:46"
+    },
+    {
+     "code": "300340",
+     "name": "科恒股份",
+     "first_time": 1798167306,
+     "first_hm": "10:55"
+    }
+   ]
+  },
+  {
+   "name": "数据中心(AIDC)",
+   "pct": -3.6068,
+   "limit_up_num": 5,
+   "continuous": 1,
+   "top": "8天4板",
+   "days": 1,
+   "stocks": [
+    {
+     "code": "002212",
+     "name": "天融信",
+     "first_time": 1798162215,
+     "first_hm": "09:30"
+    },
+    {
+     "code": "603138",
+     "name": "海量数据",
+     "first_time": 1798162267,
+     "first_hm": "09:31"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "first_time": 1798163487,
+     "first_hm": "09:51"
+    },
+    {
+     "code": "603906",
+     "name": "龙蟠科技",
+     "first_time": 1798164786,
+     "first_hm": "10:13"
+    },
+    {
+     "code": "600152",
+     "name": "维科技术",
+     "first_time": 1798167875,
+     "first_hm": "11:04"
+    }
+   ]
+  }
+ ],
+ "funds": {
+  "margin": {
+   "date": "2026-12-24",
+   "fin_balance": 21845.35,
+   "margin_balance": 22137.35,
+   "fin_buy_amt": 1152.93,
+   "fin_chg": -7.43
+  },
+  "north": {
+   "deal_amt": 1249.13,
+   "net": null,
+   "date": "2026-12-24"
+  }
+ },
+ "commodities": {
+  "sp500": [
+   {
+    "date": "2026-08-19",
+    "close": 7707.98
+   },
+   {
+    "date": "2026-08-20",
+    "close": 7641.16
+   },
+   {
+    "date": "2026-08-21",
+    "close": 7674.37
+   },
+   {
+    "date": "2026-08-24",
+    "close": 7652.86
+   },
+   {
+    "date": "2026-08-25",
+    "close": 7677.28
+   },
+   {
+    "date": "2026-08-26",
+    "close": 7675.7
+   },
+   {
+    "date": "2026-08-27",
+    "close": 7730.99
+   },
+   {
+    "date": "2026-08-28",
+    "close": 7711.76
+   },
+   {
+    "date": "2026-08-31",
+    "close": 7686.14
+   },
+   {
+    "date": "2026-09-01",
+    "close": 7631.47
+   },
+   {
+    "date": "2026-09-02",
+    "close": 7666.6
+   },
+   {
+    "date": "2026-09-03",
+    "close": 7747.71
+   },
+   {
+    "date": "2026-09-04",
+    "close": 7718.6
+   },
+   {
+    "date": "2026-09-08",
+    "close": 7673.52
+   },
+   {
+    "date": "2026-09-09",
+    "close": 7636.36
+   },
+   {
+    "date": "2026-09-10",
+    "close": 7591.7
+   },
+   {
+    "date": "2026-09-11",
+    "close": 7656.98
+   },
+   {
+    "date": "2026-09-14",
+    "close": 7619.98
+   },
+   {
+    "date": "2026-09-15",
+    "close": 7585.73
+   },
+   {
+    "date": "2026-09-16",
+    "close": 7551.81
+   },
+   {
+    "date": "2026-09-17",
+    "close": 7637.76
+   },
+   {
+    "date": "2026-09-18",
+    "close": 7650.5
+   },
+   {
+    "date": "2026-09-21",
+    "close": 7764.7
+   },
+   {
+    "date": "2026-09-22",
+    "close": 7764.64
+   },
+   {
+    "date": "2026-09-23",
+    "close": 7706.03
+   },
+   {
+    "date": "2026-09-24",
+    "close": 7704.13
+   },
+   {
+    "date": "2026-09-25",
+    "close": 7743.41
+   },
+   {
+    "date": "2026-09-28",
+    "close": 7683.69
+   },
+   {
+    "date": "2026-09-29",
+    "close": 7670.84
+   },
+   {
+    "date": "2026-09-30",
+    "close": 7651.54
+   },
+   {
+    "date": "2026-10-01",
+    "close": 7666.45
+   },
+   {
+    "date": "2026-10-02",
+    "close": 7722.72
+   },
+   {
+    "date": "2026-10-05",
+    "close": 7773.95
+   },
+   {
+    "date": "2026-10-06",
+    "close": 7818.93
+   },
+   {
+    "date": "2026-10-07",
+    "close": 7801.77
+   },
+   {
+    "date": "2026-10-08",
+    "close": 7765.36
+   },
+   {
+    "date": "2026-10-09",
+    "close": 7811.54
+   },
+   {
+    "date": "2026-10-12",
+    "close": 7807.24
+   },
+   {
+    "date": "2026-10-13",
+    "close": 7805.45
+   },
+   {
+    "date": "2026-10-14",
+    "close": 7718.94
+   },
+   {
+    "date": "2026-10-15",
+    "close": 7744.06
+   },
+   {
+    "date": "2026-10-16",
+    "close": 7659.44
+   },
+   {
+    "date": "2026-10-19",
+    "close": 7690.73
+   },
+   {
+    "date": "2026-10-20",
+    "close": 7712.57
+   },
+   {
+    "date": "2026-10-21",
+    "close": 7757.17
+   },
+   {
+    "date": "2026-10-22",
+    "close": 7663.43
+   },
+   {
+    "date": "2026-10-23",
+    "close": 7623.68
+   },
+   {
+    "date": "2026-10-26",
+    "close": 7676.77
+   },
+   {
+    "date": "2026-10-27",
+    "close": 7722.6
+   },
+   {
+    "date": "2026-10-28",
+    "close": 7743.98
+   },
+   {
+    "date": "2026-10-29",
+    "close": 7720.39
+   },
+   {
+    "date": "2026-10-30",
+    "close": 7580.07
+   },
+   {
+    "date": "2026-11-02",
+    "close": 7541.4
+   },
+   {
+    "date": "2026-11-03",
+    "close": 7568.92
+   },
+   {
+    "date": "2026-11-04",
+    "close": 7688.62
+   },
+   {
+    "date": "2026-11-05",
+    "close": 7353.73
+   },
+   {
+    "date": "2026-11-06",
+    "close": 7376.86
+   },
+   {
+    "date": "2026-11-09",
+    "close": 7549.94
+   },
+   {
+    "date": "2026-11-10",
+    "close": 7520.93
+   },
+   {
+    "date": "2026-11-11",
+    "close": 7619.38
+   },
+   {
+    "date": "2026-11-12",
+    "close": 7592.4
+   },
+   {
+    "date": "2026-11-13",
+    "close": 7561.67
+   },
+   {
+    "date": "2026-11-16",
+    "close": 7416.59
+   },
+   {
+    "date": "2026-11-17",
+    "close": 7340.53
+   },
+   {
+    "date": "2026-11-18",
+    "close": 7323.63
+   },
+   {
+    "date": "2026-11-19",
+    "close": 7175.83
+   },
+   {
+    "date": "2026-11-20",
+    "close": 6910.39
+   },
+   {
+    "date": "2026-11-23",
+    "close": 7237.17
+   },
+   {
+    "date": "2026-11-24",
+    "close": 7201.09
+   },
+   {
+    "date": "2026-11-25",
+    "close": 7182.78
+   },
+   {
+    "date": "2026-11-27",
+    "close": 7297.49
+   },
+   {
+    "date": "2026-11-30",
+    "close": 7344.73
+   },
+   {
+    "date": "2026-12-01",
+    "close": 7404.2
+   },
+   {
+    "date": "2026-12-02",
+    "close": 7401.26
+   },
+   {
+    "date": "2026-12-03",
+    "close": 7405.98
+   },
+   {
+    "date": "2026-12-04",
+    "close": 7297.07
+   },
+   {
+    "date": "2026-12-07",
+    "close": 7222.54
+   },
+   {
+    "date": "2026-12-08",
+    "close": 7257.08
+   },
+   {
+    "date": "2026-12-09",
+    "close": 7258.07
+   },
+   {
+    "date": "2026-12-10",
+    "close": 7046.57
+   },
+   {
+    "date": "2026-12-11",
+    "close": 7066.17
+   },
+   {
+    "date": "2026-12-14",
+    "close": 6984.58
+   },
+   {
+    "date": "2026-12-15",
+    "close": 6893.46
+   },
+   {
+    "date": "2026-12-16",
+    "close": 6974.08
+   },
+   {
+    "date": "2026-12-17",
+    "close": 7196.6
+   },
+   {
+    "date": "2026-12-18",
+    "close": 7301.33
+   },
+   {
+    "date": "2026-12-21",
+    "close": 7349.16
+   },
+   {
+    "date": "2026-12-22",
+    "close": 7318.07
+   },
+   {
+    "date": "2026-12-23",
+    "close": 7378.44
+   },
+   {
+    "date": "2026-12-24",
+    "close": 7430.93
+   }
+  ],
+  "brent": [
+   {
+    "date": "2026-08-21",
+    "close": 91.94
+   },
+   {
+    "date": "2026-08-24",
+    "close": 90.29
+   },
+   {
+    "date": "2026-08-25",
+    "close": 85.79
+   },
+   {
+    "date": "2026-08-26",
+    "close": 86.62
+   },
+   {
+    "date": "2026-08-27",
+    "close": 88.44
+   },
+   {
+    "date": "2026-08-28",
+    "close": 88.27
+   },
+   {
+    "date": "2026-08-31",
+    "close": 90.67
+   },
+   {
+    "date": "2026-09-01",
+    "close": 95.11
+   },
+   {
+    "date": "2026-09-02",
+    "close": 95.25
+   },
+   {
+    "date": "2026-09-03",
+    "close": 95.86
+   },
+   {
+    "date": "2026-09-04",
+    "close": 95.85
+   },
+   {
+    "date": "2026-09-07",
+    "close": 97.26
+   },
+   {
+    "date": "2026-09-08",
+    "close": 99.33
+   },
+   {
+    "date": "2026-09-09",
+    "close": 101.74
+   },
+   {
+    "date": "2026-09-10",
+    "close": 109.27
+   },
+   {
+    "date": "2026-09-11",
+    "close": 103.78
+   },
+   {
+    "date": "2026-09-14",
+    "close": 106.39
+   },
+   {
+    "date": "2026-09-15",
+    "close": 108.48
+   },
+   {
+    "date": "2026-09-16",
+    "close": 105.42
+   },
+   {
+    "date": "2026-09-17",
+    "close": 99.46
+   },
+   {
+    "date": "2026-09-18",
+    "close": 99.03
+   },
+   {
+    "date": "2026-09-21",
+    "close": 95.99
+   },
+   {
+    "date": "2026-09-22",
+    "close": 94.72
+   },
+   {
+    "date": "2026-09-23",
+    "close": 98.36
+   },
+   {
+    "date": "2026-09-24",
+    "close": 100.21
+   },
+   {
+    "date": "2026-09-25",
+    "close": 97.43
+   },
+   {
+    "date": "2026-09-28",
+    "close": 98.63
+   },
+   {
+    "date": "2026-09-29",
+    "close": 95.69
+   },
+   {
+    "date": "2026-09-30",
+    "close": 97.86
+   },
+   {
+    "date": "2026-10-01",
+    "close": 103.05
+   },
+   {
+    "date": "2026-10-02",
+    "close": 102.61
+   },
+   {
+    "date": "2026-10-05",
+    "close": 100.23
+   },
+   {
+    "date": "2026-10-06",
+    "close": 101.03
+   },
+   {
+    "date": "2026-10-07",
+    "close": 101.1
+   },
+   {
+    "date": "2026-10-08",
+    "close": 104.04
+   },
+   {
+    "date": "2026-10-09",
+    "close": 104.42
+   },
+   {
+    "date": "2026-10-12",
+    "close": 106.13
+   },
+   {
+    "date": "2026-10-13",
+    "close": 106.2
+   },
+   {
+    "date": "2026-10-14",
+    "close": 106.1
+   },
+   {
+    "date": "2026-10-15",
+    "close": 105.64
+   },
+   {
+    "date": "2026-10-16",
+    "close": 109.64
+   },
+   {
+    "date": "2026-10-19",
+    "close": 109.15
+   },
+   {
+    "date": "2026-10-20",
+    "close": 109.01
+   },
+   {
+    "date": "2026-10-21",
+    "close": 109.9
+   },
+   {
+    "date": "2026-10-22",
+    "close": 112.96
+   },
+   {
+    "date": "2026-10-23",
+    "close": 112.08
+   },
+   {
+    "date": "2026-10-26",
+    "close": 110.17
+   },
+   {
+    "date": "2026-10-27",
+    "close": 109.67
+   },
+   {
+    "date": "2026-10-28",
+    "close": 110.66
+   },
+   {
+    "date": "2026-10-29",
+    "close": 111.51
+   },
+   {
+    "date": "2026-10-30",
+    "close": 113.4
+   },
+   {
+    "date": "2026-11-02",
+    "close": 104.17
+   },
+   {
+    "date": "2026-11-03",
+    "close": 104.23
+   },
+   {
+    "date": "2026-11-04",
+    "close": 94.55
+   },
+   {
+    "date": "2026-11-05",
+    "close": 99.32
+   },
+   {
+    "date": "2026-11-06",
+    "close": 97.92
+   },
+   {
+    "date": "2026-11-09",
+    "close": 92.26
+   },
+   {
+    "date": "2026-11-10",
+    "close": 91.96
+   },
+   {
+    "date": "2026-11-11",
+    "close": 92.58
+   },
+   {
+    "date": "2026-11-12",
+    "close": 95.95
+   },
+   {
+    "date": "2026-11-13",
+    "close": 96.29
+   },
+   {
+    "date": "2026-11-16",
+    "close": 91.74
+   },
+   {
+    "date": "2026-11-17",
+    "close": 93.43
+   },
+   {
+    "date": "2026-11-18",
+    "close": 91.43
+   },
+   {
+    "date": "2026-11-19",
+    "close": 92.58
+   },
+   {
+    "date": "2026-11-20",
+    "close": 92.48
+   },
+   {
+    "date": "2026-11-23",
+    "close": 86.7
+   },
+   {
+    "date": "2026-11-24",
+    "close": 88.35
+   },
+   {
+    "date": "2026-11-25",
+    "close": 90.7
+   },
+   {
+    "date": "2026-11-26",
+    "close": 91.7
+   },
+   {
+    "date": "2026-11-27",
+    "close": 90.74
+   },
+   {
+    "date": "2026-11-30",
+    "close": 90.62
+   },
+   {
+    "date": "2026-12-01",
+    "close": 94.76
+   },
+   {
+    "date": "2026-12-02",
+    "close": 95.76
+   },
+   {
+    "date": "2026-12-03",
+    "close": 92.89
+   },
+   {
+    "date": "2026-12-04",
+    "close": 90.75
+   },
+   {
+    "date": "2026-12-07",
+    "close": 89.55
+   },
+   {
+    "date": "2026-12-08",
+    "close": 90.75
+   },
+   {
+    "date": "2026-12-09",
+    "close": 90.0
+   },
+   {
+    "date": "2026-12-10",
+    "close": 89.56
+   },
+   {
+    "date": "2026-12-11",
+    "close": 84.46
+   },
+   {
+    "date": "2026-12-14",
+    "close": 84.51
+   },
+   {
+    "date": "2026-12-15",
+    "close": 83.28
+   },
+   {
+    "date": "2026-12-16",
+    "close": 86.43
+   },
+   {
+    "date": "2026-12-17",
+    "close": 87.52
+   },
+   {
+    "date": "2026-12-18",
+    "close": 88.26
+   },
+   {
+    "date": "2026-12-21",
+    "close": 88.66
+   },
+   {
+    "date": "2026-12-22",
+    "close": 91.38
+   },
+   {
+    "date": "2026-12-23",
+    "close": 88.26
+   },
+   {
+    "date": "2026-12-24",
+    "close": 87.97
+   }
+  ],
+  "gold": [
+   {
+    "date": "2026-08-21",
+    "close": 4661.6
+   },
+   {
+    "date": "2026-08-24",
+    "close": 4709.7
+   },
+   {
+    "date": "2026-08-25",
+    "close": 4715.7
+   },
+   {
+    "date": "2026-08-26",
+    "close": 4647.8
+   },
+   {
+    "date": "2026-08-27",
+    "close": 4654.5
+   },
+   {
+    "date": "2026-08-28",
+    "close": 4503.8
+   },
+   {
+    "date": "2026-08-31",
+    "close": 4497.3
+   },
+   {
+    "date": "2026-09-01",
+    "close": 4375.7
+   },
+   {
+    "date": "2026-09-02",
+    "close": 4434.0
+   },
+   {
+    "date": "2026-09-03",
+    "close": 4519.9
+   },
+   {
+    "date": "2026-09-04",
+    "close": 4477.1
+   },
+   {
+    "date": "2026-09-07",
+    "close": 4451.9
+   },
+   {
+    "date": "2026-09-08",
+    "close": 4400.0
+   },
+   {
+    "date": "2026-09-09",
+    "close": 4446.9
+   },
+   {
+    "date": "2026-09-10",
+    "close": 4358.3
+   },
+   {
+    "date": "2026-09-11",
+    "close": 4390.0
+   },
+   {
+    "date": "2026-09-14",
+    "close": 4339.7
+   },
+   {
+    "date": "2026-09-15",
+    "close": 4333.4
+   },
+   {
+    "date": "2026-09-16",
+    "close": 4302.4
+   },
+   {
+    "date": "2026-09-17",
+    "close": 4380.6
+   },
+   {
+    "date": "2026-09-18",
+    "close": 4415.9
+   },
+   {
+    "date": "2026-09-21",
+    "close": 4380.8
+   },
+   {
+    "date": "2026-09-22",
+    "close": 4395.8
+   },
+   {
+    "date": "2026-09-23",
+    "close": 4322.7
+   },
+   {
+    "date": "2026-09-24",
+    "close": 4310.0
+   },
+   {
+    "date": "2026-09-25",
+    "close": 4320.3
+   },
+   {
+    "date": "2026-09-28",
+    "close": 4148.4
+   },
+   {
+    "date": "2026-09-29",
+    "close": 4214.8
+   },
+   {
+    "date": "2026-09-30",
+    "close": 4188.9
+   },
+   {
+    "date": "2026-10-01",
+    "close": 4207.4
+   },
+   {
+    "date": "2026-10-02",
+    "close": 4171.7
+   },
+   {
+    "date": "2026-10-05",
+    "close": 4167.3
+   },
+   {
+    "date": "2026-10-06",
+    "close": 4192.7
+   },
+   {
+    "date": "2026-10-07",
+    "close": 4136.6
+   },
+   {
+    "date": "2026-10-08",
+    "close": 4158.1
+   },
+   {
+    "date": "2026-10-09",
+    "close": 4220.0
+   },
+   {
+    "date": "2026-10-12",
+    "close": 4195.7
+   },
+   {
+    "date": "2026-10-13",
+    "close": 4184.2
+   },
+   {
+    "date": "2026-10-14",
+    "close": 4127.0
+   },
+   {
+    "date": "2026-10-15",
+    "close": 4192.5
+   },
+   {
+    "date": "2026-10-16",
+    "close": 4186.5
+   },
+   {
+    "date": "2026-10-19",
+    "close": 4160.2
+   },
+   {
+    "date": "2026-10-20",
+    "close": 4142.6
+   },
+   {
+    "date": "2026-10-21",
+    "close": 4159.3
+   },
+   {
+    "date": "2026-10-22",
+    "close": 4039.8
+   },
+   {
+    "date": "2026-10-23",
+    "close": 4009.5
+   },
+   {
+    "date": "2026-10-26",
+    "close": 4030.8
+   },
+   {
+    "date": "2026-10-27",
+    "close": 4073.1
+   },
+   {
+    "date": "2026-10-28",
+    "close": 4081.1
+   },
+   {
+    "date": "2026-10-29",
+    "close": 4033.2
+   },
+   {
+    "date": "2026-10-30",
+    "close": 3884.4
+   },
+   {
+    "date": "2026-11-02",
+    "close": 3956.4
+   },
+   {
+    "date": "2026-11-03",
+    "close": 3940.0
+   },
+   {
+    "date": "2026-11-04",
+    "close": 4072.0
+   },
+   {
+    "date": "2026-11-05",
+    "close": 4097.8
+   },
+   {
+    "date": "2026-11-06",
+    "close": 4079.6
+   },
+   {
+    "date": "2026-11-09",
+    "close": 4149.5
+   },
+   {
+    "date": "2026-11-10",
+    "close": 4040.2
+   },
+   {
+    "date": "2026-11-11",
+    "close": 3994.2
+   },
+   {
+    "date": "2026-11-12",
+    "close": 3881.7
+   },
+   {
+    "date": "2026-11-13",
+    "close": 3887.6
+   },
+   {
+    "date": "2026-11-16",
+    "close": 3858.9
+   },
+   {
+    "date": "2026-11-17",
+    "close": 3851.3
+   },
+   {
+    "date": "2026-11-18",
+    "close": 3727.8
+   },
+   {
+    "date": "2026-11-19",
+    "close": 3627.8
+   },
+   {
+    "date": "2026-11-20",
+    "close": 3538.5
+   },
+   {
+    "date": "2026-11-23",
+    "close": 3665.6
+   },
+   {
+    "date": "2026-11-24",
+    "close": 3583.7
+   },
+   {
+    "date": "2026-11-25",
+    "close": 3617.4
+   },
+   {
+    "date": "2026-11-26",
+    "close": 3593.1
+   },
+   {
+    "date": "2026-11-27",
+    "close": 3681.1
+   },
+   {
+    "date": "2026-11-30",
+    "close": 3652.8
+   },
+   {
+    "date": "2026-12-01",
+    "close": 3632.0
+   },
+   {
+    "date": "2026-12-02",
+    "close": 3686.0
+   },
+   {
+    "date": "2026-12-03",
+    "close": 3758.4
+   },
+   {
+    "date": "2026-12-04",
+    "close": 3820.0
+   },
+   {
+    "date": "2026-12-07",
+    "close": 3805.4
+   },
+   {
+    "date": "2026-12-08",
+    "close": 3783.2
+   },
+   {
+    "date": "2026-12-09",
+    "close": 3858.5
+   },
+   {
+    "date": "2026-12-10",
+    "close": 3705.0
+   },
+   {
+    "date": "2026-12-11",
+    "close": 3753.1
+   },
+   {
+    "date": "2026-12-14",
+    "close": 3686.3
+   },
+   {
+    "date": "2026-12-15",
+    "close": 3724.7
+   },
+   {
+    "date": "2026-12-16",
+    "close": 3676.2
+   },
+   {
+    "date": "2026-12-17",
+    "close": 3713.9
+   },
+   {
+    "date": "2026-12-18",
+    "close": 3675.2
+   },
+   {
+    "date": "2026-12-21",
+    "close": 3634.2
+   },
+   {
+    "date": "2026-12-22",
+    "close": 3615.5
+   },
+   {
+    "date": "2026-12-23",
+    "close": 3641.1
+   },
+   {
+    "date": "2026-12-24",
+    "close": 3651.0
+   }
+  ]
+ },
+ "updated_at": "2026-12-25 19:58:37",
+ "lhb": {
+  "count": 72,
+  "items": [
+   {
+    "code": "002439",
+    "name": "启明星辰",
+    "close": 17.41,
+    "pct": 9.98,
+    "net": 314934042.72,
+    "buy_total": 461399699.72,
+    "sell_total": 146465657,
+    "deal": 607865356.72,
+    "turnover": 18.4829,
+    "reason": "日涨幅偏离值达到7%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 102803493.6
+     },
+     {
+      "name": "开源西安西大街证券营业部",
+      "full": "开源证券股份有限公司西安西大街证券营业部",
+      "tag": "游资·西安系",
+      "amount": 74777695
+     },
+     {
+      "name": "中信上海徐汇区龙耀路证券营业部",
+      "full": "中信证券股份有限公司上海徐汇区龙耀路证券营业部",
+      "tag": null,
+      "amount": 57516424
+     },
+     {
+      "name": "甬兴证券有限公司北京分公司",
+      "full": "甬兴证券有限公司北京分公司",
+      "tag": null,
+      "amount": 56869659
+     },
+     {
+      "name": "华泰北京建国路证券营业部",
+      "full": "华泰证券股份有限公司北京建国路证券营业部",
+      "tag": null,
+      "amount": 53671485.36
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 45811946
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 34374750
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 25164666
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 20873598
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 19678553
+     }
+    ]
+   },
+   {
+    "code": "002212",
+    "name": "天融信",
+    "close": 8.47,
+    "pct": 10,
+    "net": 251843422.05,
+    "buy_total": 392357085.05,
+    "sell_total": 140513663,
+    "deal": 532870748.05,
+    "turnover": 9.484,
+    "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券；日涨幅偏离值达到7%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "东莞常熟东南大道证券营业部",
+      "full": "东莞证券股份有限公司常熟东南大道证券营业部",
+      "tag": null,
+      "amount": 127074100.55
+     },
+     {
+      "name": "华鑫证券上海金山证券营业部",
+      "full": "华鑫证券有限责任公司上海金山证券营业部",
+      "tag": "炒股养家",
+      "amount": 72504424
+     },
+     {
+      "name": "开源西安西大街证券营业部",
+      "full": "开源证券股份有限公司西安西大街证券营业部",
+      "tag": "游资·西安系",
+      "amount": 68656087.5
+     },
+     {
+      "name": "华泰长沙湘江中路证券营业部",
+      "full": "华泰证券股份有限公司长沙湘江中路证券营业部",
+      "tag": null,
+      "amount": 54986992
+     },
+     {
+      "name": "华泰长沙湘江中路证券营业部",
+      "full": "华泰证券股份有限公司长沙湘江中路证券营业部",
+      "tag": null,
+      "amount": 47325492
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "华鑫证券上海莘庄证券营业部",
+      "full": "华鑫证券有限责任公司上海莘庄证券营业部",
+      "tag": "炒股养家",
+      "amount": 51662756
+     },
+     {
+      "name": "华鑫证券上海莘庄证券营业部",
+      "full": "华鑫证券有限责任公司上海莘庄证券营业部",
+      "tag": "炒股养家",
+      "amount": 51519536
+     },
+     {
+      "name": "国新北京分公司",
+      "full": "国新证券股份有限公司北京分公司",
+      "tag": null,
+      "amount": 28410362
+     },
+     {
+      "name": "国新北京分公司",
+      "full": "国新证券股份有限公司北京分公司",
+      "tag": null,
+      "amount": 28379562
+     },
+     {
+      "name": "中国中金财富证券有限公司上海分公司",
+      "full": "中国中金财富证券有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 21022616
+     }
+    ]
+   },
+   {
+    "code": "002645",
+    "name": "华宏科技",
+    "close": 13.54,
+    "pct": 9.99,
+    "net": 137146124.33,
+    "buy_total": 224685222.05,
+    "sell_total": 87539097.72,
+    "deal": 312224319.77,
+    "turnover": 9.3199,
+    "reason": "日涨幅偏离值达到7%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "开源西安西大街证券营业部",
+      "full": "开源证券股份有限公司西安西大街证券营业部",
+      "tag": "游资·西安系",
+      "amount": 74553977
+     },
+     {
+      "name": "平安浙江分公司",
+      "full": "平安证券股份有限公司浙江分公司",
+      "tag": null,
+      "amount": 40781645
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 33256868.95
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 21508656
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 21047244.4
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 32526698
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 15481102.1
+     },
+     {
+      "name": "华泰江阴福泰路证券营业部",
+      "full": "华泰证券股份有限公司江阴福泰路证券营业部",
+      "tag": null,
+      "amount": 14350143
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 13784265
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 10881445.62
+     }
+    ]
+   },
+   {
+    "code": "002045",
+    "name": "国光电器",
+    "close": 11.66,
+    "pct": 0.87,
+    "net": 135458310.69,
+    "buy_total": 314205090.27,
+    "sell_total": 178746779.58,
+    "deal": 492951869.85,
+    "turnover": 35.1889,
+    "reason": "日换手率达到20%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "国泰海通宁波和济街证券营业部",
+      "full": "国泰海通证券股份有限公司宁波和济街证券营业部",
+      "tag": null,
+      "amount": 65717938
+     },
+     {
+      "name": "华泰深圳彩田路证券营业部",
+      "full": "华泰证券股份有限公司深圳彩田路证券营业部",
+      "tag": null,
+      "amount": 65211669.04
+     },
+     {
+      "name": "国泰海通上海分公司",
+      "full": "国泰海通证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 47100910.48
+     },
+     {
+      "name": "国泰海通杭州文一西路证券营业部",
+      "full": "国泰海通证券股份有限公司杭州文一西路证券营业部",
+      "tag": null,
+      "amount": 41406940
+     },
+     {
+      "name": "华泰长沙湘江中路证券营业部",
+      "full": "华泰证券股份有限公司长沙湘江中路证券营业部",
+      "tag": null,
+      "amount": 35936091.84
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通连云港巨龙南路证券营业部",
+      "full": "国泰海通证券股份有限公司连云港巨龙南路证券营业部",
+      "tag": null,
+      "amount": 40163087
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 38641832.43
+     },
+     {
+      "name": "中信建投南昌桃苑大街证券营业部",
+      "full": "中信建投证券股份有限公司南昌桃苑大街证券营业部",
+      "tag": null,
+      "amount": 37367609.95
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 34692251.2
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 26685987
+     }
+    ]
+   },
+   {
+    "code": "300066",
+    "name": "三川智慧",
+    "close": 4.67,
+    "pct": 15.02,
+    "net": 99229934.33,
+    "buy_total": 128355579.47,
+    "sell_total": 29125645.14,
+    "deal": 157481224.61,
+    "turnover": 10.4287,
+    "reason": "日涨幅达到15%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "国泰海通上海长宁区江苏路证券营业部",
+      "full": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+      "tag": null,
+      "amount": 64966931
+     },
+     {
+      "name": "华鑫证券上海徐汇区瑞平路证券营业部",
+      "full": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+      "tag": "炒股养家",
+      "amount": 28297229
+     },
+     {
+      "name": "中国银河青岛海口路证券营业部",
+      "full": "中国银河证券股份有限公司青岛海口路证券营业部",
+      "tag": null,
+      "amount": 11382164
+     },
+     {
+      "name": "平安浙江分公司",
+      "full": "平安证券股份有限公司浙江分公司",
+      "tag": null,
+      "amount": 10587694
+     },
+     {
+      "name": "东方上海松江区沪亭北路证券营业部",
+      "full": "东方证券股份有限公司上海松江区沪亭北路证券营业部",
+      "tag": null,
+      "amount": 7691585.47
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "山西太原西矿街证券营业部",
+      "full": "山西证券股份有限公司太原西矿街证券营业部",
+      "tag": null,
+      "amount": 7556314
+     },
+     {
+      "name": "国信深圳泰然九路证券营业部",
+      "full": "国信证券股份有限公司深圳泰然九路证券营业部",
+      "tag": null,
+      "amount": 6310669
+     },
+     {
+      "name": "国盛鹰潭胜利西路证券营业部",
+      "full": "国盛证券股份有限公司鹰潭胜利西路证券营业部",
+      "tag": null,
+      "amount": 5501757
+     },
+     {
+      "name": "中信如皋福寿路证券营业部",
+      "full": "中信证券股份有限公司如皋福寿路证券营业部",
+      "tag": null,
+      "amount": 4904717
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 3580634.18
+     }
+    ]
+   },
+   {
+    "code": "002889",
+    "name": "东方嘉盛",
+    "close": 18.33,
+    "pct": 10.02,
+    "net": 92760078.81,
+    "buy_total": 134983585.1,
+    "sell_total": 42223506.29,
+    "deal": 177207091.39,
+    "turnover": 16.5335,
+    "reason": "日涨幅偏离值达到7%的前5只证券；连续三个交易日内，涨幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "国泰海通上海长宁区江苏路证券营业部",
+      "full": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+      "tag": null,
+      "amount": 77784518.96
+     },
+     {
+      "name": "平安浙江分公司",
+      "full": "平安证券股份有限公司浙江分公司",
+      "tag": null,
+      "amount": 35424601.84
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 33411794.34
+     },
+     {
+      "name": "国新北京分公司",
+      "full": "国新证券股份有限公司北京分公司",
+      "tag": null,
+      "amount": 32869487
+     },
+     {
+      "name": "东方无锡梁清路证券营业部",
+      "full": "东方证券股份有限公司无锡梁清路证券营业部",
+      "tag": null,
+      "amount": 32858441
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通上海长宁区江苏路证券营业部",
+      "full": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+      "tag": null,
+      "amount": 58874044.4
+     },
+     {
+      "name": "平安浙江分公司",
+      "full": "平安证券股份有限公司浙江分公司",
+      "tag": null,
+      "amount": 31017562.08
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 24035803.36
+     },
+     {
+      "name": "国新北京分公司",
+      "full": "国新证券股份有限公司北京分公司",
+      "tag": null,
+      "amount": 21118171
+     },
+     {
+      "name": "华鑫证券上海徐汇区瑞平路证券营业部",
+      "full": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+      "tag": "炒股养家",
+      "amount": 17437048
+     }
+    ]
+   },
+   {
+    "code": "600868",
+    "name": "梅雁吉祥",
+    "close": 2.63,
+    "pct": 10.04,
+    "net": 81188949,
+    "buy_total": 103815026,
+    "sell_total": 22626077,
+    "deal": 126441103,
+    "turnover": 6.6573,
+    "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 34314392
+     },
+     {
+      "name": "开源西安太华路证券营业部",
+      "full": "开源证券股份有限公司西安太华路证券营业部",
+      "tag": null,
+      "amount": 30121390
+     },
+     {
+      "name": "国泰海通连云港巨龙南路证券营业部",
+      "full": "国泰海通证券股份有限公司连云港巨龙南路证券营业部",
+      "tag": null,
+      "amount": 21302737
+     },
+     {
+      "name": "国泰海通南京金融城证券营业部",
+      "full": "国泰海通证券股份有限公司南京金融城证券营业部",
+      "tag": null,
+      "amount": 9478512
+     },
+     {
+      "name": "东吴宁波前河南路证券营业部",
+      "full": "东吴证券股份有限公司宁波前河南路证券营业部",
+      "tag": null,
+      "amount": 8597995
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "中国银河台州银座北街证券营业部",
+      "full": "中国银河证券股份有限公司台州银座北街证券营业部",
+      "tag": "台州帮",
+      "amount": 8506209
+     },
+     {
+      "name": "国元合肥寿春路第一证券营业部",
+      "full": "国元证券股份有限公司合肥寿春路第一证券营业部",
+      "tag": null,
+      "amount": 6599196
+     },
+     {
+      "name": "华泰南通湖东路证券营业部",
+      "full": "华泰证券股份有限公司南通湖东路证券营业部",
+      "tag": null,
+      "amount": 2788485
+     },
+     {
+      "name": "国泰海通北京知春里证券营业部",
+      "full": "国泰海通证券股份有限公司北京知春里证券营业部",
+      "tag": null,
+      "amount": 2475093
+     },
+     {
+      "name": "东方财富拉萨团结路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 2257094
+     }
+    ]
+   },
+   {
+    "code": "000158",
+    "name": "常山北明",
+    "close": 16.59,
+    "pct": -9.98,
+    "net": 80625355.79,
+    "buy_total": 383900013.73,
+    "sell_total": 303274657.94,
+    "deal": 687174671.67,
+    "turnover": 18.4117,
+    "reason": "日跌幅偏离值达到7%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 105838240.89
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 76702758.8
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 66789579.63
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 52460533.42
+     },
+     {
+      "name": "东方财富拉萨团结路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 43694342.79
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 74615491.6
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 57958999.15
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 50350880.49
+     },
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 48986075.7
+     },
+     {
+      "name": "东方财富拉萨团结路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 46166103.3
+     }
+    ]
+   },
+   {
+    "code": "003029",
+    "name": "吉大正元",
+    "close": 25.11,
+    "pct": 5.99,
+    "net": 56837035.12,
+    "buy_total": 134742637.91,
+    "sell_total": 77905602.79,
+    "deal": 212648240.7,
+    "turnover": 26.6347,
+    "reason": "日振幅值达到15%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 39040575.91
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 31140897
+     },
+     {
+      "name": "国泰海通南京太平南路证券营业部",
+      "full": "国泰海通证券股份有限公司南京太平南路证券营业部",
+      "tag": "作手新一",
+      "amount": 18787044
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 16479722
+     },
+     {
+      "name": "国泰海通昆明人民中路证券营业部",
+      "full": "国泰海通证券股份有限公司昆明人民中路证券营业部",
+      "tag": null,
+      "amount": 15411960
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 23393394.99
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 20502800
+     },
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 12988513
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 10556929
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 9719044.8
+     }
+    ]
+   },
+   {
+    "code": "003040",
+    "name": "楚天龙",
+    "close": 14.16,
+    "pct": 6.47,
+    "net": 52189047.87,
+    "buy_total": 311356533.83,
+    "sell_total": 259167485.96,
+    "deal": 570524019.79,
+    "turnover": 24.992,
+    "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 61274365.21
+     },
+     {
+      "name": "深股通专用",
+      "full": "深股通专用",
+      "tag": "北向资金",
+      "amount": 60499175.49
+     },
+     {
+      "name": "中国银河无锡梁溪路证券营业部",
+      "full": "中国银河证券股份有限公司无锡梁溪路证券营业部",
+      "tag": null,
+      "amount": 57596620.25
+     },
+     {
+      "name": "国新北京分公司",
+      "full": "国新证券股份有限公司北京分公司",
+      "tag": null,
+      "amount": 51148531
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 45568327.8
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 57025302.65
+     },
+     {
+      "name": "深股通专用",
+      "full": "深股通专用",
+      "tag": "北向资金",
+      "amount": 54471818.94
+     },
+     {
+      "name": "国新北京分公司",
+      "full": "国新证券股份有限公司北京分公司",
+      "tag": null,
+      "amount": 53364039
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 53100084.37
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 41004908
+     }
+    ]
+   },
+   {
+    "code": "603906",
+    "name": "龙蟠科技",
+    "close": 14.91,
+    "pct": 10.04,
+    "net": 47346104.28,
+    "buy_total": 131412545.56,
+    "sell_total": 84066441.28,
+    "deal": 215478986.84,
+    "turnover": 8.214,
+    "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "开源西安太华路证券营业部",
+      "full": "开源证券股份有限公司西安太华路证券营业部",
+      "tag": null,
+      "amount": 31505068.56
+     },
+     {
+      "name": "国泰海通长宁区江苏路证券营业部",
+      "full": "国泰海通证券股份有限公司长宁区江苏路证券营业部",
+      "tag": null,
+      "amount": 29308263
+     },
+     {
+      "name": "华鑫证券上海徐汇区瑞平路证券营业部",
+      "full": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+      "tag": "炒股养家",
+      "amount": 28795878
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 25584887
+     },
+     {
+      "name": "华泰总部",
+      "full": "华泰证券股份有限公司总部",
+      "tag": null,
+      "amount": 16218449
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 26822525.66
+     },
+     {
+      "name": "广发湖南分公司",
+      "full": "广发证券股份有限公司湖南分公司",
+      "tag": null,
+      "amount": 24692836.95
+     },
+     {
+      "name": "国泰海通上海静安区新闸路证券营业部",
+      "full": "国泰海通证券股份有限公司上海静安区新闸路证券营业部",
+      "tag": null,
+      "amount": 14961777.25
+     },
+     {
+      "name": "广发总部",
+      "full": "广发证券股份有限公司总部",
+      "tag": null,
+      "amount": 9009880
+     },
+     {
+      "name": "国泰海通南京广州路证券营业部",
+      "full": "国泰海通证券股份有限公司南京广州路证券营业部",
+      "tag": null,
+      "amount": 8579421.42
+     }
+    ]
+   },
+   {
+    "code": "688651",
+    "name": "盛邦安全",
+    "close": 33.18,
+    "pct": 6.86,
+    "net": 38341251.68,
+    "buy_total": 72488298.81,
+    "sell_total": 34147047.13,
+    "deal": 106635345.94,
+    "turnover": 33.9349,
+    "reason": "有价格涨跌幅限制的日换手率达到30%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "长江上海浦东新区东明路证券营业部",
+      "full": "长江证券股份有限公司上海浦东新区东明路证券营业部",
+      "tag": null,
+      "amount": 18101088
+     },
+     {
+      "name": "中信宁波天童北路证券营业部",
+      "full": "中信证券股份有限公司宁波天童北路证券营业部",
+      "tag": null,
+      "amount": 15967460.64
+     },
+     {
+      "name": "兴业福州工业路证券营业部",
+      "full": "兴业证券股份有限公司福州工业路证券营业部",
+      "tag": null,
+      "amount": 14282014.12
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 13636105.64
+     },
+     {
+      "name": "中信北京紫竹院路证券营业部",
+      "full": "中信证券股份有限公司北京紫竹院路证券营业部",
+      "tag": null,
+      "amount": 10501630.41
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 9710530.97
+     },
+     {
+      "name": "中信北京望京证券营业部",
+      "full": "中信证券股份有限公司北京望京证券营业部",
+      "tag": null,
+      "amount": 6335360.21
+     },
+     {
+      "name": "中信深圳深南中路中信大厦证券营业部",
+      "full": "中信证券股份有限公司深圳深南中路中信大厦证券营业部",
+      "tag": null,
+      "amount": 6199134.05
+     },
+     {
+      "name": "东方财富拉萨团结路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 6126991.61
+     },
+     {
+      "name": "广发广州黄埔大道证券营业部",
+      "full": "广发证券股份有限公司广州黄埔大道证券营业部",
+      "tag": null,
+      "amount": 5775030.29
+     }
+    ]
+   },
+   {
+    "code": "300340",
+    "name": "科恒股份",
+    "close": 8.21,
+    "pct": 20.03,
+    "net": 35944157.39,
+    "buy_total": 76714412.6,
+    "sell_total": 40770255.21,
+    "deal": 117484667.81,
+    "turnover": 15.6558,
+    "reason": "日涨幅达到15%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "华鑫证券上海徐汇区瑞平路证券营业部",
+      "full": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+      "tag": "炒股养家",
+      "amount": 19899617
+     },
+     {
+      "name": "平安浙江分公司",
+      "full": "平安证券股份有限公司浙江分公司",
+      "tag": null,
+      "amount": 11614194
+     },
+     {
+      "name": "东方常熟李闸路证券营业部",
+      "full": "东方证券股份有限公司常熟李闸路证券营业部",
+      "tag": null,
+      "amount": 10878996
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 9962615.6
+     },
+     {
+      "name": "平安金华李渔路证券营业部",
+      "full": "平安证券股份有限公司金华李渔路证券营业部",
+      "tag": null,
+      "amount": 9773478
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通深圳深南大道京基一百证券营业部",
+      "full": "国泰海通证券股份有限公司深圳深南大道京基一百证券营业部",
+      "tag": null,
+      "amount": 14974078.45
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 8698899.32
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 6427307.6
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 5586221.84
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 4253555
+     }
+    ]
+   },
+   {
+    "code": "000985",
+    "name": "大庆华科",
+    "close": 18.55,
+    "pct": 10.02,
+    "net": 35765606.6,
+    "buy_total": 99407427.6,
+    "sell_total": 63641821,
+    "deal": 163049248.6,
+    "turnover": 10.8959,
+    "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 27109500
+     },
+     {
+      "name": "华鑫证券泉州杏秀路证券营业部",
+      "full": "华鑫证券有限责任公司泉州杏秀路证券营业部",
+      "tag": null,
+      "amount": 19986516.4
+     },
+     {
+      "name": "广发广州马场路广发证券大厦证券营业部",
+      "full": "广发证券股份有限公司广州马场路广发证券大厦证券营业部",
+      "tag": null,
+      "amount": 17050850
+     },
+     {
+      "name": "华福温州分公司",
+      "full": "华福证券股份有限公司温州分公司",
+      "tag": null,
+      "amount": 13485507.2
+     },
+     {
+      "name": "华鑫证券北京工体东路证券营业部",
+      "full": "华鑫证券有限责任公司北京工体东路证券营业部",
+      "tag": null,
+      "amount": 11908925
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "华鑫证券泉州杏秀路证券营业部",
+      "full": "华鑫证券有限责任公司泉州杏秀路证券营业部",
+      "tag": null,
+      "amount": 14238980
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 13961163
+     },
+     {
+      "name": "华鑫证券北京工体东路证券营业部",
+      "full": "华鑫证券有限责任公司北京工体东路证券营业部",
+      "tag": null,
+      "amount": 11794090
+     },
+     {
+      "name": "中国中金财富证券有限公司安徽分公司",
+      "full": "中国中金财富证券有限公司安徽分公司",
+      "tag": null,
+      "amount": 11774047
+     },
+     {
+      "name": "开源西安曲江池西路证券营业部",
+      "full": "开源证券股份有限公司西安曲江池西路证券营业部",
+      "tag": null,
+      "amount": 11589107
+     }
+    ]
+   },
+   {
+    "code": "000980",
+    "name": "众泰汽车",
+    "close": 1.28,
+    "pct": 5.79,
+    "net": 24560266.04,
+    "buy_total": 45092872.04,
+    "sell_total": 20532606,
+    "deal": 65625478.04,
+    "turnover": 5.1417,
+    "reason": "日振幅值达到15%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 12846457.62
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 8276258.9
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 5858537
+     },
+     {
+      "name": "中泰深圳科苑南路证券营业部",
+      "full": "中泰证券股份有限公司深圳科苑南路证券营业部",
+      "tag": null,
+      "amount": 4759813
+     },
+     {
+      "name": "东方财富拉萨团结路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 4719457
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "东方财富拉萨团结路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 4044198
+     },
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 4004520
+     },
+     {
+      "name": "财通绍兴柯桥区钱清钱门大道证券营业部",
+      "full": "财通证券股份有限公司绍兴柯桥区钱清钱门大道证券营业部",
+      "tag": "赵老哥",
+      "amount": 3843530
+     },
+     {
+      "name": "东方财富拉萨东环路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 3672863
+     },
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 3333696
+     }
+    ]
+   },
+   {
+    "code": "301513",
+    "name": "尚水智能",
+    "close": 65.34,
+    "pct": 8.27,
+    "net": 23622635.75,
+    "buy_total": 84779777.12,
+    "sell_total": 61157141.37,
+    "deal": 145936918.49,
+    "turnover": 42.9014,
+    "reason": "日换手率达到30%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 23595183.14
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 16895704.5
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 16002085.28
+     },
+     {
+      "name": "东方财富拉萨东环路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 7352271.75
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 6646683.6
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 19903865.21
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 10593582.16
+     },
+     {
+      "name": "光大余姚南雷南路证券营业部",
+      "full": "光大证券股份有限公司余姚南雷南路证券营业部",
+      "tag": null,
+      "amount": 10175689
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 8923046
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 7127712
+     }
+    ]
+   },
+   {
+    "code": "600579",
+    "name": "中化装备",
+    "close": 7.29,
+    "pct": 9.95,
+    "net": 19868440.99,
+    "buy_total": 86078232.5,
+    "sell_total": 66209791.51,
+    "deal": 152288024.01,
+    "turnover": 7.408,
+    "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "开源西安太华路证券营业部",
+      "full": "开源证券股份有限公司西安太华路证券营业部",
+      "tag": null,
+      "amount": 31206747
+     },
+     {
+      "name": "国泰海通深圳香蜜湖路证券营业部",
+      "full": "国泰海通证券股份有限公司深圳香蜜湖路证券营业部",
+      "tag": null,
+      "amount": 16240320
+     },
+     {
+      "name": "中信深圳深南中路中信大厦证券营业部",
+      "full": "中信证券股份有限公司深圳深南中路中信大厦证券营业部",
+      "tag": null,
+      "amount": 14472782.5
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 12567941.3
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 11590441.7
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "开源西安太华路证券营业部",
+      "full": "开源证券股份有限公司西安太华路证券营业部",
+      "tag": null,
+      "amount": 25495893
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 11785409.77
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 10448675
+     },
+     {
+      "name": "招商北京金融大街证券营业部",
+      "full": "招商证券股份有限公司北京金融大街证券营业部",
+      "tag": null,
+      "amount": 9906532.74
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 8573281
+     }
+    ]
+   },
+   {
+    "code": "002104",
+    "name": "恒宝股份",
+    "close": 13.43,
+    "pct": 9.99,
+    "net": 19759148.41,
+    "buy_total": 196203555.93,
+    "sell_total": 176444407.52,
+    "deal": 372647963.45,
+    "turnover": 25.6562,
+    "reason": "日涨幅偏离值达到7%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "国泰海通北京安贞门证券营业部",
+      "full": "国泰海通证券股份有限公司北京安贞门证券营业部",
+      "tag": null,
+      "amount": 36136593.29
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 34004269
+     },
+     {
+      "name": "东方杭州龙井路证券营业部",
+      "full": "东方证券股份有限公司杭州龙井路证券营业部",
+      "tag": null,
+      "amount": 32117283
+     },
+     {
+      "name": "平安浙江分公司",
+      "full": "平安证券股份有限公司浙江分公司",
+      "tag": null,
+      "amount": 32015116
+     },
+     {
+      "name": "国泰海通连云港巨龙南路证券营业部",
+      "full": "国泰海通证券股份有限公司连云港巨龙南路证券营业部",
+      "tag": null,
+      "amount": 30404075.64
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 51132860.74
+     },
+     {
+      "name": "华鑫证券南京清凉门大街证券营业部",
+      "full": "华鑫证券有限责任公司南京清凉门大街证券营业部",
+      "tag": null,
+      "amount": 45589478
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 25886237.78
+     },
+     {
+      "name": "平安绍兴解放大道证券营业部",
+      "full": "平安证券股份有限公司绍兴解放大道证券营业部",
+      "tag": "赵老哥",
+      "amount": 24133710
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 21520465
+     }
+    ]
+   },
+   {
+    "code": "001326",
+    "name": "联域股份",
+    "close": 70.1,
+    "pct": 9.74,
+    "net": 18378931.81,
+    "buy_total": 162367667.03,
+    "sell_total": 143988735.22,
+    "deal": 306356402.25,
+    "turnover": 34.0061,
+    "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "广发上海虹口区杨树浦路证券营业部",
+      "full": "广发证券股份有限公司上海虹口区杨树浦路证券营业部",
+      "tag": "游资·杨树浦路",
+      "amount": 68430364.44
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 32184185
+     },
+     {
+      "name": "中信建投昌吉北京南路证券营业部",
+      "full": "中信建投证券股份有限公司昌吉北京南路证券营业部",
+      "tag": null,
+      "amount": 21444452.59
+     },
+     {
+      "name": "国泰海通宁波和济街证券营业部",
+      "full": "国泰海通证券股份有限公司宁波和济街证券营业部",
+      "tag": null,
+      "amount": 20417052
+     },
+     {
+      "name": "东方财富昌都两江大道证券营业部",
+      "full": "东方财富证券股份有限公司昌都两江大道证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 19340703
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 46408087.17
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 23512739
+     },
+     {
+      "name": "招商深圳南山南油大道证券营业部",
+      "full": "招商证券股份有限公司深圳南山南油大道证券营业部",
+      "tag": null,
+      "amount": 21529136
+     },
+     {
+      "name": "东方财富昌都两江大道证券营业部",
+      "full": "东方财富证券股份有限公司昌都两江大道证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 19256423
+     },
+     {
+      "name": "中银国际深圳中心四路证券营业部",
+      "full": "中银国际证券股份有限公司深圳中心四路证券营业部",
+      "tag": null,
+      "amount": 18865712.3
+     }
+    ]
+   },
+   {
+    "code": "601500",
+    "name": "通用股份",
+    "close": 3.06,
+    "pct": -0.97,
+    "net": 18137335.95,
+    "buy_total": 18137335.95,
+    "sell_total": null,
+    "deal": 18137335.95,
+    "turnover": 0.7344,
+    "reason": "单只标的证券的当日融资买入数量达到当日该证券总交易量的50％以上",
+    "buy_seats": [
+     {
+      "name": "中国银河",
+      "full": "中国银河证券股份有限公司",
+      "tag": null,
+      "amount": 16078577.95
+     },
+     {
+      "name": "华泰",
+      "full": "华泰证券股份有限公司",
+      "tag": null,
+      "amount": 1278906
+     },
+     {
+      "name": "国信",
+      "full": "国信证券股份有限公司",
+      "tag": null,
+      "amount": 329895
+     },
+     {
+      "name": "中信",
+      "full": "中信证券股份有限公司",
+      "tag": null,
+      "amount": 236669
+     },
+     {
+      "name": "中信建投",
+      "full": "中信建投证券股份有限公司",
+      "tag": null,
+      "amount": 213288
+     }
+    ],
+    "sell_seats": []
+   },
+   {
+    "code": "600293",
+    "name": "三峡新材",
+    "close": 3.33,
+    "pct": 9.9,
+    "net": 17645973.56,
+    "buy_total": 94248133.21,
+    "sell_total": 76602159.65,
+    "deal": 170850292.86,
+    "turnover": 8.7902,
+    "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "平安浙江分公司",
+      "full": "平安证券股份有限公司浙江分公司",
+      "tag": null,
+      "amount": 28099229
+     },
+     {
+      "name": "华泰总部",
+      "full": "华泰证券股份有限公司总部",
+      "tag": null,
+      "amount": 26570764.71
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 18517964.5
+     },
+     {
+      "name": "国泰海通海口国贸大道证券营业部",
+      "full": "国泰海通证券股份有限公司海口国贸大道证券营业部",
+      "tag": null,
+      "amount": 10995163
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 10065012
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 21829681.65
+     },
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 20686804
+     },
+     {
+      "name": "瑞银证券上海花园石桥路证券营业部",
+      "full": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+      "tag": "外资席位",
+      "amount": 12873428
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 10739316
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 10472930
+     }
+    ]
+   },
+   {
+    "code": "600567",
+    "name": "山鹰国际",
+    "close": 0.52,
+    "pct": -10.34,
+    "net": 10496381.12,
+    "buy_total": 21646522,
+    "sell_total": 11150140.88,
+    "deal": 32796662.88,
+    "turnover": 0.1488,
+    "reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券；有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "金融街乌海海拉南路证券营业部",
+      "full": "金融街证券股份有限公司乌海海拉南路证券营业部",
+      "tag": null,
+      "amount": 17850948
+     },
+     {
+      "name": "东方财富昌都两江大道证券营业部",
+      "full": "东方财富证券股份有限公司昌都两江大道证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 1873282
+     },
+     {
+      "name": "中国银河襄阳证券营业部",
+      "full": "中国银河证券股份有限公司襄阳证券营业部",
+      "tag": null,
+      "amount": 704448
+     },
+     {
+      "name": "国泰海通大同向阳街证券营业部",
+      "full": "国泰海通证券股份有限公司大同向阳街证券营业部",
+      "tag": null,
+      "amount": 622122
+     },
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 595722
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "中信深圳福田金田路证券营业部",
+      "full": "中信证券股份有限公司深圳福田金田路证券营业部",
+      "tag": "金田路",
+      "amount": 4188480
+     },
+     {
+      "name": "国泰海通深圳海田路证券营业部",
+      "full": "国泰海通证券股份有限公司深圳海田路证券营业部",
+      "tag": null,
+      "amount": 1919808
+     },
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 1747134
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 1742044
+     },
+     {
+      "name": "国金上海奉贤区金碧路证券营业部",
+      "full": "国金证券股份有限公司上海奉贤区金碧路证券营业部",
+      "tag": null,
+      "amount": 1552674.88
+     }
+    ]
+   },
+   {
+    "code": "000078",
+    "name": "ST海王",
+    "close": 0.85,
+    "pct": 10.39,
+    "net": 5314107.67,
+    "buy_total": 23086691.5,
+    "sell_total": 17772583.83,
+    "deal": 40859275.33,
+    "turnover": 6.5553,
+    "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券；日振幅值达到15%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 4249952
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 4243863.25
+     },
+     {
+      "name": "东方财富拉萨团结路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 4242003
+     },
+     {
+      "name": "东方财富山南香曲东路证券营业部",
+      "full": "东方财富证券股份有限公司山南香曲东路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 3299442
+     },
+     {
+      "name": "东方财富拉萨团结路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 3037757.5
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 3323122.91
+     },
+     {
+      "name": "东方财富拉萨东城区江苏大道证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 2718844
+     },
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 2662728
+     },
+     {
+      "name": "东方财富山南香曲东路证券营业部",
+      "full": "东方财富证券股份有限公司山南香曲东路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 2488902
+     },
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 2319110.3
+     }
+    ]
+   },
+   {
+    "code": "002193",
+    "name": "ST如意",
+    "close": 2.83,
+    "pct": 10.12,
+    "net": 4169389,
+    "buy_total": 5538944,
+    "sell_total": 1369555,
+    "deal": 6908499,
+    "turnover": 0.4685,
+    "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "国泰海通成都龙腾东路营业部",
+      "full": "国泰海通证券股份有限公司成都龙腾东路营业部",
+      "tag": null,
+      "amount": 1412736
+     },
+     {
+      "name": "国泰海通合肥创新大道证券营业部",
+      "full": "国泰海通证券股份有限公司合肥创新大道证券营业部",
+      "tag": null,
+      "amount": 1368857
+     },
+     {
+      "name": "湘财长沙新民路证券营业部",
+      "full": "湘财证券股份有限公司长沙新民路证券营业部",
+      "tag": null,
+      "amount": 1280374
+     },
+     {
+      "name": "中国银河青田临江东路证券营业部",
+      "full": "中国银河证券股份有限公司青田临江东路证券营业部",
+      "tag": null,
+      "amount": 907015
+     },
+     {
+      "name": "东海珠海吉大路证券营业部",
+      "full": "东海证券股份有限公司珠海吉大路证券营业部",
+      "tag": null,
+      "amount": 569962
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通广州琶洲证券营业部",
+      "full": "国泰海通证券股份有限公司广州琶洲证券营业部",
+      "tag": null,
+      "amount": 417496
+     },
+     {
+      "name": "光大成都红星路证券营业部",
+      "full": "光大证券股份有限公司成都红星路证券营业部",
+      "tag": null,
+      "amount": 276491
+     },
+     {
+      "name": "国投茂名西粤南路证券营业部",
+      "full": "国投证券股份有限公司茂名西粤南路证券营业部",
+      "tag": null,
+      "amount": 264406
+     },
+     {
+      "name": "德邦上海普陀区志丹路证券营业部",
+      "full": "德邦证券股份有限公司上海普陀区志丹路证券营业部",
+      "tag": null,
+      "amount": 242217
+     },
+     {
+      "name": "平安深圳深南东路罗湖商务中心证券营业部",
+      "full": "平安证券股份有限公司深圳深南东路罗湖商务中心证券营业部",
+      "tag": null,
+      "amount": 168945
+     }
+    ]
+   },
+   {
+    "code": "920906",
+    "name": "舜宇精工",
+    "close": 15.39,
+    "pct": -11.55,
+    "net": 3620615.24,
+    "buy_total": 25389006.15,
+    "sell_total": 21768390.91,
+    "deal": 47157397.06,
+    "turnover": 21.2181,
+    "reason": "当日换手率达到20%的前5只股票",
+    "buy_seats": [
+     {
+      "name": "国信深圳互联网分公司",
+      "full": "国信证券股份有限公司深圳互联网分公司",
+      "tag": null,
+      "amount": 11963922.42
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 5602695.03
+     },
+     {
+      "name": "国信深圳红岭中路证券营业部",
+      "full": "国信证券股份有限公司深圳红岭中路证券营业部",
+      "tag": null,
+      "amount": 3848490.38
+     },
+     {
+      "name": "中信建投北京东城分公司",
+      "full": "中信建投证券股份有限公司北京东城分公司",
+      "tag": null,
+      "amount": 2387697.55
+     },
+     {
+      "name": "中信建投广州珠江新城证券营业部",
+      "full": "中信建投证券股份有限公司广州珠江新城证券营业部",
+      "tag": null,
+      "amount": 1586200.77
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 6939388.17
+     },
+     {
+      "name": "国泰海通江苏连云港巨龙南路营业部",
+      "full": "国泰海通证券股份有限公司江苏连云港巨龙南路营业部",
+      "tag": null,
+      "amount": 5841681.55
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 3284636.12
+     },
+     {
+      "name": "东亚前海证券上海分公司",
+      "full": "东亚前海证券有限责任公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 2804140.06
+     },
+     {
+      "name": "国信深圳互联网分公司",
+      "full": "国信证券股份有限公司深圳互联网分公司",
+      "tag": null,
+      "amount": 2687423.51
+     }
+    ]
+   },
+   {
+    "code": "300338",
+    "name": "*ST开元",
+    "close": 1.57,
+    "pct": 19.85,
+    "net": 3457477,
+    "buy_total": 8025235,
+    "sell_total": 4567758,
+    "deal": 12592993,
+    "turnover": 9.7399,
+    "reason": "日涨幅达到15%的前5只证券；连续三个交易日内，涨幅偏离值累计达到30%的证券",
+    "buy_seats": [
+     {
+      "name": "中信建投上海营口路证券营业部",
+      "full": "中信建投证券股份有限公司上海营口路证券营业部",
+      "tag": null,
+      "amount": 2272130
+     },
+     {
+      "name": "中信建投上海营口路证券营业部",
+      "full": "中信建投证券股份有限公司上海营口路证券营业部",
+      "tag": null,
+      "amount": 2066908
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 1540077
+     },
+     {
+      "name": "国泰海通上海静安区新闸路证券营业部",
+      "full": "国泰海通证券股份有限公司上海静安区新闸路证券营业部",
+      "tag": null,
+      "amount": 1477560
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 1419068
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "长江长沙晚报大道证券营业部",
+      "full": "长江证券股份有限公司长沙晚报大道证券营业部",
+      "tag": null,
+      "amount": 1639589
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 1488750
+     },
+     {
+      "name": "东方财富山南香曲东路证券营业部",
+      "full": "东方财富证券股份有限公司山南香曲东路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 1371233
+     },
+     {
+      "name": "国泰海通芒市阔时路证券营业部",
+      "full": "国泰海通证券股份有限公司芒市阔时路证券营业部",
+      "tag": null,
+      "amount": 1203462
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 1162805
+     }
+    ]
+   },
+   {
+    "code": "920097",
+    "name": "泓毅股份",
+    "close": 13.34,
+    "pct": -5.12,
+    "net": 3319383.61,
+    "buy_total": 16760127.11,
+    "sell_total": 13440743.5,
+    "deal": 30200870.61,
+    "turnover": 20.3603,
+    "reason": "当日换手率达到20%的前5只股票",
+    "buy_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 7057050.01
+     },
+     {
+      "name": "广发上海闵行区水清南路营业部",
+      "full": "广发证券股份有限公司上海闵行区水清南路营业部",
+      "tag": null,
+      "amount": 2528688.02
+     },
+     {
+      "name": "中泰乳山胜利街证券营业部",
+      "full": "中泰证券股份有限公司乳山胜利街证券营业部",
+      "tag": null,
+      "amount": 2164900
+     },
+     {
+      "name": "国金上海奉贤区金碧路证券营业部",
+      "full": "国金证券股份有限公司上海奉贤区金碧路证券营业部",
+      "tag": null,
+      "amount": 1760597.44
+     },
+     {
+      "name": "华安郑州商都路营业部",
+      "full": "华安证券股份有限公司郑州商都路营业部",
+      "tag": null,
+      "amount": 1357400
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "财通杭州东湖南路证券营业部",
+      "full": "财通证券股份有限公司杭州东湖南路证券营业部",
+      "tag": null,
+      "amount": 5303048.58
+     },
+     {
+      "name": "长城杭州南大街营业部",
+      "full": "长城证券股份有限公司杭州南大街营业部",
+      "tag": null,
+      "amount": 2191945.4
+     },
+     {
+      "name": "东方财富拉萨团结路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 1862291.31
+     },
+     {
+      "name": "国信揭阳建阳路证券营业部",
+      "full": "国信证券股份有限公司揭阳建阳路证券营业部",
+      "tag": null,
+      "amount": 1659194.59
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 1515282.14
+     }
+    ]
+   },
+   {
+    "code": "300044",
+    "name": "*ST赛为",
+    "close": 0.38,
+    "pct": -20.83,
+    "net": 3168141.64,
+    "buy_total": 25837983.54,
+    "sell_total": 22669841.9,
+    "deal": 48507825.44,
+    "turnover": 24.8766,
+    "reason": "连续三个交易日内，跌幅偏离值累计达到30%的证券；日跌幅达到15%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 5517399
+     },
+     {
+      "name": "东方财富拉萨团结路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 5277361.04
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 5154257
+     },
+     {
+      "name": "东方财富拉萨团结路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 5088560.5
+     },
+     {
+      "name": "东方财富拉萨东环路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 4800406
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 5572958.2
+     },
+     {
+      "name": "东方财富拉萨团结路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 4513633.4
+     },
+     {
+      "name": "东方财富拉萨东环路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 4288410.7
+     },
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 4154557.8
+     },
+     {
+      "name": "东方财富拉萨团结路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 4140281.8
+     }
+    ]
+   },
+   {
+    "code": "600265",
+    "name": "*ST景谷",
+    "close": 15.14,
+    "pct": 10.03,
+    "net": 747916,
+    "buy_total": 4787268,
+    "sell_total": 4039352,
+    "deal": 8826620,
+    "turnover": 0.4295,
+    "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "国盛宁波桑田路证券营业部",
+      "full": "国盛证券股份有限公司宁波桑田路证券营业部",
+      "tag": "宁波桑田路",
+      "amount": 1541252
+     },
+     {
+      "name": "中泰北京大望路证券营业部",
+      "full": "中泰证券股份有限公司北京大望路证券营业部",
+      "tag": null,
+      "amount": 1052230
+     },
+     {
+      "name": "兴业湖北分公司",
+      "full": "兴业证券股份有限公司湖北分公司",
+      "tag": null,
+      "amount": 816046
+     },
+     {
+      "name": "东吴上海西藏南路证券营业部",
+      "full": "东吴证券股份有限公司上海西藏南路证券营业部",
+      "tag": null,
+      "amount": 808476
+     },
+     {
+      "name": "广发广州黄埔大道证券营业部",
+      "full": "广发证券股份有限公司广州黄埔大道证券营业部",
+      "tag": null,
+      "amount": 569264
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通淮安淮海北路证券营业部",
+      "full": "国泰海通证券股份有限公司淮安淮海北路证券营业部",
+      "tag": null,
+      "amount": 2594996
+     },
+     {
+      "name": "东莞佛山顺德均安百安北路证券营业部",
+      "full": "东莞证券股份有限公司佛山顺德均安百安北路证券营业部",
+      "tag": null,
+      "amount": 478424
+     },
+     {
+      "name": "中国银河阜新西山路证券营业部",
+      "full": "中国银河证券股份有限公司阜新西山路证券营业部",
+      "tag": null,
+      "amount": 372444
+     },
+     {
+      "name": "国投郑州花园路证券营业部",
+      "full": "国投证券股份有限公司郑州花园路证券营业部",
+      "tag": null,
+      "amount": 302800
+     },
+     {
+      "name": "华西自贡富顺钟秀街证券营业部",
+      "full": "华西证券股份有限公司自贡富顺钟秀街证券营业部",
+      "tag": null,
+      "amount": 290688
+     }
+    ]
+   },
+   {
+    "code": "200488",
+    "name": "ST晨鸣B",
+    "close": 0.32,
+    "pct": -11.11,
+    "net": 150840.88,
+    "buy_total": 652193.16,
+    "sell_total": 501352.28,
+    "deal": 1153545.44,
+    "turnover": 0.6835,
+    "reason": "日跌幅偏离值达到7%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "方正宁波中山西路证券营业部",
+      "full": "方正证券股份有限公司宁波中山西路证券营业部",
+      "tag": null,
+      "amount": 282422.91
+     },
+     {
+      "name": "爱建证券宁波槐树路证券营业部",
+      "full": "爱建证券有限责任公司宁波槐树路证券营业部",
+      "tag": null,
+      "amount": 140311.04
+     },
+     {
+      "name": "国元深圳深圳湾证券营业部",
+      "full": "国元证券股份有限公司深圳深圳湾证券营业部",
+      "tag": null,
+      "amount": 99713.52
+     },
+     {
+      "name": "光大东莞南城鸿福路证券营业部",
+      "full": "光大证券股份有限公司东莞南城鸿福路证券营业部",
+      "tag": null,
+      "amount": 74967.45
+     },
+     {
+      "name": "中信建投广州黄埔东路证券营业部",
+      "full": "中信建投证券股份有限公司广州黄埔东路证券营业部",
+      "tag": null,
+      "amount": 54778.24
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "山西临汾北洪家楼证券营业部",
+      "full": "山西证券股份有限公司临汾北洪家楼证券营业部",
+      "tag": null,
+      "amount": 177099.33
+     },
+     {
+      "name": "中信建投广州黄埔东路证券营业部",
+      "full": "中信建投证券股份有限公司广州黄埔东路证券营业部",
+      "tag": null,
+      "amount": 115804.62
+     },
+     {
+      "name": "中信深圳深南大道证券营业部",
+      "full": "中信证券股份有限公司深圳深南大道证券营业部",
+      "tag": null,
+      "amount": 76350.6
+     },
+     {
+      "name": "国海深圳宝安裕安路证券营业部",
+      "full": "国海证券股份有限公司深圳宝安裕安路证券营业部",
+      "tag": null,
+      "amount": 75950.03
+     },
+     {
+      "name": "中信上海闵行区万源路证券营业部",
+      "full": "中信证券股份有限公司上海闵行区万源路证券营业部",
+      "tag": null,
+      "amount": 56147.7
+     }
+    ]
+   },
+   {
+    "code": "002146",
+    "name": "荣盛发展",
+    "close": 0.41,
+    "pct": -8.89,
+    "net": 0,
+    "buy_total": 1242045051.35,
+    "sell_total": 1242045051.35,
+    "deal": 1242045051.35,
+    "turnover": 0.1308,
+    "reason": "严重异常期间日收盘价格跌幅偏离值累计达到50%的证券",
+    "buy_seats": [
+     {
+      "name": "自然人",
+      "full": "自然人",
+      "tag": null,
+      "amount": 1177921361.26
+     },
+     {
+      "name": "中小投资者",
+      "full": "中小投资者",
+      "tag": null,
+      "amount": 868099210.11
+     },
+     {
+      "name": "其他自然人",
+      "full": "其他自然人",
+      "tag": null,
+      "amount": 309822151.15
+     },
+     {
+      "name": "机构投资者",
+      "full": "机构投资者",
+      "tag": null,
+      "amount": 56569863.09
+     },
+     {
+      "name": "深股通投资者",
+      "full": "深股通投资者",
+      "tag": "北向资金",
+      "amount": 7553827
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "自然人",
+      "full": "自然人",
+      "tag": null,
+      "amount": 1174000003.11
+     },
+     {
+      "name": "中小投资者",
+      "full": "中小投资者",
+      "tag": null,
+      "amount": 831606458.06
+     },
+     {
+      "name": "其他自然人",
+      "full": "其他自然人",
+      "tag": null,
+      "amount": 342393545.05
+     },
+     {
+      "name": "机构投资者",
+      "full": "机构投资者",
+      "tag": null,
+      "amount": 65110816.24
+     },
+     {
+      "name": "深股通投资者",
+      "full": "深股通投资者",
+      "tag": "北向资金",
+      "amount": 2934232
+     }
+    ]
+   },
+   {
+    "code": "200020",
+    "name": "深华发B",
+    "close": 1.75,
+    "pct": -9.79,
+    "net": -178500.03,
+    "buy_total": 202702.6,
+    "sell_total": 381202.63,
+    "deal": 583905.23,
+    "turnover": 0.2656,
+    "reason": "日跌幅偏离值达到7%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "国泰海通泰安迎胜东路证券营业部",
+      "full": "国泰海通证券股份有限公司泰安迎胜东路证券营业部",
+      "tag": null,
+      "amount": 98712.1
+     },
+     {
+      "name": "方正鞍山胜利南路证券营业部",
+      "full": "方正证券股份有限公司鞍山胜利南路证券营业部",
+      "tag": null,
+      "amount": 32276.37
+     },
+     {
+      "name": "东莞厦门分公司",
+      "full": "东莞证券股份有限公司厦门分公司",
+      "tag": null,
+      "amount": 26038.49
+     },
+     {
+      "name": "国投广州猎德大道证券营业部",
+      "full": "国投证券股份有限公司广州猎德大道证券营业部",
+      "tag": null,
+      "amount": 25578.87
+     },
+     {
+      "name": "中信建投揭阳黄岐山大道证券营业部",
+      "full": "中信建投证券股份有限公司揭阳黄岐山大道证券营业部",
+      "tag": null,
+      "amount": 20096.77
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "中国中金财富证券有限公司扬州文昌西路证券营业部",
+      "full": "中国中金财富证券有限公司扬州文昌西路证券营业部",
+      "tag": null,
+      "amount": 111240.23
+     },
+     {
+      "name": "第一创业佛山第一分公司",
+      "full": "第一创业证券股份有限公司佛山第一分公司",
+      "tag": null,
+      "amount": 85038.77
+     },
+     {
+      "name": "方正鞍山胜利南路证券营业部",
+      "full": "方正证券股份有限公司鞍山胜利南路证券营业部",
+      "tag": null,
+      "amount": 78058.99
+     },
+     {
+      "name": "国泰海通扬州汶河南路证券营业部",
+      "full": "国泰海通证券股份有限公司扬州汶河南路证券营业部",
+      "tag": null,
+      "amount": 54594.22
+     },
+     {
+      "name": "平安深圳香蜜湖证券营业部",
+      "full": "平安证券股份有限公司深圳香蜜湖证券营业部",
+      "tag": null,
+      "amount": 52270.42
+     }
+    ]
+   },
+   {
+    "code": "000838",
+    "name": "*ST发展",
+    "close": 0.32,
+    "pct": -8.57,
+    "net": -345618,
+    "buy_total": 553233,
+    "sell_total": 898851,
+    "deal": 1452084,
+    "turnover": 0.0417,
+    "reason": "严重异常期间日收盘价格跌幅偏离值累计达到50%的证券；连续三个交易日内，跌幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "自然人",
+      "full": "自然人",
+      "tag": null,
+      "amount": 8205473
+     },
+     {
+      "name": "中小投资者",
+      "full": "中小投资者",
+      "tag": null,
+      "amount": 7003951
+     },
+     {
+      "name": "其他自然人",
+      "full": "其他自然人",
+      "tag": null,
+      "amount": 1201522
+     },
+     {
+      "name": "长江广州江湾路证券营业部",
+      "full": "长江证券股份有限公司广州江湾路证券营业部",
+      "tag": null,
+      "amount": 271596
+     },
+     {
+      "name": "中泰聊城柳园南路证券营业部",
+      "full": "中泰证券股份有限公司聊城柳园南路证券营业部",
+      "tag": null,
+      "amount": 119670
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "自然人",
+      "full": "自然人",
+      "tag": null,
+      "amount": 7498399.55
+     },
+     {
+      "name": "其他自然人",
+      "full": "其他自然人",
+      "tag": null,
+      "amount": 3825540.55
+     },
+     {
+      "name": "中小投资者",
+      "full": "中小投资者",
+      "tag": null,
+      "amount": 3672859
+     },
+     {
+      "name": "机构投资者",
+      "full": "机构投资者",
+      "tag": null,
+      "amount": 768011.45
+     },
+     {
+      "name": "甬兴证券有限公司宁波和源路证券营业部",
+      "full": "甬兴证券有限公司宁波和源路证券营业部",
+      "tag": null,
+      "amount": 195000
+     }
+    ]
+   },
+   {
+    "code": "600734",
+    "name": "*ST实达",
+    "close": 1.49,
+    "pct": -10.24,
+    "net": -687849,
+    "buy_total": 4750240,
+    "sell_total": 5438089,
+    "deal": 10188329,
+    "turnover": 1.3783,
+    "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "东莞四川分公司",
+      "full": "东莞证券股份有限公司四川分公司",
+      "tag": null,
+      "amount": 1636720
+     },
+     {
+      "name": "兴业福州温泉路证券营业部",
+      "full": "兴业证券股份有限公司福州温泉路证券营业部",
+      "tag": null,
+      "amount": 897182
+     },
+     {
+      "name": "国投韶关惠民北路证券营业部",
+      "full": "国投证券股份有限公司韶关惠民北路证券营业部",
+      "tag": null,
+      "amount": 832240
+     },
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 692510
+     },
+     {
+      "name": "国信福州五一中路证券营业部",
+      "full": "国信证券股份有限公司福州五一中路证券营业部",
+      "tag": null,
+      "amount": 691588
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "华龙兰州静宁路证券营业部",
+      "full": "华龙证券股份有限公司兰州静宁路证券营业部",
+      "tag": null,
+      "amount": 1589480
+     },
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 1206912
+     },
+     {
+      "name": "中信建投上海营口路证券营业部",
+      "full": "中信建投证券股份有限公司上海营口路证券营业部",
+      "tag": null,
+      "amount": 946345
+     },
+     {
+      "name": "长江厦门湖滨北路证券营业部",
+      "full": "长江证券股份有限公司厦门湖滨北路证券营业部",
+      "tag": null,
+      "amount": 880352
+     },
+     {
+      "name": "国泰海通上海浦东新区浦东南路证券营业部",
+      "full": "国泰海通证券股份有限公司上海浦东新区浦东南路证券营业部",
+      "tag": null,
+      "amount": 815000
+     }
+    ]
+   },
+   {
+    "code": "118027",
+    "name": "宏图转债",
+    "close": 34.071,
+    "pct": -11.49,
+    "net": -859470,
+    "buy_total": 483524760,
+    "sell_total": 484384230,
+    "deal": 967908990,
+    "turnover": null,
+    "reason": "连续3个交易日内日收盘价格跌幅偏离值达到30%的可转债",
+    "buy_seats": [
+     {
+      "name": "东方上海浦东新区银城中路证券营业部",
+      "full": "东方证券股份有限公司上海浦东新区银城中路证券营业部",
+      "tag": null,
+      "amount": 185636450
+     },
+     {
+      "name": "中泰浙江分公司",
+      "full": "中泰证券股份有限公司浙江分公司",
+      "tag": null,
+      "amount": 100994230
+     },
+     {
+      "name": "东方东方资财",
+      "full": "东方证券股份有限公司东方资财",
+      "tag": null,
+      "amount": 83344730
+     },
+     {
+      "name": "华宝上海东大名路证券营业部",
+      "full": "华宝证券股份有限公司上海东大名路证券营业部",
+      "tag": null,
+      "amount": 58252910
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 55296440
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "东方上海浦东新区银城中路证券营业部",
+      "full": "东方证券股份有限公司上海浦东新区银城中路证券营业部",
+      "tag": null,
+      "amount": 185642160
+     },
+     {
+      "name": "中泰浙江分公司",
+      "full": "中泰证券股份有限公司浙江分公司",
+      "tag": null,
+      "amount": 100893460
+     },
+     {
+      "name": "东方东方资财",
+      "full": "东方证券股份有限公司东方资财",
+      "tag": null,
+      "amount": 82706580
+     },
+     {
+      "name": "华宝上海东大名路证券营业部",
+      "full": "华宝证券股份有限公司上海东大名路证券营业部",
+      "tag": null,
+      "amount": 57679050
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 57462980
+     }
+    ]
+   },
+   {
+    "code": "002514",
+    "name": "*ST宝馨",
+    "close": 1.74,
+    "pct": 10.13,
+    "net": -918250.82,
+    "buy_total": 5443549,
+    "sell_total": 6361799.82,
+    "deal": 11805348.82,
+    "turnover": 3.8531,
+    "reason": "日振幅值达到15%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "浙商长沙五一大道证券营业部",
+      "full": "浙商证券股份有限公司长沙五一大道证券营业部",
+      "tag": null,
+      "amount": 1288841
+     },
+     {
+      "name": "国泰海通上海静安区新闸路证券营业部",
+      "full": "国泰海通证券股份有限公司上海静安区新闸路证券营业部",
+      "tag": null,
+      "amount": 907434
+     },
+     {
+      "name": "中国中金财富证券有限公司广州科学大道证券营业部",
+      "full": "中国中金财富证券有限公司广州科学大道证券营业部",
+      "tag": null,
+      "amount": 870000
+     },
+     {
+      "name": "东方财富昌都两江大道证券营业部",
+      "full": "东方财富证券股份有限公司昌都两江大道证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 840530
+     },
+     {
+      "name": "长城长沙五一中路证券营业部",
+      "full": "长城证券股份有限公司长沙五一中路证券营业部",
+      "tag": null,
+      "amount": 811671
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "浙商长沙五一大道证券营业部",
+      "full": "浙商证券股份有限公司长沙五一大道证券营业部",
+      "tag": null,
+      "amount": 1710324
+     },
+     {
+      "name": "东海湖南分公司",
+      "full": "东海证券股份有限公司湖南分公司",
+      "tag": null,
+      "amount": 1537133
+     },
+     {
+      "name": "国信深圳互联网分公司",
+      "full": "国信证券股份有限公司深圳互联网分公司",
+      "tag": null,
+      "amount": 1054407
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 915476
+     },
+     {
+      "name": "华泰北京东三环北路证券营业部",
+      "full": "华泰证券股份有限公司北京东三环北路证券营业部",
+      "tag": null,
+      "amount": 787434
+     }
+    ]
+   },
+   {
+    "code": "688066",
+    "name": "*ST航图",
+    "close": 0.56,
+    "pct": -20,
+    "net": -1445847.27,
+    "buy_total": 6773900.51,
+    "sell_total": 8219747.78,
+    "deal": 14993648.29,
+    "turnover": 9.9506,
+    "reason": "有价格涨跌幅限制的连续10个交易日内收盘价格跌幅偏离值累计达到-50%的证券；有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券；有价格涨跌幅限制的连续3个交易日内收盘价格跌幅偏离值累计达到30%的证券",
+    "buy_seats": [
+     {
+      "name": "自然人",
+      "full": "自然人",
+      "tag": null,
+      "amount": 277034700
+     },
+     {
+      "name": "中小投资者",
+      "full": "中小投资者",
+      "tag": null,
+      "amount": 181661000
+     },
+     {
+      "name": "其他自然人",
+      "full": "其他自然人",
+      "tag": null,
+      "amount": 95373700
+     },
+     {
+      "name": "机构",
+      "full": "机构",
+      "tag": null,
+      "amount": 2163300
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 1546625.48
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "自然人",
+      "full": "自然人",
+      "tag": null,
+      "amount": 272484800
+     },
+     {
+      "name": "中小投资者",
+      "full": "中小投资者",
+      "tag": null,
+      "amount": 178782600
+     },
+     {
+      "name": "其他自然人",
+      "full": "其他自然人",
+      "tag": null,
+      "amount": 93702200
+     },
+     {
+      "name": "机构",
+      "full": "机构",
+      "tag": null,
+      "amount": 6713200
+     },
+     {
+      "name": "中泰深圳分公司",
+      "full": "中泰证券股份有限公司深圳分公司",
+      "tag": null,
+      "amount": 2212587.44
+     }
+    ]
+   },
+   {
+    "code": "600533",
+    "name": "栖霞建设",
+    "close": 1.22,
+    "pct": -9.63,
+    "net": -1797974.66,
+    "buy_total": 27742391.34,
+    "sell_total": 29540366,
+    "deal": 57282757.34,
+    "turnover": 2.9527,
+    "reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 6861440.36
+     },
+     {
+      "name": "瑞银证券上海花园石桥路证券营业部",
+      "full": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+      "tag": "外资席位",
+      "amount": 6488058.6
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 5890457.38
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 5867345
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 2635090
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 10079930
+     },
+     {
+      "name": "招商深圳红山证券营业部",
+      "full": "招商证券股份有限公司深圳红山证券营业部",
+      "tag": null,
+      "amount": 6416363
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 5501141
+     },
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 4035062
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 3507870
+     }
+    ]
+   },
+   {
+    "code": "688033",
+    "name": "*ST天宜",
+    "close": 2.4,
+    "pct": -20,
+    "net": -2330514.57,
+    "buy_total": 6123287.93,
+    "sell_total": 8453802.5,
+    "deal": 14577090.43,
+    "turnover": 2.6144,
+    "reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "中信建投上海营口路证券营业部",
+      "full": "中信建投证券股份有限公司上海营口路证券营业部",
+      "tag": null,
+      "amount": 2225863.54
+     },
+     {
+      "name": "国金深圳分公司",
+      "full": "国金证券股份有限公司深圳分公司",
+      "tag": null,
+      "amount": 1247290.12
+     },
+     {
+      "name": "中国国际金融上海分公司",
+      "full": "中国国际金融股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 993095.2
+     },
+     {
+      "name": "英大证券江西分公司",
+      "full": "英大证券有限责任公司江西分公司",
+      "tag": null,
+      "amount": 859331.2
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 797707.87
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "申万宏源证券有限公司黄石湖滨大道证券营业部",
+      "full": "申万宏源证券有限公司黄石湖滨大道证券营业部",
+      "tag": null,
+      "amount": 2809237.18
+     },
+     {
+      "name": "招商深圳福民路证券营业部",
+      "full": "招商证券股份有限公司深圳福民路证券营业部",
+      "tag": null,
+      "amount": 1938522.1
+     },
+     {
+      "name": "光大上海淮海中路证券营业部",
+      "full": "光大证券股份有限公司上海淮海中路证券营业部",
+      "tag": null,
+      "amount": 1453368.77
+     },
+     {
+      "name": "东北武汉香港路证券营业部",
+      "full": "东北证券股份有限公司武汉香港路证券营业部",
+      "tag": null,
+      "amount": 1189364.85
+     },
+     {
+      "name": "华福武汉滨江大道证券营业部",
+      "full": "华福证券股份有限公司武汉滨江大道证券营业部",
+      "tag": null,
+      "amount": 1063309.6
+     }
+    ]
+   },
+   {
+    "code": "920309",
+    "name": "菊乐股份",
+    "close": 34.56,
+    "pct": -8.13,
+    "net": -2715487,
+    "buy_total": 8275105.56,
+    "sell_total": 10990592.56,
+    "deal": 19265698.12,
+    "turnover": 21.3139,
+    "reason": "当日换手率达到20%的前5只股票",
+    "buy_seats": [
+     {
+      "name": "国泰海通江苏南京金融城营业部",
+      "full": "国泰海通证券股份有限公司江苏南京金融城营业部",
+      "tag": null,
+      "amount": 2080167.27
+     },
+     {
+      "name": "东方财富昌都两江大道证券营业部",
+      "full": "东方财富证券股份有限公司昌都两江大道证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 1302324.13
+     },
+     {
+      "name": "国金北京长椿街证券营业部",
+      "full": "国金证券股份有限公司北京长椿街证券营业部",
+      "tag": null,
+      "amount": 1098970
+     },
+     {
+      "name": "国泰海通北京中关村南大街营业部",
+      "full": "国泰海通证券股份有限公司北京中关村南大街营业部",
+      "tag": null,
+      "amount": 1092446.14
+     },
+     {
+      "name": "广发温州瓯江路营业部",
+      "full": "广发证券股份有限公司温州瓯江路营业部",
+      "tag": null,
+      "amount": 1080000
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "广发上海玉兰路营业部",
+      "full": "广发证券股份有限公司上海玉兰路营业部",
+      "tag": null,
+      "amount": 3568226.57
+     },
+     {
+      "name": "东北温州瓯江路证券营业部",
+      "full": "东北证券股份有限公司温州瓯江路证券营业部",
+      "tag": null,
+      "amount": 2241727.9
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 1860741.48
+     },
+     {
+      "name": "方正长春西安大路证券营业部",
+      "full": "方正证券股份有限公司长春西安大路证券营业部",
+      "tag": null,
+      "amount": 1443983.01
+     },
+     {
+      "name": "国金上海静安区南京西路证券营业部",
+      "full": "国金证券股份有限公司上海静安区南京西路证券营业部",
+      "tag": null,
+      "amount": 1273676.95
+     }
+    ]
+   },
+   {
+    "code": "600620",
+    "name": "天宸股份",
+    "close": 2.57,
+    "pct": -10.14,
+    "net": -4055269,
+    "buy_total": 30482389,
+    "sell_total": 34537658,
+    "deal": 65020047,
+    "turnover": 4.093,
+    "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "财达定州证券营业部",
+      "full": "财达证券股份有限公司定州证券营业部",
+      "tag": null,
+      "amount": 23186516
+     },
+     {
+      "name": "瑞银证券上海花园石桥路证券营业部",
+      "full": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+      "tag": "外资席位",
+      "amount": 2332678
+     },
+     {
+      "name": "中信深圳深南中路中信大厦证券营业部",
+      "full": "中信证券股份有限公司深圳深南中路中信大厦证券营业部",
+      "tag": null,
+      "amount": 1804208
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 1753987
+     },
+     {
+      "name": "华泰黄冈东门路证券营业部",
+      "full": "华泰证券股份有限公司黄冈东门路证券营业部",
+      "tag": null,
+      "amount": 1405000
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "东莞北京分公司",
+      "full": "东莞证券股份有限公司北京分公司",
+      "tag": null,
+      "amount": 22967405
+     },
+     {
+      "name": "华泰黄冈东门路证券营业部",
+      "full": "华泰证券股份有限公司黄冈东门路证券营业部",
+      "tag": null,
+      "amount": 4937524
+     },
+     {
+      "name": "华西成都天府二街证券营业部",
+      "full": "华西证券股份有限公司成都天府二街证券营业部",
+      "tag": "成都帮",
+      "amount": 3213421
+     },
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 2269342
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 1149966
+     }
+    ]
+   },
+   {
+    "code": "603677",
+    "name": "奇精机械",
+    "close": 14,
+    "pct": -10.03,
+    "net": -5484503.8,
+    "buy_total": 8675098,
+    "sell_total": 14159601.8,
+    "deal": 22834699.8,
+    "turnover": 4.945,
+    "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 2450778
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 1877676
+     },
+     {
+      "name": "华泰杭州解放东路证券营业部",
+      "full": "华泰证券股份有限公司杭州解放东路证券营业部",
+      "tag": null,
+      "amount": 1836219
+     },
+     {
+      "name": "麦高证券北京分公司",
+      "full": "麦高证券有限责任公司北京分公司",
+      "tag": null,
+      "amount": 1355144
+     },
+     {
+      "name": "平安深圳深南大道证券营业部",
+      "full": "平安证券股份有限公司深圳深南大道证券营业部",
+      "tag": null,
+      "amount": 1155281
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 5657337.8
+     },
+     {
+      "name": "东方财富拉萨东城区江苏大道证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 2817997
+     },
+     {
+      "name": "中国银河北京学院南路证券营业部",
+      "full": "中国银河证券股份有限公司北京学院南路证券营业部",
+      "tag": null,
+      "amount": 2115943
+     },
+     {
+      "name": "国金深圳分公司",
+      "full": "国金证券股份有限公司深圳分公司",
+      "tag": null,
+      "amount": 1825117
+     },
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 1743207
+     }
+    ]
+   },
+   {
+    "code": "603578",
+    "name": "三星新材",
+    "close": 9.34,
+    "pct": 0.32,
+    "net": -8143886.88,
+    "buy_total": 23243786.98,
+    "sell_total": 31387673.86,
+    "deal": 54631460.84,
+    "turnover": 14.9252,
+    "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 8027296
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 4938287
+     },
+     {
+      "name": "中信深圳深南中路中信大厦证券营业部",
+      "full": "中信证券股份有限公司深圳深南中路中信大厦证券营业部",
+      "tag": null,
+      "amount": 3768372
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 3473595
+     },
+     {
+      "name": "国金深圳分公司",
+      "full": "国金证券股份有限公司深圳分公司",
+      "tag": null,
+      "amount": 3036236.98
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "华鑫证券上海徐汇区瑞平路证券营业部",
+      "full": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+      "tag": "炒股养家",
+      "amount": 13147448.46
+     },
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 6612233.5
+     },
+     {
+      "name": "中国银河北京中关村大街证券营业部",
+      "full": "中国银河证券股份有限公司北京中关村大街证券营业部",
+      "tag": "游资·中关村",
+      "amount": 4723665
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 3542567.58
+     },
+     {
+      "name": "国泰海通深圳红荔西路证券营业部",
+      "full": "国泰海通证券股份有限公司深圳红荔西路证券营业部",
+      "tag": null,
+      "amount": 3361759.32
+     }
+    ]
+   },
+   {
+    "code": "605255",
+    "name": "天普股份",
+    "close": 27.38,
+    "pct": -9.99,
+    "net": -8264956,
+    "buy_total": 1636298,
+    "sell_total": 9901254,
+    "deal": 11537552,
+    "turnover": 0.0914,
+    "reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "国投宁波分公司",
+      "full": "国投证券股份有限公司宁波分公司",
+      "tag": null,
+      "amount": 456300
+     },
+     {
+      "name": "东莞成都高升桥路证券营业部",
+      "full": "东莞证券股份有限公司成都高升桥路证券营业部",
+      "tag": null,
+      "amount": 338000
+     },
+     {
+      "name": "中国银河永康五洲路证券营业部",
+      "full": "中国银河证券股份有限公司永康五洲路证券营业部",
+      "tag": null,
+      "amount": 307242
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 281256
+     },
+     {
+      "name": "华源四川分公司",
+      "full": "华源证券股份有限公司四川分公司",
+      "tag": null,
+      "amount": 253500
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "中信临安万马路证券营业部",
+      "full": "中信证券股份有限公司临安万马路证券营业部",
+      "tag": null,
+      "amount": 6789964
+     },
+     {
+      "name": "国金深圳湾一号证券营业部",
+      "full": "国金证券股份有限公司深圳湾一号证券营业部",
+      "tag": null,
+      "amount": 1169480
+     },
+     {
+      "name": "浙商厦门分公司",
+      "full": "浙商证券股份有限公司厦门分公司",
+      "tag": null,
+      "amount": 767260
+     },
+     {
+      "name": "国元芜湖分公司",
+      "full": "国元证券股份有限公司芜湖分公司",
+      "tag": null,
+      "amount": 623610
+     },
+     {
+      "name": "广发广州万博证券营业部",
+      "full": "广发证券股份有限公司广州万博证券营业部",
+      "tag": null,
+      "amount": 550940
+     }
+    ]
+   },
+   {
+    "code": "002630",
+    "name": "*ST华西",
+    "close": 0.48,
+    "pct": -9.43,
+    "net": -9403769.69,
+    "buy_total": 4782149,
+    "sell_total": 14185918.69,
+    "deal": 18968067.69,
+    "turnover": 5.0451,
+    "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "平安湖北分公司",
+      "full": "平安证券股份有限公司湖北分公司",
+      "tag": null,
+      "amount": 1160449
+     },
+     {
+      "name": "国金成都武成大街证券营业部",
+      "full": "国金证券股份有限公司成都武成大街证券营业部",
+      "tag": null,
+      "amount": 1152096
+     },
+     {
+      "name": "华泰深圳分公司",
+      "full": "华泰证券股份有限公司深圳分公司",
+      "tag": null,
+      "amount": 800048
+     },
+     {
+      "name": "平安四川分公司",
+      "full": "平安证券股份有限公司四川分公司",
+      "tag": null,
+      "amount": 713095
+     },
+     {
+      "name": "东方财富拉萨团结路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 622464
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "中泰湖北分公司",
+      "full": "中泰证券股份有限公司湖北分公司",
+      "tag": null,
+      "amount": 9994145.49
+     },
+     {
+      "name": "中信武汉建设大道证券营业部",
+      "full": "中信证券股份有限公司武汉建设大道证券营业部",
+      "tag": null,
+      "amount": 1027879.2
+     },
+     {
+      "name": "广发武汉纺织路证券营业部",
+      "full": "广发证券股份有限公司武汉纺织路证券营业部",
+      "tag": null,
+      "amount": 912000
+     },
+     {
+      "name": "华福济南凤凰路证券营业部",
+      "full": "华福证券股份有限公司济南凤凰路证券营业部",
+      "tag": null,
+      "amount": 819792
+     },
+     {
+      "name": "中国中金财富证券有限公司湖北分公司",
+      "full": "中国中金财富证券有限公司湖北分公司",
+      "tag": null,
+      "amount": 779520
+     }
+    ]
+   },
+   {
+    "code": "603069",
+    "name": "海汽集团",
+    "close": 11.12,
+    "pct": -9.96,
+    "net": -11717990.17,
+    "buy_total": 13896065,
+    "sell_total": 25614055.17,
+    "deal": 39510120.17,
+    "turnover": 5.949,
+    "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 4079988
+     },
+     {
+      "name": "华泰北京月坛南街证券营业部",
+      "full": "华泰证券股份有限公司北京月坛南街证券营业部",
+      "tag": null,
+      "amount": 3828586
+     },
+     {
+      "name": "平安深圳蛇口招商路招商大厦证券营业部",
+      "full": "平安证券股份有限公司深圳蛇口招商路招商大厦证券营业部",
+      "tag": "深圳帮",
+      "amount": 2406734
+     },
+     {
+      "name": "平安深圳龙华人民路证券营业部",
+      "full": "平安证券股份有限公司深圳龙华人民路证券营业部",
+      "tag": null,
+      "amount": 1825845
+     },
+     {
+      "name": "德邦宜昌沿江大道证券营业部",
+      "full": "德邦证券股份有限公司宜昌沿江大道证券营业部",
+      "tag": null,
+      "amount": 1754912
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 10145196.17
+     },
+     {
+      "name": "中信深圳深南中路中信大厦证券营业部",
+      "full": "中信证券股份有限公司深圳深南中路中信大厦证券营业部",
+      "tag": null,
+      "amount": 4845111
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 4383088
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 3347001
+     },
+     {
+      "name": "平安金华李渔路证券营业部",
+      "full": "平安证券股份有限公司金华李渔路证券营业部",
+      "tag": null,
+      "amount": 2893659
+     }
+    ]
+   },
+   {
+    "code": "301611",
+    "name": "珂玛科技",
+    "close": 64.18,
+    "pct": -18.16,
+    "net": -14886185.45,
+    "buy_total": 150679280.57,
+    "sell_total": 165565466.02,
+    "deal": 316244746.59,
+    "turnover": 15.0776,
+    "reason": "日跌幅达到15%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "东方财富拉萨东城区江苏大道证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 35135087.56
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 31895512.31
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 27342551.44
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 22614688.1
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 21856323.84
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 48225933
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 38815707.52
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 33181450.09
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 22185352
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 20537168.41
+     }
+    ]
+   },
+   {
+    "code": "603261",
+    "name": "立航科技",
+    "close": 39.4,
+    "pct": -10.0,
+    "net": -16000201,
+    "buy_total": 38372289,
+    "sell_total": 54372490,
+    "deal": 92744779,
+    "turnover": 0.556,
+    "reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "华泰南京六合雄州西路证券营业部",
+      "full": "华泰证券股份有限公司南京六合雄州西路证券营业部",
+      "tag": null,
+      "amount": 11292863
+     },
+     {
+      "name": "南京深圳深南中路证券营业部",
+      "full": "南京证券股份有限公司深圳深南中路证券营业部",
+      "tag": null,
+      "amount": 7875744
+     },
+     {
+      "name": "南京九江长虹大道证券营业部",
+      "full": "南京证券股份有限公司九江长虹大道证券营业部",
+      "tag": null,
+      "amount": 7331952
+     },
+     {
+      "name": "平安深圳金田路证券营业部",
+      "full": "平安证券股份有限公司深圳金田路证券营业部",
+      "tag": "金田路",
+      "amount": 6036218
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 5835512
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 15089158
+     },
+     {
+      "name": "中国银河石家庄胜利北街证券营业部",
+      "full": "中国银河证券股份有限公司石家庄胜利北街证券营业部",
+      "tag": null,
+      "amount": 11264328
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 10506004
+     },
+     {
+      "name": "中泰珠海情侣中路证券营业部",
+      "full": "中泰证券股份有限公司珠海情侣中路证券营业部",
+      "tag": null,
+      "amount": 8762414
+     },
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 8750586
+     }
+    ]
+   },
+   {
+    "code": "603316",
+    "name": "诚邦股份",
+    "close": 11.14,
+    "pct": -7.01,
+    "net": -18667053,
+    "buy_total": 42645001,
+    "sell_total": 61312054,
+    "deal": 103957055,
+    "turnover": 14.183,
+    "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 18480102
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 7748698
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 7211456
+     },
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 5054792
+     },
+     {
+      "name": "中信深圳深南中路中信大厦证券营业部",
+      "full": "中信证券股份有限公司深圳深南中路中信大厦证券营业部",
+      "tag": null,
+      "amount": 4149953
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 22173913
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 12850215
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 12237742
+     },
+     {
+      "name": "中信深圳深南中路中信大厦证券营业部",
+      "full": "中信证券股份有限公司深圳深南中路中信大厦证券营业部",
+      "tag": null,
+      "amount": 7403946
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 6646238
+     }
+    ]
+   },
+   {
+    "code": "000573",
+    "name": "粤宏远A",
+    "close": 7.2,
+    "pct": -2.17,
+    "net": -20614627.96,
+    "buy_total": 265212476.92,
+    "sell_total": 285827104.88,
+    "deal": 551039581.8,
+    "turnover": 35.5207,
+    "reason": "日换手率达到20%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "中国国际金融上海分公司",
+      "full": "中国国际金融股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 66060828.22
+     },
+     {
+      "name": "国盛宁波桑田路证券营业部",
+      "full": "国盛证券股份有限公司宁波桑田路证券营业部",
+      "tag": "宁波桑田路",
+      "amount": 52096357.49
+     },
+     {
+      "name": "中国银河北京学院南路证券营业部",
+      "full": "中国银河证券股份有限公司北京学院南路证券营业部",
+      "tag": null,
+      "amount": 41437711.2
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 38997738.12
+     },
+     {
+      "name": "东莞东莞虎门分公司",
+      "full": "东莞证券股份有限公司东莞虎门分公司",
+      "tag": null,
+      "amount": 33457228.68
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 98661818
+     },
+     {
+      "name": "广发汕头潮南峡山证券营业部",
+      "full": "广发证券股份有限公司汕头潮南峡山证券营业部",
+      "tag": null,
+      "amount": 49847321.68
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 43021975.94
+     },
+     {
+      "name": "财信福州江滨中大道证券营业部",
+      "full": "财信证券股份有限公司福州江滨中大道证券营业部",
+      "tag": null,
+      "amount": 33685882
+     },
+     {
+      "name": "长江江阴虹桥南路证券营业部",
+      "full": "长江证券股份有限公司江阴虹桥南路证券营业部",
+      "tag": null,
+      "amount": 29903592.26
+     }
+    ]
+   },
+   {
+    "code": "603284",
+    "name": "林平发展",
+    "close": 36.59,
+    "pct": -1.8,
+    "net": -20617180.16,
+    "buy_total": 35446745.65,
+    "sell_total": 56063925.81,
+    "deal": 91510671.46,
+    "turnover": 26.3239,
+    "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 11537690.54
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 8267198.24
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 5279791.21
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 5234569.66
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 5127496
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "开源西安太华路证券营业部",
+      "full": "开源证券股份有限公司西安太华路证券营业部",
+      "tag": null,
+      "amount": 27562166.8
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 11529639.28
+     },
+     {
+      "name": "平安金华李渔路证券营业部",
+      "full": "平安证券股份有限公司金华李渔路证券营业部",
+      "tag": null,
+      "amount": 7929164
+     },
+     {
+      "name": "华泰总部",
+      "full": "华泰证券股份有限公司总部",
+      "tag": null,
+      "amount": 5102991
+     },
+     {
+      "name": "中泰常州惠国路证券营业部",
+      "full": "中泰证券股份有限公司常州惠国路证券营业部",
+      "tag": null,
+      "amount": 3939964.73
+     }
+    ]
+   },
+   {
+    "code": "600439",
+    "name": "ST瑞贝卡",
+    "close": 1.03,
+    "pct": -9.65,
+    "net": -24846695.95,
+    "buy_total": 13063156.11,
+    "sell_total": 37909852.06,
+    "deal": 50973008.17,
+    "turnover": 5.0783,
+    "reason": "非S证券连续三个交易日内收盘价格跌幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 3874802.28
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 2813922.83
+     },
+     {
+      "name": "华泰江西分公司",
+      "full": "华泰证券股份有限公司江西分公司",
+      "tag": null,
+      "amount": 2455564
+     },
+     {
+      "name": "东方财富山南香曲东路证券营业部",
+      "full": "东方财富证券股份有限公司山南香曲东路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 1982736
+     },
+     {
+      "name": "中国中金财富证券有限公司广州番禺东兴路证券营业部",
+      "full": "中国中金财富证券有限公司广州番禺东兴路证券营业部",
+      "tag": null,
+      "amount": 1936131
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "华鑫证券西安解放路证券营业部",
+      "full": "华鑫证券有限责任公司西安解放路证券营业部",
+      "tag": null,
+      "amount": 15139320
+     },
+     {
+      "name": "华鑫证券西安科技路证券营业部",
+      "full": "华鑫证券有限责任公司西安科技路证券营业部",
+      "tag": null,
+      "amount": 12808006
+     },
+     {
+      "name": "华鑫证券乐清双雁路证券营业部",
+      "full": "华鑫证券有限责任公司乐清双雁路证券营业部",
+      "tag": null,
+      "amount": 3337769.4
+     },
+     {
+      "name": "财通玉环广陵路证券营业部",
+      "full": "财通证券股份有限公司玉环广陵路证券营业部",
+      "tag": null,
+      "amount": 3335865.46
+     },
+     {
+      "name": "粤开北京分公司",
+      "full": "粤开证券股份有限公司北京分公司",
+      "tag": null,
+      "amount": 3288891.2
+     }
+    ]
+   },
+   {
+    "code": "000721",
+    "name": "西安饮食",
+    "close": 8.66,
+    "pct": -9.13,
+    "net": -24993980.22,
+    "buy_total": 93693007.54,
+    "sell_total": 118686987.76,
+    "deal": 212379995.3,
+    "turnover": 28.6076,
+    "reason": "日振幅值达到15%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 29181452.26
+     },
+     {
+      "name": "东方财富山南香曲东路证券营业部",
+      "full": "东方财富证券股份有限公司山南香曲东路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 17677459
+     },
+     {
+      "name": "平安深圳香蜜湖证券营业部",
+      "full": "平安证券股份有限公司深圳香蜜湖证券营业部",
+      "tag": null,
+      "amount": 15441326
+     },
+     {
+      "name": "广发广州寺右新马路证券营业部",
+      "full": "广发证券股份有限公司广州寺右新马路证券营业部",
+      "tag": null,
+      "amount": 15368227.28
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 13863133
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 22630402
+     },
+     {
+      "name": "国泰海通长沙五一大道第二证券营业部",
+      "full": "国泰海通证券股份有限公司长沙五一大道第二证券营业部",
+      "tag": null,
+      "amount": 21930839.66
+     },
+     {
+      "name": "中信建投上海杨浦区霍山路证券营业部",
+      "full": "中信建投证券股份有限公司上海杨浦区霍山路证券营业部",
+      "tag": null,
+      "amount": 18453531
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 14648099.38
+     },
+     {
+      "name": "平安深圳香蜜湖证券营业部",
+      "full": "平安证券股份有限公司深圳香蜜湖证券营业部",
+      "tag": null,
+      "amount": 14094978
+     }
+    ]
+   },
+   {
+    "code": "603221",
+    "name": "爱丽家居",
+    "close": 18.77,
+    "pct": 10.02,
+    "net": -27461732.09,
+    "buy_total": 45251810.95,
+    "sell_total": 72713543.04,
+    "deal": 117965353.99,
+    "turnover": 11.5529,
+    "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "平安金华李渔路证券营业部",
+      "full": "平安证券股份有限公司金华李渔路证券营业部",
+      "tag": null,
+      "amount": 9909822
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 9510674
+     },
+     {
+      "name": "华西资阳安岳县柠都大道证券营业部",
+      "full": "华西证券股份有限公司资阳安岳县柠都大道证券营业部",
+      "tag": null,
+      "amount": 9311043
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 8918821
+     },
+     {
+      "name": "平安浙江分公司",
+      "full": "平安证券股份有限公司浙江分公司",
+      "tag": null,
+      "amount": 7601450.95
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "瑞银证券上海花园石桥路证券营业部",
+      "full": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+      "tag": "外资席位",
+      "amount": 19931181.04
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 17297584
+     },
+     {
+      "name": "华泰总部",
+      "full": "华泰证券股份有限公司总部",
+      "tag": null,
+      "amount": 15836373
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 9899437
+     },
+     {
+      "name": "国泰海通长宁区江苏路证券营业部",
+      "full": "国泰海通证券股份有限公司长宁区江苏路证券营业部",
+      "tag": null,
+      "amount": 9748968
+     }
+    ]
+   },
+   {
+    "code": "603626",
+    "name": "科森科技",
+    "close": 29.63,
+    "pct": -5.46,
+    "net": -32693392.75,
+    "buy_total": 236142109.53,
+    "sell_total": 268835502.28,
+    "deal": 504977611.81,
+    "turnover": 8.6548,
+    "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 84432991
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 67408070.53
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 41349574
+     },
+     {
+      "name": "瑞银证券上海花园石桥路证券营业部",
+      "full": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+      "tag": "外资席位",
+      "amount": 23478044
+     },
+     {
+      "name": "兴业上海分公司",
+      "full": "兴业证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 19473430
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 79082658
+     },
+     {
+      "name": "开源西安太华路证券营业部",
+      "full": "开源证券股份有限公司西安太华路证券营业部",
+      "tag": null,
+      "amount": 71078124
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 44945037
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 40033453
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 33696230.28
+     }
+    ]
+   },
+   {
+    "code": "002872",
+    "name": "天圣制药",
+    "close": 8.18,
+    "pct": 4.6,
+    "net": -34667543.25,
+    "buy_total": 87606005.5,
+    "sell_total": 122273548.75,
+    "deal": 209879554.25,
+    "turnover": 36.942,
+    "reason": "日换手率达到20%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "中信建投上海徐汇区中山南二路证券营业部",
+      "full": "中信建投证券股份有限公司上海徐汇区中山南二路证券营业部",
+      "tag": null,
+      "amount": 40422070.92
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 9906677.7
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 9812157
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 9756130
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 7500487.88
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 29550334
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 23185682
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 17433474
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 16058042.45
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 11814280.3
+     }
+    ]
+   },
+   {
+    "code": "603028",
+    "name": "赛福天",
+    "close": 6.15,
+    "pct": -6.96,
+    "net": -36329416.54,
+    "buy_total": 20242620,
+    "sell_total": 56572036.54,
+    "deal": 76814656.54,
+    "turnover": 13.0512,
+    "reason": "有价格涨跌幅限制的日价格振幅达到15%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 8558398
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 4330378
+     },
+     {
+      "name": "中国国际金融上海分公司",
+      "full": "中国国际金融股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 2792284
+     },
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 2528173
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 2033387
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 14451008.24
+     },
+     {
+      "name": "国泰海通长宁区江苏路证券营业部",
+      "full": "国泰海通证券股份有限公司长宁区江苏路证券营业部",
+      "tag": null,
+      "amount": 11881914
+     },
+     {
+      "name": "瑞银证券上海花园石桥路证券营业部",
+      "full": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+      "tag": "外资席位",
+      "amount": 10519906
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 10167122.3
+     },
+     {
+      "name": "国泰海通上海虹口区大连路证券营业部",
+      "full": "国泰海通证券股份有限公司上海虹口区大连路证券营业部",
+      "tag": null,
+      "amount": 9552086
+     }
+    ]
+   },
+   {
+    "code": "002101",
+    "name": "广东鸿图",
+    "close": 10.66,
+    "pct": 10.01,
+    "net": -40499787.8,
+    "buy_total": 67632203,
+    "sell_total": 108131990.8,
+    "deal": 175764193.8,
+    "turnover": 2.2064,
+    "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "平安绍兴解放大道证券营业部",
+      "full": "平安证券股份有限公司绍兴解放大道证券营业部",
+      "tag": "赵老哥",
+      "amount": 18980772
+     },
+     {
+      "name": "华鑫证券南京清凉门大街证券营业部",
+      "full": "华鑫证券有限责任公司南京清凉门大街证券营业部",
+      "tag": null,
+      "amount": 12642315
+     },
+     {
+      "name": "中国中金财富证券有限公司厦门分公司",
+      "full": "中国中金财富证券有限公司厦门分公司",
+      "tag": null,
+      "amount": 10675504
+     },
+     {
+      "name": "开源西安高新成章路证券营业部",
+      "full": "开源证券股份有限公司西安高新成章路证券营业部",
+      "tag": null,
+      "amount": 10588380
+     },
+     {
+      "name": "中航证券有限公司南昌九洲大街证券营业部",
+      "full": "中航证券有限公司南昌九洲大街证券营业部",
+      "tag": null,
+      "amount": 9920622
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通南京太平南路证券营业部",
+      "full": "国泰海通证券股份有限公司南京太平南路证券营业部",
+      "tag": "作手新一",
+      "amount": 25266690
+     },
+     {
+      "name": "国新北京分公司",
+      "full": "国新证券股份有限公司北京分公司",
+      "tag": null,
+      "amount": 23599659
+     },
+     {
+      "name": "深股通专用",
+      "full": "深股通专用",
+      "tag": "北向资金",
+      "amount": 20501458.8
+     },
+     {
+      "name": "长江襄阳建华路证券营业部",
+      "full": "长江证券股份有限公司襄阳建华路证券营业部",
+      "tag": null,
+      "amount": 14246242
+     },
+     {
+      "name": "国泰海通上海长宁区江苏路证券营业部",
+      "full": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+      "tag": null,
+      "amount": 13149630
+     }
+    ]
+   },
+   {
+    "code": "002685",
+    "name": "华东重机",
+    "close": 5.93,
+    "pct": -10.02,
+    "net": -46509019.51,
+    "buy_total": 122151988.29,
+    "sell_total": 168661007.8,
+    "deal": 290812996.09,
+    "turnover": 22.5771,
+    "reason": "日跌幅偏离值达到7%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 34701952
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 32023593.88
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 21350668.41
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 14160933
+     },
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 12603796
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 40503410.56
+     },
+     {
+      "name": "中国银河无锡梁溪路证券营业部",
+      "full": "中国银河证券股份有限公司无锡梁溪路证券营业部",
+      "tag": null,
+      "amount": 37780347.39
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 26257515
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 20092886
+     },
+     {
+      "name": "东方财富拉萨团结路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 16107653
+     }
+    ]
+   },
+   {
+    "code": "002607",
+    "name": "中公教育",
+    "close": 1.02,
+    "pct": -9.73,
+    "net": -50793176,
+    "buy_total": 21379613,
+    "sell_total": 72172789,
+    "deal": 93552402,
+    "turnover": 1.0557,
+    "reason": "连续三个交易日内，跌幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "平安上海分公司",
+      "full": "平安证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 5468748
+     },
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 4796293
+     },
+     {
+      "name": "东方财富拉萨东环路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 3262874
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 3243921
+     },
+     {
+      "name": "招商上海牡丹江路证券营业部",
+      "full": "招商证券股份有限公司上海牡丹江路证券营业部",
+      "tag": "量化席位",
+      "amount": 3237837
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "华西深圳民田路证券营业部",
+      "full": "华西证券股份有限公司深圳民田路证券营业部",
+      "tag": "欢乐海岸",
+      "amount": 24069072
+     },
+     {
+      "name": "招商北京东四十条证券营业部",
+      "full": "招商证券股份有限公司北京东四十条证券营业部",
+      "tag": null,
+      "amount": 15930000
+     },
+     {
+      "name": "长城佛山南海城南二路证券营业部",
+      "full": "长城证券股份有限公司佛山南海城南二路证券营业部",
+      "tag": null,
+      "amount": 10870179
+     },
+     {
+      "name": "东方财富拉萨东城区江苏大道证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 6794269
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 5326144
+     }
+    ]
+   },
+   {
+    "code": "600169",
+    "name": "ST太重",
+    "close": 2.15,
+    "pct": -10.04,
+    "net": -65719038,
+    "buy_total": 12884978,
+    "sell_total": 78604016,
+    "deal": 91488994,
+    "turnover": 2.4095,
+    "reason": "有价格涨跌幅限制的日收盘价格跌幅偏离值达到7%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "东北揭阳临江南路证券营业部",
+      "full": "东北证券股份有限公司揭阳临江南路证券营业部",
+      "tag": null,
+      "amount": 2945578
+     },
+     {
+      "name": "国泰海通揭阳黄岐山大道证券营业部",
+      "full": "国泰海通证券股份有限公司揭阳黄岐山大道证券营业部",
+      "tag": null,
+      "amount": 2872777
+     },
+     {
+      "name": "中信建投上海营口路证券营业部",
+      "full": "中信建投证券股份有限公司上海营口路证券营业部",
+      "tag": null,
+      "amount": 2798867
+     },
+     {
+      "name": "华源江苏分公司",
+      "full": "华源证券股份有限公司江苏分公司",
+      "tag": null,
+      "amount": 2185000
+     },
+     {
+      "name": "中信建投济南经四路证券营业部",
+      "full": "中信建投证券股份有限公司济南经四路证券营业部",
+      "tag": null,
+      "amount": 2082756
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "华鑫证券西安解放路证券营业部",
+      "full": "华鑫证券有限责任公司西安解放路证券营业部",
+      "tag": null,
+      "amount": 38261385
+     },
+     {
+      "name": "华鑫证券西安科技路证券营业部",
+      "full": "华鑫证券有限责任公司西安科技路证券营业部",
+      "tag": null,
+      "amount": 24955553
+     },
+     {
+      "name": "华鑫证券乐清双雁路证券营业部",
+      "full": "华鑫证券有限责任公司乐清双雁路证券营业部",
+      "tag": null,
+      "amount": 8819740
+     },
+     {
+      "name": "中信建投上海营口路证券营业部",
+      "full": "中信建投证券股份有限公司上海营口路证券营业部",
+      "tag": null,
+      "amount": 3300148
+     },
+     {
+      "name": "华泰深圳益田路荣超商务中心证券营业部",
+      "full": "华泰证券股份有限公司深圳益田路荣超商务中心证券营业部",
+      "tag": "欢乐海岸",
+      "amount": 3267190
+     }
+    ]
+   },
+   {
+    "code": "002467",
+    "name": "二六三",
+    "close": 6.88,
+    "pct": -3.91,
+    "net": -72304076.27,
+    "buy_total": 245444931.47,
+    "sell_total": 317749007.74,
+    "deal": 563193939.21,
+    "turnover": 35.6029,
+    "reason": "日换手率达到20%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 51072473.87
+     },
+     {
+      "name": "华泰长沙湘江中路证券营业部",
+      "full": "华泰证券股份有限公司长沙湘江中路证券营业部",
+      "tag": null,
+      "amount": 40052372.06
+     },
+     {
+      "name": "东方财富昌都两江大道证券营业部",
+      "full": "东方财富证券股份有限公司昌都两江大道证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 35247453.97
+     },
+     {
+      "name": "国泰海通连云港巨龙南路证券营业部",
+      "full": "国泰海通证券股份有限公司连云港巨龙南路证券营业部",
+      "tag": null,
+      "amount": 32463830.19
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 30494759.11
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 63819841.86
+     },
+     {
+      "name": "国泰海通上海长宁区江苏路证券营业部",
+      "full": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+      "tag": null,
+      "amount": 50799143.65
+     },
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 50761060.22
+     },
+     {
+      "name": "长城成都天晖中街证券营业部",
+      "full": "长城证券股份有限公司成都天晖中街证券营业部",
+      "tag": null,
+      "amount": 37490477
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 37091234
+     }
+    ]
+   },
+   {
+    "code": "603232",
+    "name": "格尔软件",
+    "close": 24.62,
+    "pct": 10.01,
+    "net": -73199740.34,
+    "buy_total": 494696690.03,
+    "sell_total": 567896430.37,
+    "deal": 1062593120.4,
+    "turnover": 30.7361,
+    "reason": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券；有价格涨跌幅限制的日换手率达到20%的前五只证券；非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+    "buy_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 155315951.03
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 113276832
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 80265208
+     },
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 76492635
+     },
+     {
+      "name": "国新北京分公司",
+      "full": "国新证券股份有限公司北京分公司",
+      "tag": null,
+      "amount": 69346064
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 177587591.6
+     },
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 111169741
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 109775061
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 103668571.82
+     },
+     {
+      "name": "瑞银证券上海花园石桥路证券营业部",
+      "full": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+      "tag": "外资席位",
+      "amount": 65695464.95
+     }
+    ]
+   },
+   {
+    "code": "603122",
+    "name": "合富中国",
+    "close": 12,
+    "pct": -0.5,
+    "net": -83407720.28,
+    "buy_total": 74496770.94,
+    "sell_total": 157904491.22,
+    "deal": 232401262.16,
+    "turnover": 23.4592,
+    "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 24167533.94
+     },
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 15579976
+     },
+     {
+      "name": "中信杭州凤起路证券营业部",
+      "full": "中信证券股份有限公司杭州凤起路证券营业部",
+      "tag": null,
+      "amount": 12606058
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 11306696
+     },
+     {
+      "name": "东方财富山南香曲东路证券营业部",
+      "full": "东方财富证券股份有限公司山南香曲东路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 10836507
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 42562196
+     },
+     {
+      "name": "平安浙江分公司",
+      "full": "平安证券股份有限公司浙江分公司",
+      "tag": null,
+      "amount": 42283200.72
+     },
+     {
+      "name": "华泰总部",
+      "full": "华泰证券股份有限公司总部",
+      "tag": null,
+      "amount": 28653240
+     },
+     {
+      "name": "中信杭州凤起路证券营业部",
+      "full": "中信证券股份有限公司杭州凤起路证券营业部",
+      "tag": null,
+      "amount": 24060509.5
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 20345345
+     }
+    ]
+   },
+   {
+    "code": "002642",
+    "name": "荣联科技",
+    "close": 11.82,
+    "pct": -9.98,
+    "net": -91800793,
+    "buy_total": 140422710,
+    "sell_total": 232223503,
+    "deal": 372646213,
+    "turnover": 22.2918,
+    "reason": "日跌幅偏离值达到7%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 27917823
+     },
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 23662058
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 17757782
+     },
+     {
+      "name": "东方财富山南香曲东路证券营业部",
+      "full": "东方财富证券股份有限公司山南香曲东路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 16608146
+     },
+     {
+      "name": "平安深圳香蜜湖证券营业部",
+      "full": "平安证券股份有限公司深圳香蜜湖证券营业部",
+      "tag": null,
+      "amount": 14658696
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 43790800
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 40125254
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 33977261
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 27087372
+     },
+     {
+      "name": "东亚前海证券上海分公司",
+      "full": "东亚前海证券有限责任公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 20296588
+     }
+    ]
+   },
+   {
+    "code": "600721",
+    "name": "百花医药",
+    "close": 8.9,
+    "pct": -1.22,
+    "net": -111848562.36,
+    "buy_total": 94355614,
+    "sell_total": 206204176.36,
+    "deal": 300559790.36,
+    "turnover": 36.1245,
+    "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 23997889
+     },
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 19822678
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 17645223
+     },
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 16473080
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 16416744
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通总部",
+      "full": "国泰海通证券股份有限公司总部",
+      "tag": null,
+      "amount": 81304308.46
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 39780733.9
+     },
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 38811342
+     },
+     {
+      "name": "东方成都万象南路证券营业部",
+      "full": "东方证券股份有限公司成都万象南路证券营业部",
+      "tag": null,
+      "amount": 24673447
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 21634345
+     }
+    ]
+   },
+   {
+    "code": "300056",
+    "name": "中创环保",
+    "close": 7.51,
+    "pct": -19.94,
+    "net": -114033464.36,
+    "buy_total": 245459129.88,
+    "sell_total": 359492594.24,
+    "deal": 604951724.12,
+    "turnover": 29.2956,
+    "reason": "日跌幅达到15%的前5只证券；连续三个交易日内，跌幅偏离值累计达到30%的证券",
+    "buy_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 77122563.8
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 56243190.52
+     },
+     {
+      "name": "国泰海通三亚迎宾路证券营业部",
+      "full": "国泰海通证券股份有限公司三亚迎宾路证券营业部",
+      "tag": "游资·三亚迎宾路",
+      "amount": 50529206
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 38523122
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 37403164
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 95305079.52
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 92407331.12
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 55288439.76
+     },
+     {
+      "name": "粤开深圳深南大道证券营业部",
+      "full": "粤开证券股份有限公司深圳深南大道证券营业部",
+      "tag": null,
+      "amount": 42210459.8
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 40718072.12
+     }
+    ]
+   },
+   {
+    "code": "688781",
+    "name": "视涯科技",
+    "close": 33.25,
+    "pct": -16.92,
+    "net": -166038836.65,
+    "buy_total": 112127269.56,
+    "sell_total": 278166106.21,
+    "deal": 390293375.77,
+    "turnover": 31.5635,
+    "reason": "有价格涨跌幅限制的日收盘价格跌幅达到15%的前五只证券；有价格涨跌幅限制的日换手率达到30%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "华泰深圳益田路荣超商务中心证券营业部",
+      "full": "华泰证券股份有限公司深圳益田路荣超商务中心证券营业部",
+      "tag": "欢乐海岸",
+      "amount": 51291078.14
+     },
+     {
+      "name": "国泰海通上海静安区新闸路证券营业部",
+      "full": "国泰海通证券股份有限公司上海静安区新闸路证券营业部",
+      "tag": null,
+      "amount": 18070534.07
+     },
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 17617299.56
+     },
+     {
+      "name": "中国国际金融上海分公司",
+      "full": "中国国际金融股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 12666357.79
+     },
+     {
+      "name": "中信武汉东风大道证券营业部",
+      "full": "中信证券股份有限公司武汉东风大道证券营业部",
+      "tag": null,
+      "amount": 12482000
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 76241954.52
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 60621420.26
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 55273986.18
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 48662308.46
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 37366436.79
+     }
+    ]
+   },
+   {
+    "code": "002583",
+    "name": "海能达",
+    "close": 10.04,
+    "pct": -9.96,
+    "net": -182521622.82,
+    "buy_total": 121246970.23,
+    "sell_total": 303768593.05,
+    "deal": 425015563.28,
+    "turnover": 17.6952,
+    "reason": "日跌幅偏离值达到7%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 29682197.81
+     },
+     {
+      "name": "东方财富拉萨东城区江苏大道证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 25669000.95
+     },
+     {
+      "name": "东方财富拉萨东环路第二证券营业部",
+      "full": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 22734506
+     },
+     {
+      "name": "东方财富拉萨团结路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 21317992.1
+     },
+     {
+      "name": "东方财富山南香曲东路证券营业部",
+      "full": "东方财富证券股份有限公司山南香曲东路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 20576869.37
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通深圳海岸城海德三道证券营业部",
+      "full": "国泰海通证券股份有限公司深圳海岸城海德三道证券营业部",
+      "tag": null,
+      "amount": 49967973
+     },
+     {
+      "name": "华鑫证券深圳分公司",
+      "full": "华鑫证券有限责任公司深圳分公司",
+      "tag": null,
+      "amount": 46970831
+     },
+     {
+      "name": "中信建投安徽分公司",
+      "full": "中信建投证券股份有限公司安徽分公司",
+      "tag": null,
+      "amount": 44526818.22
+     },
+     {
+      "name": "国泰海通湛江人民大道证券营业部",
+      "full": "国泰海通证券股份有限公司湛江人民大道证券营业部",
+      "tag": null,
+      "amount": 40818711.56
+     },
+     {
+      "name": "东方财富拉萨团结路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 31072052.9
+     }
+    ]
+   },
+   {
+    "code": "002432",
+    "name": "九安医疗",
+    "close": 62.19,
+    "pct": -10,
+    "net": -201862330.2,
+    "buy_total": 259756787.6,
+    "sell_total": 461619117.8,
+    "deal": 721375905.4,
+    "turnover": 9.2996,
+    "reason": "日跌幅偏离值达到7%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "中国中金财富证券有限公司上海黄浦区湖滨路证券营业部",
+      "full": "中国中金财富证券有限公司上海黄浦区湖滨路证券营业部",
+      "tag": null,
+      "amount": 57594689
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 52277194.96
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 49739179.52
+     },
+     {
+      "name": "浙商杭州五星路证券营业部",
+      "full": "浙商证券股份有限公司杭州五星路证券营业部",
+      "tag": null,
+      "amount": 47929204.6
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 47191815.96
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "开源江苏分公司",
+      "full": "开源证券股份有限公司江苏分公司",
+      "tag": null,
+      "amount": 147830330.24
+     },
+     {
+      "name": "国泰海通上海长宁区江苏路证券营业部",
+      "full": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+      "tag": null,
+      "amount": 101279978.9
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 66254077.41
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 58989396.67
+     },
+     {
+      "name": "东莞苏州聚茂街证券营业部",
+      "full": "东莞证券股份有限公司苏州聚茂街证券营业部",
+      "tag": null,
+      "amount": 44147011.54
+     }
+    ]
+   },
+   {
+    "code": "600410",
+    "name": "华胜天成",
+    "close": 17.45,
+    "pct": -0.91,
+    "net": -241751083.91,
+    "buy_total": 291541558.91,
+    "sell_total": 533292642.82,
+    "deal": 824834201.73,
+    "turnover": 21.4207,
+    "reason": "有价格涨跌幅限制的日换手率达到20%的前五只证券",
+    "buy_seats": [
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 92527589.58
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 61391273.43
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 51557561.48
+     },
+     {
+      "name": "瑞银证券上海花园石桥路证券营业部",
+      "full": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+      "tag": "外资席位",
+      "amount": 44404236.42
+     },
+     {
+      "name": "中国国际金融上海分公司",
+      "full": "中国国际金融股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 41660898
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "中信上海分公司",
+      "full": "中信证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 183809252.57
+     },
+     {
+      "name": "高盛(中国)证券上海浦东新区世纪大道证券营业部",
+      "full": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+      "tag": "外资席位",
+      "amount": 102206242.9
+     },
+     {
+      "name": "瑞银证券上海花园石桥路证券营业部",
+      "full": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+      "tag": "外资席位",
+      "amount": 97033630.18
+     },
+     {
+      "name": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "full": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+      "tag": "外资席位",
+      "amount": 75802567.61
+     },
+     {
+      "name": "中国国际金融上海分公司",
+      "full": "中国国际金融股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 74440949.56
+     }
+    ]
+   },
+   {
+    "code": "002086",
+    "name": "东方海洋",
+    "close": 7.06,
+    "pct": -7.23,
+    "net": -248627328.08,
+    "buy_total": 379049353.53,
+    "sell_total": 627676681.61,
+    "deal": 1006726035.14,
+    "turnover": 41.4853,
+    "reason": "日换手率达到20%的前5只证券",
+    "buy_seats": [
+     {
+      "name": "国信浙江互联网分公司",
+      "full": "国信证券股份有限公司浙江互联网分公司",
+      "tag": null,
+      "amount": 108544531.98
+     },
+     {
+      "name": "平安深圳香蜜湖证券营业部",
+      "full": "平安证券股份有限公司深圳香蜜湖证券营业部",
+      "tag": null,
+      "amount": 58248272
+     },
+     {
+      "name": "东方财富昌都两江大道证券营业部",
+      "full": "东方财富证券股份有限公司昌都两江大道证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 56940624
+     },
+     {
+      "name": "东方财富拉萨团结路第一证券营业部",
+      "full": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 55125267.68
+     },
+     {
+      "name": "东方财富拉萨金融城南环路证券营业部",
+      "full": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+      "tag": "拉萨天团(散户)",
+      "amount": 52563787.87
+     }
+    ],
+    "sell_seats": [
+     {
+      "name": "国泰海通上海分公司",
+      "full": "国泰海通证券股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 141464839
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 88948811.98
+     },
+     {
+      "name": "国泰海通上海长宁区江苏路证券营业部",
+      "full": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+      "tag": null,
+      "amount": 76214647
+     },
+     {
+      "name": "中国国际金融上海分公司",
+      "full": "中国国际金融股份有限公司上海分公司",
+      "tag": "炒股养家",
+      "amount": 71220759
+     },
+     {
+      "name": "机构专用",
+      "full": "机构专用",
+      "tag": "机构专用",
+      "amount": 69791585
+     }
+    ]
+   }
+  ]
+ },
+ "lhb_updated_at": "2026-12-25 19:58:44",
+ "archived_at": "2026-12-25 21:08:53"
+}
