@@ -102,22 +102,22 @@
  ],
  "realtime": true,
  "breadth": {
-  "up": 734,
-  "down": 4788,
+  "up": 728,
+  "down": 4694,
   "flat": 62,
   "limit_up": 29,
   "limit_down": 100,
-  "total": 5584,
+  "total": 5484,
   "amount_yi": {
    "sh": 5563.86,
    "sz": 6701.11,
    "bj": 86.23
   },
   "amount_total_yi": 12351.21,
-  "amount_up_yi": 3021.91,
-  "amount_down_yi": 9251.03,
-  "amount_notup_yi": 9323.77,
-  "up_notup_ratio": 0.32,
+  "amount_up_yi": 3016.94,
+  "amount_down_yi": 9152.36,
+  "amount_notup_yi": 9225.11,
+  "up_notup_ratio": 0.33,
   "limit_up_list": [
    {
     "symbol": "sh600058",
@@ -1206,14 +1206,14 @@
    "days": 29,
    "stocks": [
     {
-     "code": "002889",
-     "name": "东方嘉盛",
+     "code": "002104",
+     "name": "恒宝股份",
      "first_time": 1798161900,
      "first_hm": "09:30"
     },
     {
-     "code": "002104",
-     "name": "恒宝股份",
+     "code": "002889",
+     "name": "东方嘉盛",
      "first_time": 1798161900,
      "first_hm": "09:30"
     },
@@ -1270,14 +1270,14 @@
    "days": 2,
    "stocks": [
     {
-     "code": "002889",
-     "name": "东方嘉盛",
+     "code": "002104",
+     "name": "恒宝股份",
      "first_time": 1798161900,
      "first_hm": "09:30"
     },
     {
-     "code": "002104",
-     "name": "恒宝股份",
+     "code": "002889",
+     "name": "东方嘉盛",
      "first_time": 1798161900,
      "first_hm": "09:30"
     },
@@ -1374,14 +1374,14 @@
    "days": 8,
    "stocks": [
     {
-     "code": "002889",
-     "name": "东方嘉盛",
+     "code": "002104",
+     "name": "恒宝股份",
      "first_time": 1798161900,
      "first_hm": "09:30"
     },
     {
-     "code": "002104",
-     "name": "恒宝股份",
+     "code": "002889",
+     "name": "东方嘉盛",
      "first_time": 1798161900,
      "first_hm": "09:30"
     },
@@ -1622,14 +1622,14 @@
    "days": 1,
    "stocks": [
     {
-     "code": "002889",
-     "name": "东方嘉盛",
+     "code": "002104",
+     "name": "恒宝股份",
      "first_time": 1798161900,
      "first_hm": "09:30"
     },
     {
-     "code": "002104",
-     "name": "恒宝股份",
+     "code": "002889",
+     "name": "东方嘉盛",
      "first_time": 1798161900,
      "first_hm": "09:30"
     },
@@ -1668,14 +1668,14 @@
    "days": 1,
    "stocks": [
     {
-     "code": "002889",
-     "name": "东方嘉盛",
+     "code": "002104",
+     "name": "恒宝股份",
      "first_time": 1798161900,
      "first_hm": "09:30"
     },
     {
-     "code": "002104",
-     "name": "恒宝股份",
+     "code": "002889",
+     "name": "东方嘉盛",
      "first_time": 1798161900,
      "first_hm": "09:30"
     },
@@ -3214,7 +3214,7 @@
    }
   ]
  },
- "updated_at": "2026-12-25 19:58:37",
+ "updated_at": "2026-12-26 03:10:05",
  "lhb": {
   "count": 72,
   "items": [
@@ -8662,5 +8662,5 @@
   ]
  },
  "lhb_updated_at": "2026-12-25 19:58:44",
- "archived_at": "2026-12-25 21:08:53"
+ "archived_at": "2026-12-26 03:10:11"
 }
