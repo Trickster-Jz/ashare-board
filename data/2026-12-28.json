@@ -102,21 +102,21 @@
  ],
  "realtime": true,
  "breadth": {
-  "up": 2030,
-  "down": 3354,
-  "flat": 200,
-  "limit_up": 54,
-  "limit_down": 60,
-  "total": 5584,
+  "up": 1980,
+  "down": 3308,
+  "flat": 196,
+  "limit_up": 52,
+  "limit_down": 55,
+  "total": 5484,
   "amount_yi": {
    "sh": 5205.28,
    "sz": 6140.83,
    "bj": 66.25
   },
   "amount_total_yi": 11412.36,
-  "amount_up_yi": 5287.7,
-  "amount_down_yi": 5947.98,
-  "amount_notup_yi": 6119.5,
+  "amount_up_yi": 5182.9,
+  "amount_down_yi": 5862.41,
+  "amount_notup_yi": 6031.26,
   "up_notup_ratio": 0.86,
   "limit_up_list": [
    {
@@ -292,18 +292,6 @@
     "code": "000837",
     "name": "秦川机床",
     "pct": 10.008
-   },
-   {
-    "symbol": "sz000890",
-    "code": "000890",
-    "name": "法尔胜",
-    "pct": 9.884
-   },
-   {
-    "symbol": "sz000908",
-    "code": "000908",
-    "name": "石药景峰",
-    "pct": 9.958
    },
    {
     "symbol": "sz001332",
@@ -624,36 +612,6 @@
     "code": "000838",
     "name": "*ST发展",
     "pct": -9.375
-   },
-   {
-    "symbol": "sz000892",
-    "code": "000892",
-    "name": "ST欢瑞",
-    "pct": -10.227
-   },
-   {
-    "symbol": "sz000893",
-    "code": "000893",
-    "name": "亚钾国际",
-    "pct": -10.013
-   },
-   {
-    "symbol": "sz000903",
-    "code": "000903",
-    "name": "ST云动",
-    "pct": -9.677
-   },
-   {
-    "symbol": "sz000926",
-    "code": "000926",
-    "name": "福星股份",
-    "pct": -10.0
-   },
-   {
-    "symbol": "sz000985",
-    "code": "000985",
-    "name": "大庆华科",
-    "pct": -9.973
    },
    {
     "symbol": "sz001278",
@@ -2923,7 +2881,7 @@
    },
    {
     "date": "2026-12-28",
-    "close": 88.46
+    "close": 88.02
    }
   ],
   "gold": [
@@ -3285,11 +3243,11 @@
    },
    {
     "date": "2026-12-28",
-    "close": 3609.1
+    "close": 3607.0
    }
   ]
  },
- "updated_at": "2026-12-28 16:25:36",
+ "updated_at": "2026-12-29 07:09:18",
  "lhb": {
   "count": 69,
   "items": [
@@ -8509,5 +8467,5 @@
   ]
  },
  "lhb_updated_at": "2026-12-28 21:08:47",
- "archived_at": "2026-12-28 21:08:47"
+ "archived_at": "2026-12-29 07:09:22"
 }
