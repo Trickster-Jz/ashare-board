@@ -102,21 +102,21 @@
  ],
  "realtime": true,
  "breadth": {
-  "up": 3471,
-  "down": 1954,
-  "flat": 159,
-  "limit_up": 70,
+  "up": 3419,
+  "down": 1910,
+  "flat": 155,
+  "limit_up": 68,
   "limit_down": 27,
-  "total": 5584,
+  "total": 5484,
   "amount_yi": {
    "sh": 5281.68,
    "sz": 6363.92,
    "bj": 71.54
   },
   "amount_total_yi": 11717.14,
-  "amount_up_yi": 8089.12,
-  "amount_down_yi": 3470.03,
-  "amount_notup_yi": 3623.74,
+  "amount_up_yi": 7886.09,
+  "amount_down_yi": 3384.59,
+  "amount_notup_yi": 3535.12,
   "up_notup_ratio": 2.23,
   "limit_up_list": [
    {
@@ -352,18 +352,6 @@
     "code": "000892",
     "name": "ST欢瑞",
     "pct": 10.127
-   },
-   {
-    "symbol": "sz002048",
-    "code": "002048",
-    "name": "宁波华翔",
-    "pct": 10.015
-   },
-   {
-    "symbol": "sz002072",
-    "code": "002072",
-    "name": "凯瑞德",
-    "pct": 9.958
    },
    {
     "symbol": "sz002197",
@@ -3855,7 +3843,7 @@
    },
    {
     "date": "2026-12-29",
-    "close": 87.93
+    "close": 86.98
    }
   ],
   "gold": [
@@ -4217,11 +4205,11 @@
    },
    {
     "date": "2026-12-29",
-    "close": 3603.1
+    "close": 3555.9
    }
   ]
  },
- "updated_at": "2026-12-29 16:34:31",
+ "updated_at": "2026-12-30 04:35:28",
  "lhb": {
   "count": 74,
   "items": [
@@ -9846,5 +9834,5 @@
   ]
  },
  "lhb_updated_at": "2026-12-29 21:09:12",
- "archived_at": "2026-12-29 21:09:12"
+ "archived_at": "2026-12-30 04:35:32"
 }
